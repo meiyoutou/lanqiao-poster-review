@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>《过剩时代的“适度”》三联系列海报设计方案 · 核对与选版定稿单</title>
+  <title>《过剩时代的“适度”》三联系列海报设计方案 · 壹&贰双联选版核对定稿单</title>
   <style>
     :root {
       --bg-page: #eef3f4;
@@ -911,7 +911,7 @@
 
     .cand-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, 1fr);
       gap: 15px;
     }
     .cand-card {
@@ -1809,7 +1809,7 @@
         bottom: calc(8px + env(safe-area-inset-bottom));
         z-index: 115;
         display: grid;
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(5, 1fr);
         gap: 4px;
         padding: 5px;
         border-radius: 999px;
@@ -1823,12 +1823,13 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        gap: 4px;
+        gap: 2px;
         min-height: 40px;
+        padding: 0 4px;
         border-radius: 999px;
         text-decoration: none;
-        color: rgba(232, 242, 245, 0.82);
-        font-size: 12.5px;
+        color: rgba(232, 242, 245, 0.84);
+        font-size: 11.5px;
         font-weight: 600;
         white-space: nowrap;
       }
@@ -2002,6 +2003,211 @@
         break-inside: avoid;
       }
     }
+  
+
+    /* ===== V2 Additions: Scrollable Download Center, Series Diptych Alignment & Poster 2 Macro ===== */
+    .dl-popover {
+      width: min(430px, calc(100vw - 20px));
+      max-height: min(78vh, 640px);
+      overflow-y: auto;
+    }
+    .dl-zip-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .dl-zip-hero {
+      margin-bottom: 0;
+    }
+    .dl-zip-hero.p2-zip {
+      background: linear-gradient(135deg, #243b44 0%, #7d3629 100%);
+    }
+    .dl-group-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--teal-accent);
+      margin: 10px 0 6px;
+      padding-left: 6px;
+      border-left: 3px solid var(--teal-accent);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .dl-group-title.p2 {
+      color: var(--seal-red);
+      border-left-color: var(--seal-red);
+    }
+
+    /* Series Diptych Live Alignment Board in PART 02 */
+    .diptych-board {
+      background: var(--bg-card);
+      border: 1.5px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .diptych-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .diptych-head h3 {
+      font-family: var(--serif);
+      font-size: 18px;
+      color: var(--bg-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .diptych-controls {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .preset-pill {
+      border: 1px solid var(--line-strong);
+      background: #f4f8f9;
+      color: var(--ink-body);
+      border-radius: 999px;
+      padding: 5px 11px;
+      min-height: 32px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .preset-pill:hover {
+      border-color: var(--teal-accent);
+      color: var(--bg-dark);
+    }
+    .preset-pill.is-active {
+      background: var(--bg-dark);
+      border-color: var(--bg-dark);
+      color: #fff;
+    }
+    .preset-pill.ruler-btn.is-on {
+      background: var(--seal-red);
+      border-color: var(--seal-red);
+      color: #fff;
+    }
+    .diptych-stage {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .diptych-slot {
+      display: flex;
+      flex-direction: column;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1.5px solid var(--line-strong);
+      background: #182a30;
+      cursor: zoom-in;
+      box-shadow: 0 8px 24px rgba(24, 42, 48, 0.12);
+    }
+    .diptych-img-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 297 / 420;
+      overflow: hidden;
+    }
+    .diptych-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .diptych-slot-cap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 7px 11px;
+      background: #182a30;
+      color: #f3f8f9;
+      font-size: 12px;
+      font-weight: 600;
+      border-top: 1px solid rgba(255,255,255,0.12);
+    }
+    #candGrid2 .cand-title {
+      font-size: 14.8px;
+      letter-spacing: -0.01em;
+    }
+    .diptych-rulers {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      bottom: 33px;
+      pointer-events: none;
+      display: none;
+      z-index: 6;
+    }
+    .diptych-stage.show-rulers .diptych-rulers {
+      display: block;
+    }
+    .ruler-line {
+      position: absolute;
+      left: 0;
+      right: 0;
+      border-top: 1.5px dashed rgba(214, 56, 42, 0.88);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+    }
+    .ruler-line span {
+      position: absolute;
+      right: 6px;
+      top: -19px;
+      background: rgba(166, 52, 41, 0.92);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
+
+    /* Poster 2 Split Viewport Macro Focus */
+    #splitViewport2 .split-layer img {
+      transform-origin: 46% 57%;
+    }
+    .sheet-series-switch {
+      min-height: 34px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(255,255,255,0.10);
+      color: #ffe3cc;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    @media (max-width: 760px) {
+      .diptych-board {
+        padding: 15px 13px;
+      }
+      .diptych-stage {
+        gap: 8px;
+      }
+      .diptych-slot-cap {
+        font-size: 10.5px;
+        padding: 4px 6px;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -2010,42 +2216,58 @@
     <div class="top-nav-inner">
       <div class="brand-mini">
         <span class="seal-badge">壹</span>
+        <span class="seal-badge" style="margin-left:-3px;">贰</span>
         <span class="brand-title-text">《过剩时代的“适度”》<span class="hide-xs">三联海报设计核对案</span></span>
         <span class="seal-outline hide-xs">适度</span>
       </div>
 
       <div class="nav-right-cluster">
         <nav class="nav-links">
-          <a href="#sec-overview">一、全局总纲与版式</a>
-          <a href="#sec-triptych">二、三联主题方案</a>
-          <a href="#sec-poster1">三、第一张选版与细则</a>
-          <a href="#sec-review">四、核对与批注导出</a>
+          <a href="#sec-overview">一、全局总纲</a>
+          <a href="#sec-triptych">二、三联方案</a>
+          <a href="#sec-poster1">三、壹·取之有界</a>
+          <a href="#sec-poster2">四、贰·外物非缺</a>
+          <a href="#sec-review">五、核对导出</a>
         </nav>
 
         <div class="dl-hub" id="dlHub">
-          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/壹-取之有界-候选原图全集-300DPI.zip" download="壹-取之有界-候选原图全集-300DPI.zip" title="一键打包下载全部6张原图进本地">
+          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/贰-外物非缺-候选原图全集-300DPI.zip" download="贰-外物非缺-候选原图全集-300DPI.zip" title="一键打包下载第一联与第二联全部12张原图">
             <span>⬇</span><span>一键下载<span class="hide-xs">全部</span>原图</span>
           </a>
           <button type="button" class="btn-dl-more" id="toggleDlMenuBtn" aria-expanded="false" aria-label="展开分张下载菜单">▾ 分张</button>
 
           <div class="dl-popover" id="dlPopover" role="dialog" aria-label="原图下载清单">
             <div class="dl-pop-head">
-              <strong>原图无损下载中心（本地直存）</strong>
+              <strong>原图无损下载中心（壹 + 贰 共 12 张）</strong>
               <button type="button" class="btn-ghost" id="closeDlMenuBtn" style="padding:3px 8px;min-height:28px;">关闭</button>
             </div>
 
-            <a class="dl-zip-hero" href="./assets/壹-取之有界-候选原图全集-300DPI.zip" download="壹-取之有界-候选原图全集-300DPI.zip">
-              <div>
-                📦 一键打包下载全部原图（ZIP 全集）
-                <span class="sub">含方案 A/B 无损 PNG + 参赛 300DPI JPG + C/D 原稿（共 36.6MB）</span>
-              </div>
-              <span>立即保存 ⬇</span>
-            </a>
+            <div class="dl-zip-grid">
+              <a class="dl-zip-hero" href="./assets/壹-取之有界-候选原图全集-300DPI.zip" download="壹-取之有界-候选原图全集-300DPI.zip">
+                <div>
+                  📦 第一联《壹·取之有界》原图全集 ZIP
+                  <span class="sub">含方案 A/B 无损 PNG + 参赛 300DPI JPG + C/D 原稿（36.6 MB）</span>
+                </div>
+                <span>保存《壹》⬇</span>
+              </a>
 
+              <a class="dl-zip-hero p2-zip" href="./assets/贰-外物非缺-候选原图全集-300DPI.zip" download="贰-外物非缺-候选原图全集-300DPI.zip">
+                <div>
+                  📦 第二联《贰·外物非缺》原图全集 ZIP
+                  <span class="sub">含方案 A 代码水 + 方案 B 纯水 300DPI PNG/JPG + C/D 原稿（44.7 MB）</span>
+                </div>
+                <span>保存《贰》⬇</span>
+              </a>
+            </div>
+
+            <div class="dl-group-title">
+              <span>第一联 · 《壹·取之有界》（6 文件）</span>
+              <span>3508×4961 · 300DPI</span>
+            </div>
             <div class="dl-file-list">
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">方案 A · 山门水波代码版</div>
+                  <div class="fname">壹 · 方案 A · 山门水波代码版</div>
                   <div class="fmeta">3508×4961px · 300DPI 完稿</div>
                 </div>
                 <div class="dl-links-pair">
@@ -2056,7 +2278,7 @@
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">方案 B · 纯天然宋水无代码版</div>
+                  <div class="fname">壹 · 方案 B · 纯天然宋水无代码版</div>
                   <div class="fmeta">3508×4961px · 300DPI 完稿</div>
                 </div>
                 <div class="dl-links-pair">
@@ -2067,27 +2289,57 @@
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">方案 C · 千门万阶纯水原稿</div>
-                  <div class="fmeta">DSC_0001-1.png · 2.21MB</div>
+                  <div class="fname">壹 · 方案 C / D 对照原稿</div>
+                  <div class="fmeta">千门纯水原稿 · 视窗叠浪原稿</div>
                 </div>
                 <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/DSC_0001-1.png" download="DSC_0001-1.png">下载原图</a>
+                  <a class="dl-mini-a" href="./assets/originals/DSC_0001-1.png" download="DSC_0001-1.png">方案C</a>
+                  <a class="dl-mini-a" href="./assets/originals/DSC_0001.png" download="DSC_0001.png">方案D</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="dl-group-title p2">
+              <span>第二联 · 《贰·外物非缺》（6 文件）</span>
+              <span>3508×4961 · 300DPI</span>
+            </div>
+            <div class="dl-file-list">
+              <div class="dl-file-row">
+                <div>
+                  <div class="fname">贰 · 方案 A · 盘石抚琴水波代码版</div>
+                  <div class="fmeta">3508×4961px · 300DPI 完稿</div>
+                </div>
+                <div class="dl-links-pair">
+                  <a class="dl-mini-a primary" href="./assets/originals/贰-外物非缺-A3超清300DPI水波代码版.png" download="贰-外物非缺-A3超清300DPI水波代码版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-A3水波代码参赛版-300DPI.jpg" download="贰-外物非缺-A3水波代码参赛版-300DPI.jpg">参赛JPG</a>
                 </div>
               </div>
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">方案 D · 视窗叠浪画屏原稿</div>
-                  <div class="fmeta">DSC_0001.png · 2.25MB</div>
+                  <div class="fname">贰 · 方案 B · 盘石抚琴纯水无代码版</div>
+                  <div class="fmeta">3508×4961px · 300DPI 完稿</div>
                 </div>
                 <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/DSC_0001.png" download="DSC_0001.png">下载原图</a>
+                  <a class="dl-mini-a primary" href="./assets/originals/贰-外物非缺-A3超清300DPI纯水无代码版.png" download="贰-外物非缺-A3超清300DPI纯水无代码版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-A3纯水无代码参赛版-300DPI.jpg" download="贰-外物非缺-A3纯水无代码参赛版-300DPI.jpg">参赛JPG</a>
+                </div>
+              </div>
+
+              <div class="dl-file-row">
+                <div>
+                  <div class="fname">贰 · 方案 C / D 对照原稿</div>
+                  <div class="fmeta">倚石浅酌原稿 · 负手临风原稿</div>
+                </div>
+                <div class="dl-links-pair">
+                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-候选C-倚石浅酌原稿.png" download="贰-外物非缺-候选C-倚石浅酌原稿.png">方案C</a>
+                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-候选D-负手临风原稿.png" download="贰-外物非缺-候选D-负手临风原稿.png">方案D</a>
                 </div>
               </div>
             </div>
 
             <div class="wx-dl-tip" id="wxDlTip">
-              💡 手机提示：若在微信内置窗口点击未弹出下载，请点右上角 <strong>··· → 在默认浏览器打开</strong> 即可满速下载 ZIP 全集；也可点开任意海报大图长按保存相册。
+              💡 手机提示：点击顶部「一键下载全部原图」将自动连下《壹》《贰》两个原图全集包；若微信内置浏览器拦截多文件下载，可在上方分别点击保存《壹》《贰》ZIP，或点右上角 <strong>··· → 在默认浏览器打开</strong>。
             </div>
           </div>
         </div>
@@ -2104,7 +2356,8 @@
         跳出传统“节约环保、日常断舍离”的浅层劝导，直击当下<strong>海量商品、爆炸信息流、无限机会选项</strong>中“越多越好”的惯性思维。以当代雾霭青黛东方写意山水为审美母体，融合庄禅古典哲思与现代超现实隐秘同构，通过<strong>「壹·取之有界 → 贰·外物非缺 → 叁·满中取乐」</strong>层层递进，诠释主动划界、不随外物攀比、于丰盈中择取本心真乐的生活态度。
       </p>
       <div class="hero-quick-jump">
-        <a class="btn-hero-jump" href="#sec-poster1">👉 直达《壹·取之有界》四版比选投票</a>
+        <a class="btn-hero-jump" href="#sec-poster1">👉 《壹·取之有界》四版比选</a>
+        <a class="btn-hero-jump" href="#sec-poster2">👉 《贰·外物非缺》代码水 vs 纯水比选</a>
         <a class="btn-hero-jump ghost" href="#sec-review">📋 填写核对单并一键复制反馈</a>
       </div>
       <div class="spec-strip">
@@ -2121,8 +2374,8 @@
           <div class="v">正式版面纯中文（零英文）+ 双小印</div>
         </div>
         <div class="spec-pill">
-          <div class="k">官方评分权重</div>
-          <div class="v">创新30% · 切题20% · 艺术20% · 完整20% · 应用10%</div>
+          <div class="k">当前实出进度</div>
+          <div class="v">《壹》《贰》均已完成代码水+纯水 300DPI 双版</div>
         </div>
       </div>
     </section>
@@ -2149,7 +2402,7 @@
             <div class="step-box step-2">
               <span class="step-tag">第二阶段 · 藏锋芒</span>
               <h4>雾中过剩元素隐秘同构</h4>
-              <p>基于锁定母图，在浓雾掩映处以同色系微缩体积植入<strong>商品盒岩、选择窄门、代码流光水纹</strong>——远看是空灵山水，近看惊觉漫山遍水皆过剩洪流。</p>
+              <p>基于锁定母图，在浓雾掩映处以同色系微缩体积植入<strong>商品盒岩、选择窄门、重楼蜃景与随波代码流</strong>——远看是空灵山水，近看惊觉漫山遍水皆过剩洪流。</p>
             </div>
           </div>
 
@@ -2189,8 +2442,8 @@
               <span class="a3-eyebrow">过剩时代的“适度”</span>
               <span class="seal-badge" style="width:19px;height:19px;font-size:10.5px;">壹</span>
             </div>
-            <div class="a3-mid-note">冷青黛浓雾包裹“过剩同构景观”<br/>（山林/楼阁/河道）</div>
-            <div class="a3-AccentDot" title="水中幻日暖光"></div>
+            <div class="a3-mid-note">冷青黛浓雾包裹“过剩同构景观”<br/>（山林/重楼/江浪）</div>
+            <div class="a3-AccentDot" title="水中幻日/烘云小月暖光"></div>
             <div class="a3-BranchDot">唯一真实暖色点睛</div>
             <div class="a3-bottom-block">
               <div class="a3-vertical-group">
@@ -2212,7 +2465,7 @@
     <section id="sec-triptych" class="section">
       <div class="section-head">
         <h2 class="section-title"><span class="section-num">PART 02</span>三联分主题完整定稿方案（壹 · 贰 · 叁）</h2>
-        <span class="section-desc">各级标题、古文题跋、地脚 6+6 对仗箴言均已逐字定稿</span>
+        <span class="section-desc">《壹》《贰》均已实出 300DPI 代码水与纯水双版成稿，下方可同屏检验系列成套效果</span>
       </div>
 
       <div class="triptych-grid">
@@ -2248,7 +2501,7 @@
           </div>
         </article>
 
-        <article class="poster-card">
+        <article class="poster-card active-focus">
           <div class="poster-card-top">
             <div>
               <div class="poster-title-row">
@@ -2258,7 +2511,7 @@
               </div>
               <div style="font-size:12.5px;color:var(--ink-muted);">第二重：斩断外在参照，消解匮乏焦虑</div>
             </div>
-            <span class="poster-stage-pill">方案已锁定</span>
+            <a href="#sec-poster2" class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">四版成稿待比选 ↓</a>
           </div>
           <div class="poster-card-body">
             <div class="quote-panel">
@@ -2271,11 +2524,11 @@
             </div>
             <div class="kv-list">
               <div class="kv-item"><strong>核心破题：</strong>世界能给多少，不该成为判断自己缺多少的标尺；放下攀比挂碍，当下四时本自圆满。</div>
-              <div class="kv-item"><strong>空间比例：</strong>40% 顶部浓雾高处浮华蜃景 + 60% 中下部澄澈雾白漫步圆境。</div>
+              <div class="kv-item"><strong>空间比例：</strong>40% 顶部浓雾重楼车马蜃景 + 60% 寒江苍崖抚琴圆境。</div>
             </div>
             <div class="contrast-split">
-              <div class="tag-excess"><strong>【过剩场 · 顶部远雾】</strong>上方翻涌青黛雾海半掩重楼高塔虚影（同构为无限攀升的商品盒塔、分岔天梯与翻飞信息流云带，喻“心头攀比闲事”）。</div>
-              <div class="tag-modest"><strong>【适度境 · 中下留白】</strong>素衣行者背对上方蜃景、两手空空从容漫步，身周自然环绕<strong>一枝暖红春花、夏风竹影、澄明秋月、远岫微雪</strong>四时真境。</div>
+              <div class="tag-excess"><strong>【过剩场 · 顶部云海】</strong>上方翻涌青黛浓雾半掩层叠琼楼高阁与长桥车马熙攘虚影，寒江可选随波代码暗纹或澄明纯水。</div>
+              <div class="tag-modest"><strong>【适度境 · 寒江盘石】</strong>素衣高士背对漫天繁华、盘石抚素琴怡然自足，身畔相伴<strong>覆雪暖红冬梅、清风夏竹与江天烘云初升小月</strong>。</div>
             </div>
           </div>
         </article>
@@ -2307,10 +2560,55 @@
             </div>
             <div class="contrast-split">
               <div class="tag-excess"><strong>【过剩场 · 上方高台】</strong>无破墙阻隔，雾霭高台敞开堆叠礼盒群、信息流瀑与重重选择拱门（微人负重匆忙穿行）。</div>
-              <div class="tag-modest"><strong>【适度境 · 竹巷留白】</strong>竹径入口木架随意搭着<strong>主动解下的华美暖红锦裘</strong>；下方竹影间矮几仅置洁净<strong>一竹箪、一木瓢</strong>，主人公临风抚素琴展卷自乐。</div>
+              <div class="tag-modest"><strong>【适度境 · 竹巷留白】</strong>竹径入口木架随意搭着<strong>主动解下的华美暖红锦裘</strong>；下方竹影间矮几仅置洁净<strong>一竹箪、一木瓢</strong>，主人公临风展卷烹茶自乐。</div>
             </div>
           </div>
         </article>
+      </div>
+
+      <!-- 新增：壹 × 贰 双联同屏成套并置与像素级同轴标尺检视台 -->
+      <div class="diptych-board" id="seriesPairBoard">
+        <div class="diptych-head">
+          <h3>
+            <span>《壹·取之有界》×《贰·外物非缺》双联成套并置预览</span>
+            <span class="cpill ok">实时联动下方选版</span>
+          </h3>
+          <div class="diptych-controls">
+            <button type="button" class="preset-pill" data-pair-preset="A-2A">统一代码水 (A+A)</button>
+            <button type="button" class="preset-pill" data-pair-preset="B-2B">统一纯天然水 (B+B)</button>
+            <button type="button" class="preset-pill" data-pair-preset="A-2B">壹代码水 + 贰纯水 (A+B)</button>
+            <button type="button" class="preset-pill ruler-btn" id="toggleRulerBtn">📏 显示排版同轴标尺线</button>
+          </div>
+        </div>
+
+        <div class="diptych-stage" id="diptychStage">
+          <div class="diptych-slot" id="diptychSlot1" title="点击放大检视第一联当前选定版本">
+            <div class="diptych-img-wrap">
+              <img id="diptychImg1" src="./assets/previews/plan_a.webp" alt="第一联当前选定版本预览" />
+            </div>
+            <div class="diptych-slot-cap">
+              <span id="diptychCap1">壹 · 方案 A · 水波代码版</span>
+              <span>⊕ 放大</span>
+            </div>
+          </div>
+          <div class="diptych-slot" id="diptychSlot2" title="点击放大检视第二联当前选定版本">
+            <div class="diptych-img-wrap">
+              <img id="diptychImg2" src="./assets/previews/p2_plan_a.webp" alt="第二联当前选定版本预览" />
+            </div>
+            <div class="diptych-slot-cap">
+              <span id="diptychCap2">贰 · 方案 A · 水波代码版</span>
+              <span>⊕ 放大</span>
+            </div>
+          </div>
+
+          <div class="diptych-rulers" aria-hidden="true">
+            <div class="ruler-line" style="top:3.3%;"><span>天头眉题 + 壹/贰朱砂印同轴线</span></div>
+            <div class="ruler-line" style="top:69.7%;"><span>竖排大号主标题起首同轴线</span></div>
+            <div class="ruler-line" style="top:91.8%;"><span>「适度」朱文押脚印同轴线</span></div>
+            <div class="ruler-line" style="top:96.8%;"><span>地脚 6+6 现代对仗箴言基线</span></div>
+          </div>
+        </div>
+        <p class="viewer-hint">点击上方预设可一键对比「双联代码水成套 vs 双联纯水成套 vs 递进净心组合」· 开启标尺可核验四级中文与双印像素级对齐</p>
       </div>
 
       <div class="table-scroll">
@@ -2334,7 +2632,7 @@
               <td data-label="版面层级"><strong>2. 竖排大号主标题 + 押脚印</strong></td>
               <td data-label="固定落位坐标">左下浅云雾白留白区固定竖轴</td>
               <td data-label="三联逐字内容"><code>取之有界</code> / <code>外物非缺</code> / <code>满中取乐</code><br/>末字右下旁侧钤朱文细边小方印 <code>适度</code></td>
-              <td data-label="推荐字体">高对比刻本感人文宋体（汇文明朝体 / 思源宋体 Bold），深浓炭墨色；印章仅占主标单字约 40% 宽</td>
+              <td data-label="推荐字体">高对比刻本感人文宋体（思源宋体 Bold），深浓炭墨色；印章精准落于主标第 4 字右下角</td>
             </tr>
             <tr>
               <td data-label="版面层级"><strong>3. 竖排双列古文题跋</strong></td>
@@ -2353,27 +2651,26 @@
       </div>
     </section>
 
+    <!-- ==================== PART 03: 海报 1 《壹·取之有界》 ==================== -->
     <section id="sec-poster1" class="section">
       <div class="section-head">
         <h2 class="section-title"><span class="section-num">PART 03</span>第一张《壹·取之有界》四版实出比选与两阶段执行细则</h2>
-        <span class="section-desc">请点击画幅放大对比细节，选定您最认可的第一联定稿版本（选择结果将自动同步至底部核对单）</span>
+        <span class="section-desc">请点击画幅放大对比细节，选定您最认可的第一联定稿版本（选择结果自动同步至双联并置台与底部核对单）</span>
       </div>
 
-      <!-- 3A. 四版实出成稿比选墙 + 双版本同屏拉杆细节对比 -->
       <div class="cand-board">
         <div class="cand-board-top">
           <h3>
             <span>《壹·取之有界》四版候选方案对比</span>
             <span class="chosen-live-pill" id="chosenLiveBadge">✓ 当前选定：方案 A · 水波代码版</span>
           </h3>
-          <div class="mob-col-switch" id="mobColSwitch" aria-label="手机视图列数切换">
+          <div class="mob-col-switch" id="mobColSwitch" aria-label="第一联手机视图列数切换">
             <button type="button" data-cols="2" class="is-on">双列同屏</button>
             <button type="button" data-cols="1">单列大图</button>
           </div>
         </div>
 
         <div class="cand-grid" id="candGrid">
-          <!-- Plan A -->
           <article class="cand-card is-selected" data-ver="A">
             <div class="cand-thumb" data-open-sheet="A">
               <img src="./assets/previews/plan_a.webp" alt="方案A：山门引众·水波代码版" loading="eager" />
@@ -2397,7 +2694,6 @@
             </div>
           </article>
 
-          <!-- Plan B -->
           <article class="cand-card" data-ver="B">
             <div class="cand-thumb" data-open-sheet="B">
               <img src="./assets/previews/plan_b.webp" alt="方案B：山门引众·纯水无代码版" loading="eager" />
@@ -2421,7 +2717,6 @@
             </div>
           </article>
 
-          <!-- Plan C -->
           <article class="cand-card" data-ver="C">
             <div class="cand-thumb" data-open-sheet="C">
               <img src="./assets/previews/plan_c.webp" alt="方案C：千门万阶·纯水无代码原稿" loading="lazy" />
@@ -2445,7 +2740,6 @@
             </div>
           </article>
 
-          <!-- Plan D -->
           <article class="cand-card" data-ver="D">
             <div class="cand-thumb" data-open-sheet="D">
               <img src="./assets/previews/plan_d.webp" alt="方案D：DSC_0001 视窗叠浪超现实原稿" loading="lazy" />
@@ -2470,19 +2764,18 @@
           </article>
         </div>
 
-        <!-- 3B. 双版本同屏拉杆细节对比 -->
         <div class="compare-panel">
           <div class="compare-bar">
             <div class="compare-selectors">
               <span>↔ 左右拉杆同屏对比：</span>
-              <select class="cmp-select" id="cmpLeftSelect" aria-label="左侧对比版本">
+              <select class="cmp-select" id="cmpLeftSelect" aria-label="第一联左侧对比版本">
                 <option value="A" selected>左：方案 A（水波代码版）</option>
                 <option value="B">左：方案 B（纯水无代码版）</option>
                 <option value="C">左：方案 C（千门纯水原稿）</option>
                 <option value="D">左：方案 D（视窗叠浪原稿）</option>
               </select>
               <span class="vs-sep">VS</span>
-              <select class="cmp-select" id="cmpRightSelect" aria-label="右侧对比版本">
+              <select class="cmp-select" id="cmpRightSelect" aria-label="第一联右侧对比版本">
                 <option value="A">右：方案 A（水波代码版）</option>
                 <option value="B" selected>右：方案 B（纯水无代码版）</option>
                 <option value="C">右：方案 C（千门纯水原稿）</option>
@@ -2494,25 +2787,24 @@
 
           <div class="split-viewport" id="splitViewport">
             <div class="split-layer layer-right">
-              <img id="cmpRightImg" src="./assets/previews/plan_b.webp" alt="右侧对比图" />
+              <img id="cmpRightImg" src="./assets/previews/plan_b.webp" alt="第一联右侧对比图" />
             </div>
             <div class="split-layer layer-left">
-              <img id="cmpLeftImg" src="./assets/previews/plan_a.webp" alt="左侧对比图" />
+              <img id="cmpLeftImg" src="./assets/previews/plan_a.webp" alt="第一联左侧对比图" />
             </div>
             <span class="split-tag left" id="cmpLeftTag">方案 A · 水波代码</span>
             <span class="split-tag right" id="cmpRightTag">方案 B · 纯水无码</span>
             <div class="split-divider"></div>
             <div class="split-knob" title="左右拖动滑块对比细节">⇆</div>
           </div>
-          <p class="viewer-hint">手指或鼠标左右拖动滑块，同屏比对「水波代码暗纹 vs 纯天然宋水」及山体细节差异</p>
+          <p class="viewer-hint">手指或鼠标左右拖动滑块，同屏比对《壹·取之有界》「水波代码暗纹 vs 纯天然宋水」及山体细节差异</p>
         </div>
       </div>
 
-      <!-- 3C. 原版两阶段分区联动细则（100% 保留） -->
       <div class="p1-deep-grid">
         <aside class="mother-viewer">
           <div class="viewer-toolbar">
-            <div class="stage-src-pills" role="tablist" aria-label="切换画幅底图">
+            <div class="stage-src-pills" role="tablist" aria-label="切换第一联画幅底图">
               <button type="button" class="stage-src-btn" data-stage-src="mother">阶段一母图</button>
               <button type="button" class="stage-src-btn is-active" data-stage-src="A">方案A 代码水</button>
               <button type="button" class="stage-src-btn" data-stage-src="B">方案B 纯水</button>
@@ -2615,10 +2907,276 @@
       </div>
     </section>
 
+    <!-- ==================== PART 04: 海报 2 《贰·外物非缺》（100% 对称复刻海报 1 架构） ==================== -->
+    <section id="sec-poster2" class="section">
+      <div class="section-head">
+        <h2 class="section-title"><span class="section-num">PART 04</span>第二张《贰·外物非缺》四版实出比选与两阶段执行细则</h2>
+        <span class="section-desc">完整对标第一联配置：同时提供 300DPI「水波代码版」与「纯水无代码版」及两版姿态演进原稿供同屏比选</span>
+      </div>
+
+      <!-- 4A. 四版实出成稿比选墙 -->
+      <div class="cand-board">
+        <div class="cand-board-top">
+          <h3>
+            <span>《贰·外物非缺》四版候选方案对比</span>
+            <span class="chosen-live-pill" id="chosenLiveBadge2">✓ 当前选定：方案 A · 水波代码版</span>
+          </h3>
+          <div class="mob-col-switch" id="mobColSwitch2" aria-label="第二联手机视图列数切换">
+            <button type="button" data-cols2="2" class="is-on">双列同屏</button>
+            <button type="button" data-cols2="1">单列大图</button>
+          </div>
+        </div>
+
+        <div class="cand-grid" id="candGrid2">
+          <!-- Plan 2A -->
+          <article class="cand-card is-selected" data-ver2="2A">
+            <div class="cand-thumb" data-open-sheet="2A">
+              <img src="./assets/previews/p2_plan_a.webp" alt="贰·方案A：盘石抚琴·水波代码版" loading="eager" />
+              <span class="cand-letter-tag">方案 A</span>
+              <span class="cand-selected-flag">✓ 已选定稿</span>
+              <span class="cand-zoom-chip">⊕ 点图放大</span>
+            </div>
+            <div class="cand-body">
+              <div class="cand-title">盘石抚琴 · 水波代码版</div>
+              <div class="cand-pills">
+                <span class="cpill ok">300DPI 超清完稿</span>
+                <span class="cpill">随波代码暗纹</span>
+              </div>
+              <p class="cand-desc">
+                顶部青黛云雾半掩重楼车马熙攘，寒江融入随三维水波透视折光的半透明 <code>01</code> 比特流暗纹，与第一联水波代码形成严整系列呼应；高士盘石抚琴、覆雪红梅点睛。
+              </p>
+              <div class="cand-actions">
+                <button type="button" class="btn-pick-cand" data-pick2="2A">✓ 已选此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/贰-外物非缺-A3超清300DPI水波代码版.png" download="贰-外物非缺-A3超清300DPI水波代码版.png">⬇ 原图</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plan 2B -->
+          <article class="cand-card" data-ver2="2B">
+            <div class="cand-thumb" data-open-sheet="2B">
+              <img src="./assets/previews/p2_plan_b.webp" alt="贰·方案B：盘石抚琴·纯水无代码版" loading="eager" />
+              <span class="cand-letter-tag">方案 B</span>
+              <span class="cand-selected-flag">✓ 已选定稿</span>
+              <span class="cand-zoom-chip">⊕ 点图放大</span>
+            </div>
+            <div class="cand-body">
+              <div class="cand-title">盘石抚琴 · 纯水无代码版</div>
+              <div class="cand-pills">
+                <span class="cpill ok">300DPI 超清完稿</span>
+                <span class="cpill warm">零代码纯真水</span>
+              </div>
+              <p class="cand-desc">
+                与方案 A 像素级同源底图与双印排版，<strong>江面不做任何数字代码替代</strong>，完整保留宋画寒江澄明月波与暖金水路，直契“若无闲事挂心头”的空明禅意。
+              </p>
+              <div class="cand-actions">
+                <button type="button" class="btn-pick-cand" data-pick2="2B">选定此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/贰-外物非缺-A3超清300DPI纯水无代码版.png" download="贰-外物非缺-A3超清300DPI纯水无代码版.png">⬇ 原图</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plan 2C -->
+          <article class="cand-card" data-ver2="2C">
+            <div class="cand-thumb" data-open-sheet="2C">
+              <img src="./assets/previews/p2_plan_c.webp" alt="贰·方案C：倚石浅酌·执杯邀月原稿" loading="lazy" />
+              <span class="cand-letter-tag">方案 C</span>
+              <span class="cand-selected-flag">✓ 已选定稿</span>
+              <span class="cand-zoom-chip">⊕ 点图放大</span>
+            </div>
+            <div class="cand-body">
+              <div class="cand-title">倚石浅酌 · 执杯微醺原稿</div>
+              <div class="cand-pills">
+                <span class="cpill">浅酌微醺姿态</span>
+                <span class="cpill warm">纯水对照稿</span>
+              </div>
+              <p class="cand-desc">
+                “自身非缺”三态推演原稿之一：高士斜倚苍岩，一壶淡酒浅酌微醺，松弛旷达（若偏好此版姿态，可按同标准叠加覆雪红梅与 300DPI 同轴精排）。
+              </p>
+              <div class="cand-actions">
+                <button type="button" class="btn-pick-cand" data-pick2="2C">选定此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/贰-外物非缺-候选C-倚石浅酌原稿.png" download="贰-外物非缺-候选C-倚石浅酌原稿.png">⬇ 原图</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plan 2D -->
+          <article class="cand-card" data-ver2="2D">
+            <div class="cand-thumb" data-open-sheet="2D">
+              <img src="./assets/previews/p2_plan_d.webp" alt="贰·方案D：负手临风·苍崖独立原稿" loading="lazy" />
+              <span class="cand-letter-tag">方案 D</span>
+              <span class="cand-selected-flag">✓ 已选定稿</span>
+              <span class="cand-zoom-chip">⊕ 点图放大</span>
+            </div>
+            <div class="cand-body">
+              <div class="cand-title">负手临风 · 苍崖独立原稿</div>
+              <div class="cand-pills">
+                <span class="cpill">负手而立剪影</span>
+                <span class="cpill warm">冷峻高留白</span>
+              </div>
+              <p class="cand-desc">
+                “自身非缺”三态推演原稿之二：高士负手立于江岸孤石，衣袂临风，骨相清绝疏朗；作为完整创作比选序列存档供评审参考。
+              </p>
+              <div class="cand-actions">
+                <button type="button" class="btn-pick-cand" data-pick2="2D">选定此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/贰-外物非缺-候选D-负手临风原稿.png" download="贰-外物非缺-候选D-负手临风原稿.png">⬇ 原图</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4B. 第二联双版本同屏拉杆细节对比 -->
+        <div class="compare-panel">
+          <div class="compare-bar">
+            <div class="compare-selectors">
+              <span>↔ 左右拉杆同屏对比：</span>
+              <select class="cmp-select" id="cmpLeftSelect2" aria-label="第二联左侧对比版本">
+                <option value="2A" selected>左：方案 A（盘石抚琴·水波代码版）</option>
+                <option value="2B">左：方案 B（盘石抚琴·纯水无代码版）</option>
+                <option value="2C">左：方案 C（倚石浅酌原稿）</option>
+                <option value="2D">左：方案 D（负手临风原稿）</option>
+                <option value="2mother">左：阶段一无字母图</option>
+              </select>
+              <span class="vs-sep">VS</span>
+              <select class="cmp-select" id="cmpRightSelect2" aria-label="第二联右侧对比版本">
+                <option value="2A">右：方案 A（盘石抚琴·水波代码版）</option>
+                <option value="2B" selected>右：方案 B（盘石抚琴·纯水无代码版）</option>
+                <option value="2C">右：方案 C（倚石浅酌原稿）</option>
+                <option value="2D">右：方案 D（负手临风原稿）</option>
+                <option value="2mother">右：阶段一无字母图</option>
+              </select>
+            </div>
+            <button type="button" class="btn-river-zoom" id="riverMacroBtn2">⊕ 切换寒江水波与古琴 2.4× 微距对比</button>
+          </div>
+
+          <div class="split-viewport" id="splitViewport2">
+            <div class="split-layer layer-right">
+              <img id="cmpRightImg2" src="./assets/previews/p2_plan_b.webp" alt="第二联右侧对比图" />
+            </div>
+            <div class="split-layer layer-left">
+              <img id="cmpLeftImg2" src="./assets/previews/p2_plan_a.webp" alt="第二联左侧对比图" />
+            </div>
+            <span class="split-tag left" id="cmpLeftTag2">方案 A · 水波代码</span>
+            <span class="split-tag right" id="cmpRightTag2">方案 B · 纯水无码</span>
+            <div class="split-divider"></div>
+            <div class="split-knob" title="左右拖动滑块对比细节">⇆</div>
+          </div>
+          <p class="viewer-hint">方案 A 与方案 B 除江面水波外 100% 像素级静止锁死——拖动滑块可丝滑检视「三维折光代码水波 vs 宋画澄明真水」差异</p>
+        </div>
+      </div>
+
+      <!-- 4C. 第二联两阶段分区联动细则 -->
+      <div class="p1-deep-grid" id="p2DeepGrid">
+        <aside class="mother-viewer">
+          <div class="viewer-toolbar">
+            <div class="stage-src-pills" role="tablist" aria-label="切换第二联画幅底图">
+              <button type="button" class="stage-src-btn" data-stage2-src="2mother">阶段一母图</button>
+              <button type="button" class="stage-src-btn is-active" data-stage2-src="2A">方案A 代码水</button>
+              <button type="button" class="stage-src-btn" data-stage2-src="2B">方案B 纯水</button>
+            </div>
+            <button type="button" class="btn-ghost" id="toggleMarkersBtn2">隐藏圆标</button>
+          </div>
+
+          <div class="img-stage" id="posterStage2" title="点击放大查看第二联高清画幅">
+            <img id="motherImg2" src="./assets/previews/p2_plan_a.webp" alt="《贰·外物非缺》分区联动检视图" />
+            <button type="button" class="hotspot is-active" data-zone2="1" style="left:48%;top:16%;" aria-label="区域1：顶部云海重楼车马蜃景">①</button>
+            <button type="button" class="hotspot" data-zone2="2" style="left:53%;top:43%;" aria-label="区域2：背后江天烘云初升小月">②</button>
+            <button type="button" class="hotspot" data-zone2="3" style="left:41%;top:64%;" aria-label="区域3：寒江水面代码波与纯水比选区">③</button>
+            <button type="button" class="hotspot protect" data-zone2="4" style="left:77%;top:66%;" aria-label="区域4：盘石抚琴高士与覆雪红梅保护区">④</button>
+          </div>
+
+          <div class="viewer-hint">点击图中 ①～④ 圆标联动右侧细则 · 上方按钮可秒切无字母图 / 方案A / 方案B</div>
+        </aside>
+
+        <div>
+          <div class="phase-block">
+            <div class="phase-header">
+              <h3>第一阶段（已完成）：五轮推演锁定的「外物非缺」四大基底</h3>
+              <span class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">意境与坐标已核验锁定</span>
+            </div>
+            <div class="locked-grid">
+              <div class="locked-item">
+                <strong>1. 上繁下简 40% : 60% 雾退白生格局</strong>
+                顶部 40% 青黛浓雾半掩琼楼高阁与长桥车马熙攘虚影（外物之多），中下部 60% 化作浩渺寒江与澄明留白，与第一联 65% 浓雾形成清晰视觉退让。
+              </div>
+              <div class="locked-item">
+                <strong>2. 三态比选定鼎「盘石抚琴」自身非缺</strong>
+                经负手临风、倚石浅酌、盘石抚琴三稿实出严选，最终锁定高士背对繁华、于苍崖盘膝抚素琴之姿——以专注内足的精神定力直观呈现“自身非缺”。
+              </div>
+              <div class="locked-item">
+                <strong>3. 背后烘云小月 + 覆雪红梅凑齐四时</strong>
+                收敛早期夺主大满月，将秋月缩小退于高士背后水天薄霭中温柔烘托；近景暖红寒梅枝头覆上洁白积雪，与夏竹、秋月自然点齐四时好景。
+              </div>
+              <div class="locked-item">
+                <strong>4. 像素级复刻第一联四级中文与双印坐标</strong>
+                零英文纯净版面：天头眉题、右上「贰」白文印、左下「外物非缺」配「适度」朱文小印（精准落于“缺”字右下角）及地脚箴言与第一联严丝合缝同轴。
+              </div>
+            </div>
+          </div>
+
+          <div class="phase-block" style="margin-bottom:0;">
+            <div class="phase-header">
+              <h3>第二阶段（分区对照）：四区视觉叙事与水波双版执行细则</h3>
+              <span class="poster-stage-pill" style="background:var(--apricot-soft);color:var(--russet);">外物虽繁 · 本心自足</span>
+            </div>
+            <p style="font-size:13.2px;color:var(--ink-body);margin-bottom:14px;">
+              严格锁死第一阶段纯景母图的<strong>云海楼阁、烘云小月、抚琴高士、覆雪红梅与双印排版</strong>，在江面同源派生代码水与纯水双版：
+            </p>
+
+            <div class="zone-list" id="zoneList2">
+              <div class="zone-card is-active" data-zone2="1">
+                <div class="zone-head">
+                  <div class="zone-title"><span class="zone-index">1</span>顶部青黛云海重楼与长桥车马 → 具象化「世间之多与闲事挂碍」</div>
+                  <span class="zone-badge">40% 远雾蜃景 · 冷青灰低对比</span>
+                </div>
+                <p class="zone-desc">
+                  以层叠高耸的楼台殿阁与桥上络绎不绝的车马人流隐喻外在名利场的丰饶与攀比喧嚣；下半部被绵密江雾自然托起隔断，高士背向而坐、不为所动。
+                </p>
+                <div class="zone-redline">防翻车红线：顶部楼阁必须保持冷青黛水墨雾霭空气透视，绝不施以抢眼暖金高光以免头重脚轻。</div>
+              </div>
+
+              <div class="zone-card" data-zone2="2">
+                <div class="zone-head">
+                  <div class="zone-title"><span class="zone-index">2</span>高士背后江天烘云初升小月 → 调和冷暖气韵的「澄明秋月」</div>
+                  <span class="zone-badge">烘云托月 · 尺度克制</span>
+                </div>
+                <p class="zone-desc">
+                  小轮暖白圆月置于画面中轴偏水天交界薄雾间，月晕柔和洒下淡金水路，既与第一联江心暖日遥相呼应，又绝不抢夺右侧抚琴人物与红梅的视觉重心。
+                </p>
+                <div class="zone-redline">防翻车红线：严禁画成顶天立地的巨型满月压迫人物头顶；月轮边缘须有水汽柔化过渡。</div>
+              </div>
+
+              <div class="zone-card" data-zone2="3">
+                <div class="zone-head">
+                  <div class="zone-title"><span class="zone-index">3</span>浩渺寒江月波 → 方案 A「水波代码」vs 方案 B「纯水留真」</div>
+                  <span class="zone-badge">核心分歧比选区</span>
+                </div>
+                <p class="zone-desc">
+                  <strong>方案 A</strong> 采用与第一联同源的三维正弦波法线折光算法，将半透明无斜杠 <code>0/1</code> 二进制流贴合江浪透视起伏（月光带呈温润香槟金、远岸雾带呈淡青瓷银）；<strong>方案 B</strong> 则 100% 保留宋画纯净寒江波光。两版并存供最终统一定夺。
+                </p>
+                <div class="zone-redline">防翻车红线：左下双列古文题跋背后自动做羽化避让，确保「春有百花秋有月…」每一笔清晰易读。</div>
+              </div>
+
+              <div class="zone-card zone-protect" data-zone2="4">
+                <div class="zone-head">
+                  <div class="zone-title"><span class="zone-index">4</span>盘石抚琴高士 + 覆雪红梅夏竹 + 左下排版区 → 「自身非缺保护区」</div>
+                  <span class="zone-badge">100% 笔墨真境 · 寸毫不改</span>
+                </div>
+                <p class="zone-desc" style="margin-bottom:0;">
+                  右岸苍石抚琴高士、清风翠竹、枝头覆雪暖红冬梅以及左下浅雾白四级中文双印区<strong>在方案 A 与方案 B 中保持 100% 像素级纯净一致</strong>，让“漫天外物喧嚣”与“指下清音自足”形成极具说服力的哲思收束。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PART 05: 方案核对单 ==================== -->
     <section id="sec-review" class="section">
       <div class="section-head">
-        <h2 class="section-title"><span class="section-num">PART 04</span>方案核对单与选版意见一键汇总</h2>
-        <span class="section-desc">核对人可直接点选喜欢的版本与每项结论，点击底部按钮即可一键复制整洁汇总发回微信/QQ</span>
+        <h2 class="section-title"><span class="section-num">PART 05</span>方案核对单与双联选版意见一键汇总</h2>
+        <span class="section-desc">核对人可直接点选《壹》《贰》各自喜欢的版本与每项结论，点击底部按钮即可一键复制整洁汇总</span>
       </div>
 
       <div class="review-card">
@@ -2634,9 +3192,9 @@
           <input type="text" class="note-input" placeholder="选填：该项补充想法或微调点…" />
         </div>
 
-        <div class="check-row" data-item="2. A3 纯中文四级版式与「壹/贰/叁 + 适度」双小印">
+        <div class="check-row" data-item="2. A3 纯中文四级版式与「壹/贰/叁 + 适度」双小印同轴制式">
           <div class="check-label">
-            <strong>2. A3 纯中文四级版式与「壹/贰/叁 + 适度」双小印</strong>
+            <strong>2. A3 纯中文四级版式与「壹/贰/叁 + 适度」双小印同轴制式</strong>
             <span>天头眉题、右上序号白文印、左下竖排主标+适度印+古文、地脚 6+6 对仗箴言</span>
           </div>
           <div class="status-group">
@@ -2649,7 +3207,7 @@
         <div class="check-row" data-item="3. 第一张《壹·取之有界》定稿版本选择">
           <div class="check-label">
             <strong>3. 第一张《壹·取之有界》定稿版本选择与画面效果</strong>
-            <span>请点选下方您最倾向作为参赛定稿的版本（与上方卡片同步）：</span>
+            <span>请点选下方您最倾向作为第一联参赛定稿的版本（与上方卡片实时同步）：</span>
             <div class="inline-ver-radios" id="reviewVerRadios">
               <button type="button" class="ver-radio-pill is-chosen" data-pick="A">方案A · 水波代码版</button>
               <button type="button" class="ver-radio-pill" data-pick="B">方案B · 纯水无代码版</button>
@@ -2661,25 +3219,31 @@
             <button type="button" class="status-btn active-ok" data-val="确认通过">确认通过</button>
             <button type="button" class="status-btn" data-val="建议微调">建议微调</button>
           </div>
-          <input type="text" class="note-input" placeholder="选填：为什么选该版，或局部微调建议…" />
+          <input type="text" class="note-input" placeholder="选填：对第一联选版或局部细节的备注…" />
         </div>
 
-        <div class="check-row" data-item="4. 第二张《贰·外物非缺》构图与文案方案">
+        <div class="check-row" data-item="4. 第二张《贰·外物非缺》定稿版本选择">
           <div class="check-label">
-            <strong>4. 第二张《贰·外物非缺》构图与文案方案</strong>
-            <span>顶部 40% 浮华重楼过剩蜃景 vs 下部 60% 背身空手漫步与春花夏竹秋月冬雪圆境</span>
+            <strong>4. 第二张《贰·外物非缺》定稿版本选择与画面效果</strong>
+            <span>请点选下方您最倾向作为第二联参赛定稿的版本（与上方卡片实时同步）：</span>
+            <div class="inline-ver-radios" id="reviewVerRadios2">
+              <button type="button" class="ver-radio-pill is-chosen" data-pick2="2A">方案A · 水波代码版</button>
+              <button type="button" class="ver-radio-pill" data-pick2="2B">方案B · 纯水无代码版</button>
+              <button type="button" class="ver-radio-pill" data-pick2="2C">方案C · 倚石浅酌原稿</button>
+              <button type="button" class="ver-radio-pill" data-pick2="2D">方案D · 负手临风原稿</button>
+            </div>
           </div>
           <div class="status-group">
             <button type="button" class="status-btn active-ok" data-val="确认通过">确认通过</button>
             <button type="button" class="status-btn" data-val="建议微调">建议微调</button>
           </div>
-          <input type="text" class="note-input" placeholder="选填：对第二张构图或意象的建议…" />
+          <input type="text" class="note-input" placeholder="选填：倾向代码水还是纯水，或局部微调建议…" />
         </div>
 
         <div class="check-row" data-item="5. 第三张《叁·满中取乐》构图与反清贫巧思">
           <div class="check-label">
             <strong>5. 第三张《叁·满中取乐》构图与反清贫巧思</strong>
-            <span>高台敞开繁华 + 竹径木架搭主动解下的暖红锦裘 + 竹影箪瓢抚琴展卷自乐</span>
+            <span>高台敞开繁华 + 竹径木架搭主动解下的暖红锦裘 + 竹影箪瓢展卷自乐</span>
           </div>
           <div class="status-group">
             <button type="button" class="status-btn active-ok" data-val="确认通过">确认通过</button>
@@ -2688,11 +3252,11 @@
           <input type="text" class="note-input" placeholder="选填：对第三张构图或细节的建议…" />
         </div>
 
-        <textarea class="global-note" id="globalNote" placeholder="整体补充意见（选填，例如优先级、风格尺度提醒等）…"></textarea>
+        <textarea class="global-note" id="globalNote" placeholder="整体补充意见（选填，例如《壹》《贰》统一用代码水还是纯水、第三张推进重点等）…"></textarea>
 
         <div class="action-bar">
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <button type="button" class="btn-primary" id="copySummaryBtn">📋 复制选版结论与修改意见</button>
+            <button type="button" class="btn-primary" id="copySummaryBtn">📋 复制双联选版结论与修改意见</button>
             <button type="button" class="btn-ghost" id="printBtn" style="padding:10px 15px;font-size:13px;">打印 / 导出 PDF</button>
           </div>
           <div class="toast-msg" id="toastMsg" role="status" aria-live="polite"></div>
@@ -2702,27 +3266,38 @@
 
   </main>
 
-  <!-- Mobile Bottom Frosted-Glass Thumb Navigation -->
+  <!-- Mobile Bottom Frosted-Glass Thumb Navigation (5 Sections) -->
   <nav class="mobile-thumb-nav" id="mobileThumbNav" aria-label="手机底部章节快速导航">
     <a class="mnav-item is-active" href="#sec-overview" data-sec="sec-overview">01 总纲</a>
     <a class="mnav-item" href="#sec-triptych" data-sec="sec-triptych">02 三联</a>
-    <a class="mnav-item" href="#sec-poster1" data-sec="sec-poster1" id="mobNavPickTab">03 选版(A)</a>
-    <a class="mnav-item" href="#sec-review" data-sec="sec-review">04 核对</a>
+    <a class="mnav-item" href="#sec-poster1" data-sec="sec-poster1" id="mobNavPickTab">03 壹(A)</a>
+    <a class="mnav-item" href="#sec-poster2" data-sec="sec-poster2" id="mobNavPickTab2">04 贰(A)</a>
+    <a class="mnav-item" href="#sec-review" data-sec="sec-review">05 核对</a>
   </nav>
 
-  <!-- L2 Bottom-Up HD Inspection & Quick-Switch Sheet -->
+  <!-- L2 Bottom-Up HD Inspection & Quick-Switch Sheet (Supports Poster 1 & Poster 2) -->
   <div class="sheet-backdrop" id="sheetBackdrop" aria-hidden="true">
     <div class="inspect-sheet" role="dialog" aria-modal="true" aria-label="海报高清放大与版本秒切检视台">
       <div class="sheet-topbar">
         <button type="button" class="btn-sheet-close" id="sheetCloseBtn">← 返回</button>
         <div class="sheet-tabs" id="sheetTabs">
-          <button type="button" class="sheet-tab is-active" data-sheet-ver="A">A 水波代码</button>
-          <button type="button" class="sheet-tab" data-sheet-ver="B">B 纯水无码</button>
-          <button type="button" class="sheet-tab" data-sheet-ver="C">C 千门纯水</button>
-          <button type="button" class="sheet-tab" data-sheet-ver="D">D 视窗叠浪</button>
-          <button type="button" class="sheet-tab" data-sheet-ver="mother">阶段一母图</button>
+          <!-- Poster 1 Tabs -->
+          <button type="button" class="sheet-tab is-active" data-poster-grp="1" data-sheet-ver="A">壹·A 代码水</button>
+          <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="B">壹·B 纯水</button>
+          <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="C">壹·C 千门</button>
+          <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="D">壹·D 视窗</button>
+          <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="mother">壹·母图</button>
+          <!-- Poster 2 Tabs -->
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2A" style="display:none;">贰·A 代码水</button>
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2B" style="display:none;">贰·B 纯水</button>
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2C" style="display:none;">贰·C 浅酌</button>
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2D" style="display:none;">贰·D 负手</button>
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2mother" style="display:none;">贰·母图</button>
         </div>
-        <button type="button" class="btn-sheet-zoom" id="sheetZoomBtn">⊕ 2.2× 细节</button>
+        <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
+          <button type="button" class="sheet-series-switch" id="sheetSeriesSwitchBtn">⇄ 切看《贰》</button>
+          <button type="button" class="btn-sheet-zoom" id="sheetZoomBtn">⊕ 2.2× 细节</button>
+        </div>
       </div>
 
       <div class="sheet-canvas" id="sheetCanvas">
@@ -2731,7 +3306,7 @@
 
       <div class="sheet-footbar">
         <div class="sheet-caption">
-          <strong id="sheetCapTitle">方案 A · 山门引众 · 水波代码版（A3 300DPI 完稿）</strong>
+          <strong id="sheetCapTitle">壹 · 方案 A · 山门引众 · 水波代码版（A3 300DPI 完稿）</strong>
           <span id="sheetCapSub">3508×4961px · 含随波起伏 01 二进制水纹 · 零错字精修版</span>
         </div>
         <div class="sheet-foot-btns">
@@ -2745,64 +3320,148 @@
   <script>
     (function () {
       const VERSIONS = {
+        // ===== Poster 1 =====
         A: {
+          poster: 1,
+          code: 'A',
           label: '方案 A · 水波代码版',
           shortTag: '方案 A · 水波代码',
-          fullTitle: '方案 A · 山门引众 · 水波代码版（A3 300DPI 完稿）',
+          diptychTag: '壹 · 方案 A · 水波代码版',
+          fullTitle: '《壹·取之有界》方案 A · 山门引众 · 水波代码版（A3 300DPI 完稿）',
           sub: '3508×4961px · 含随波起伏 01 二进制水纹 · 零错字精修版',
           preview: './assets/previews/plan_a.webp',
           dlHref: './assets/originals/壹-取之有界-A3超清300DPI无损版.png',
           dlName: '壹-取之有界-A3超清300DPI无损版.png'
         },
         B: {
+          poster: 1,
+          code: 'B',
           label: '方案 B · 纯水无代码版',
           shortTag: '方案 B · 纯水无码',
-          fullTitle: '方案 B · 山门引众 · 纯水无代码版（A3 300DPI 完稿）',
+          diptychTag: '壹 · 方案 B · 纯水无代码版',
+          fullTitle: '《壹·取之有界》方案 B · 山门引众 · 纯水无代码版（A3 300DPI 完稿）',
           sub: '3508×4961px · 100% 天然宋画寒江真水（零代码替代）· 零错字精修版',
           preview: './assets/previews/plan_b.webp',
           dlHref: './assets/originals/壹-取之有界-A3超清300DPI纯水无代码版.png',
           dlName: '壹-取之有界-A3超清300DPI纯水无代码版.png'
         },
         C: {
+          poster: 1,
+          code: 'C',
           label: '方案 C · 千门纯水原稿',
           shortTag: '方案 C · 千门纯水',
-          fullTitle: '方案 C · 千门万阶 · 纯水无代码对照原稿（DSC_0001-1.png）',
+          diptychTag: '壹 · 方案 C · 千门纯水原稿',
+          fullTitle: '《壹·取之有界》方案 C · 千门万阶 · 纯水无代码对照原稿',
           sub: '1024×1535px 原稿 · 密集山门阵列 + 纯天然江水（若选定可做 300DPI 超清重建）',
           preview: './assets/previews/plan_c.webp',
           dlHref: './assets/originals/DSC_0001-1.png',
           dlName: 'DSC_0001-1.png'
         },
         D: {
+          poster: 1,
+          code: 'D',
           label: '方案 D · 视窗叠浪原稿',
           shortTag: '方案 D · 视窗叠浪',
-          fullTitle: '方案 D · 视窗叠浪 · 画屏覆山河超现实原稿（DSC_0001.png）',
+          diptychTag: '壹 · 方案 D · 视窗叠浪原稿',
+          fullTitle: '《壹·取之有界》方案 D · 视窗叠浪 · 画屏覆山河超现实原稿',
           sub: '1024×1535px 原稿 · 屏幕画框叠浪强冲击构图（若选定可做 300DPI 超清重建）',
           preview: './assets/previews/plan_d.webp',
           dlHref: './assets/originals/DSC_0001.png',
           dlName: 'DSC_0001.png'
         },
         mother: {
+          poster: 1,
+          code: 'mother',
+          isMother: true,
           label: '阶段一 · 纯山水母图',
           shortTag: '阶段一母图',
-          fullTitle: '第一阶段母图 · 纯山水雾境基底（未加山门与代码前）',
+          fullTitle: '《壹·取之有界》第一阶段母图 · 纯山水雾境基底',
           sub: '用于对照验证「两步生成法」第一阶段锁定的山形、浓雾与右下红叶白鸟气韵',
           preview: './assets/previews/mother.webp',
           dlHref: './assets/originals/壹-取之有界-A3超清300DPI纯水无代码版.png',
           dlName: '壹-取之有界-A3超清300DPI纯水无代码版.png'
+        },
+
+        // ===== Poster 2 =====
+        '2A': {
+          poster: 2,
+          code: 'A',
+          label: '方案 A · 盘石抚琴 · 水波代码版',
+          shortTag: '方案 A · 水波代码',
+          diptychTag: '贰 · 方案 A · 水波代码版',
+          fullTitle: '《贰·外物非缺》方案 A · 盘石抚琴 · 水波代码版（A3 300DPI 完稿）',
+          sub: '3508×4961px · 顶部重楼车马蜃景 + 寒江三维折光 01 代码水波 + 盘石抚琴覆雪红梅',
+          preview: './assets/previews/p2_plan_a.webp',
+          dlHref: './assets/originals/贰-外物非缺-A3超清300DPI水波代码版.png',
+          dlName: '贰-外物非缺-A3超清300DPI水波代码版.png'
+        },
+        '2B': {
+          poster: 2,
+          code: 'B',
+          label: '方案 B · 盘石抚琴 · 纯水无代码版',
+          shortTag: '方案 B · 纯水无码',
+          diptychTag: '贰 · 方案 B · 纯水无代码版',
+          fullTitle: '《贰·外物非缺》方案 B · 盘石抚琴 · 纯水无代码版（A3 300DPI 完稿）',
+          sub: '3508×4961px · 100% 宋画澄明寒江月波（零代码替代）+ 盘石抚琴覆雪红梅 · 像素级同轴排版',
+          preview: './assets/previews/p2_plan_b.webp',
+          dlHref: './assets/originals/贰-外物非缺-A3超清300DPI纯水无代码版.png',
+          dlName: '贰-外物非缺-A3超清300DPI纯水无代码版.png'
+        },
+        '2C': {
+          poster: 2,
+          code: 'C',
+          label: '方案 C · 倚石浅酌原稿',
+          shortTag: '方案 C · 倚石浅酌',
+          diptychTag: '贰 · 方案 C · 倚石浅酌原稿',
+          fullTitle: '《贰·外物非缺》方案 C · 倚石浅酌 · 执杯微醺对照原稿',
+          sub: '1024×1536px 过程比选原稿 · 一壶淡酒倚石微醺姿态（若选定可做覆雪红梅与 300DPI 精排）',
+          preview: './assets/previews/p2_plan_c.webp',
+          dlHref: './assets/originals/贰-外物非缺-候选C-倚石浅酌原稿.png',
+          dlName: '贰-外物非缺-候选C-倚石浅酌原稿.png'
+        },
+        '2D': {
+          poster: 2,
+          code: 'D',
+          label: '方案 D · 负手临风原稿',
+          shortTag: '方案 D · 负手临风',
+          diptychTag: '贰 · 方案 D · 负手临风原稿',
+          fullTitle: '《贰·外物非缺》方案 D · 负手临风 · 苍崖独立对照原稿',
+          sub: '1024×1536px 过程比选原稿 · 负手独立苍崖高留白构图（作为三态推演完整序列保留）',
+          preview: './assets/previews/p2_plan_d.webp',
+          dlHref: './assets/originals/贰-外物非缺-候选D-负手临风原稿.png',
+          dlName: '贰-外物非缺-候选D-负手临风原稿.png'
+        },
+        '2mother': {
+          poster: 2,
+          code: 'mother',
+          isMother: true,
+          label: '阶段一 · 纯景无字母图',
+          shortTag: '阶段一无字母图',
+          fullTitle: '《贰·外物非缺》第一阶段定稿纯景无字母图',
+          sub: '未叠加文字印章与水波代码前的纯净底图（含重楼云海、背后烘云小月、盘石抚琴与覆雪红梅）',
+          preview: './assets/previews/p2_mother.webp',
+          dlHref: './assets/originals/贰-外物非缺-A3超清300DPI纯水无代码版.png',
+          dlName: '贰-外物非缺-A3超清300DPI纯水无代码版.png'
         }
       };
 
-      const STORAGE_KEY = 'siluna_moderation_poster_review_v2';
-      let selectedVer = 'A';
-      let currentStageVer = 'A';
+      const ZIP_P1 = './assets/壹-取之有界-候选原图全集-300DPI.zip';
+      const ZIP_P2 = './assets/贰-外物非缺-候选原图全集-300DPI.zip';
+
+      const STORAGE_KEY = 'siluna_moderation_poster_review_v3';
+      let selectedVer1 = 'A';
+      let selectedVer2 = '2A';
+      let currentStageVer1 = 'A';
+      let currentStageVer2 = '2A';
       let currentSheetVer = 'A';
       let sheetOpenHistoryPushed = false;
 
-      // 1. Top-Right Download Popover + Local-to-Online Fallback
+      // 1. Top-Right Download Hub (1-Click Dual-ZIP + Popover)
       const dlPopover = document.getElementById('dlPopover');
       const toggleDlMenuBtn = document.getElementById('toggleDlMenuBtn');
       const closeDlMenuBtn = document.getElementById('closeDlMenuBtn');
       const dlHub = document.getElementById('dlHub');
+      const downloadAllTopBtn = document.getElementById('downloadAllTopBtn');
 
       toggleDlMenuBtn.addEventListener('click', (e) => {
         e.stopPropagation();
@@ -2820,186 +3479,357 @@
         }
       });
 
-      // If user is inside WeChat WebView and taps top-right download, also open popover tip gently
       const isWeChat = /MicroMessenger/i.test(navigator.userAgent || '');
-      document.getElementById('downloadAllTopBtn').addEventListener('click', () => {
-        if (isWeChat) {
-          dlPopover.classList.add('open');
+      downloadAllTopBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        dlPopover.classList.add('open');
+        toggleDlMenuBtn.setAttribute('aria-expanded', 'true');
+        if (!isWeChat) {
+          const triggerDl = (href, name) => {
+            const a = document.createElement('a');
+            a.href = href;
+            a.download = name;
+            a.style.display = 'none';
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(() => a.remove(), 1200);
+          };
+          triggerDl(ZIP_P1, '壹-取之有界-候选原图全集-300DPI.zip');
+          setTimeout(() => {
+            triggerDl(ZIP_P2, '贰-外物非缺-候选原图全集-300DPI.zip');
+          }, 480);
         }
       });
 
-      // 2. Bidirectional Candidate Version Selection (Cards <-> Review Row 3 <-> Bottom Nav <-> Sheet)
-      const candCards = Array.from(document.querySelectorAll('.cand-card'));
-      const pickBtns = Array.from(document.querySelectorAll('[data-pick]'));
-      const chosenLiveBadge = document.getElementById('chosenLiveBadge');
-      const mobNavPickTab = document.getElementById('mobNavPickTab');
-      const sheetPickBtn = document.getElementById('sheetPickBtn');
+      // 2. Series Diptych Live Preview Sync
+      const diptychImg1 = document.getElementById('diptychImg1');
+      const diptychImg2 = document.getElementById('diptychImg2');
+      const diptychCap1 = document.getElementById('diptychCap1');
+      const diptychCap2 = document.getElementById('diptychCap2');
+      const diptychSlot1 = document.getElementById('diptychSlot1');
+      const diptychSlot2 = document.getElementById('diptychSlot2');
+      const diptychStage = document.getElementById('diptychStage');
+      const toggleRulerBtn = document.getElementById('toggleRulerBtn');
+      const presetPills = Array.from(document.querySelectorAll('[data-pair-preset]'));
 
-      function applySelectedVersion(ver, persist) {
-        if (!VERSIONS[ver] || ver === 'mother') return;
-        selectedVer = ver;
-        candCards.forEach((c) => {
+      function syncDiptychBoard() {
+        const v1 = VERSIONS[selectedVer1];
+        const v2 = VERSIONS[selectedVer2];
+        if (v1) {
+          diptychImg1.src = v1.preview;
+          diptychCap1.textContent = v1.diptychTag;
+        }
+        if (v2) {
+          diptychImg2.src = v2.preview;
+          diptychCap2.textContent = v2.diptychTag;
+        }
+        const curKey = selectedVer1 + '-' + selectedVer2;
+        presetPills.forEach((p) => {
+          p.classList.toggle('is-active', p.dataset.pairPreset === curKey);
+        });
+      }
+
+      presetPills.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const [p1, p2] = btn.dataset.pairPreset.split('-');
+          applySelectedVersion1(p1, false);
+          applySelectedVersion2(p2, false);
+          saveState();
+        });
+      });
+
+      toggleRulerBtn.addEventListener('click', () => {
+        const on = diptychStage.classList.toggle('show-rulers');
+        toggleRulerBtn.classList.toggle('is-on', on);
+        toggleRulerBtn.textContent = on ? '📏 隐藏排版同轴标尺线' : '📏 显示排版同轴标尺线';
+      });
+
+      diptychSlot1.addEventListener('click', () => openSheet(selectedVer1));
+      diptychSlot2.addEventListener('click', () => openSheet(selectedVer2));
+
+      // 3A. Poster 1 Candidate Selection
+      const candCards1 = Array.from(document.querySelectorAll('#candGrid .cand-card'));
+      const pickBtns1 = Array.from(document.querySelectorAll('[data-pick]'));
+      const chosenLiveBadge1 = document.getElementById('chosenLiveBadge');
+      const mobNavPickTab1 = document.getElementById('mobNavPickTab');
+
+      function applySelectedVersion1(ver, persist) {
+        if (!VERSIONS[ver] || VERSIONS[ver].poster !== 1 || VERSIONS[ver].isMother) return;
+        selectedVer1 = ver;
+        candCards1.forEach((c) => {
           const match = c.dataset.ver === ver;
           c.classList.toggle('is-selected', match);
           const btn = c.querySelector('.btn-pick-cand');
           if (btn) btn.textContent = match ? '✓ 已选此版' : '选定此版';
         });
-        Array.from(document.querySelectorAll('.ver-radio-pill')).forEach((p) => {
+        Array.from(document.querySelectorAll('#reviewVerRadios .ver-radio-pill')).forEach((p) => {
           p.classList.toggle('is-chosen', p.dataset.pick === ver);
         });
-        chosenLiveBadge.textContent = '✓ 当前选定：' + VERSIONS[ver].label;
-        if (mobNavPickTab) mobNavPickTab.textContent = '03 选版(' + ver + ')';
+        chosenLiveBadge1.textContent = '✓ 当前选定：' + VERSIONS[ver].label;
+        if (mobNavPickTab1) mobNavPickTab1.textContent = '03 壹(' + VERSIONS[ver].code + ')';
+        syncDiptychBoard();
         syncSheetPickButton();
         if (persist !== false) saveState();
       }
 
-      pickBtns.forEach((btn) => {
+      pickBtns1.forEach((btn) => {
         btn.addEventListener('click', (e) => {
           e.stopPropagation();
-          applySelectedVersion(btn.dataset.pick, true);
+          applySelectedVersion1(btn.dataset.pick, true);
         });
       });
 
-      // Mobile 2-col / 1-col switcher
-      const candGrid = document.getElementById('candGrid');
-      const mobColBtns = Array.from(document.querySelectorAll('#mobColSwitch button'));
-      mobColBtns.forEach((b) => {
-        b.addEventListener('click', () => {
-          mobColBtns.forEach((x) => x.classList.remove('is-on'));
-          b.classList.add('is-on');
-          candGrid.classList.toggle('mob-single-col', b.dataset.cols === '1');
+      // 3B. Poster 2 Candidate Selection
+      const candCards2 = Array.from(document.querySelectorAll('#candGrid2 .cand-card'));
+      const pickBtns2 = Array.from(document.querySelectorAll('[data-pick2]'));
+      const chosenLiveBadge2 = document.getElementById('chosenLiveBadge2');
+      const mobNavPickTab2 = document.getElementById('mobNavPickTab2');
+
+      function applySelectedVersion2(ver, persist) {
+        if (!VERSIONS[ver] || VERSIONS[ver].poster !== 2 || VERSIONS[ver].isMother) return;
+        selectedVer2 = ver;
+        candCards2.forEach((c) => {
+          const match = c.dataset.ver2 === ver;
+          c.classList.toggle('is-selected', match);
+          const btn = c.querySelector('.btn-pick-cand');
+          if (btn) btn.textContent = match ? '✓ 已选此版' : '选定此版';
         });
-      });
-
-      // 3. Split-Slider Comparison + 2.4x River Macro Mode
-      const splitViewport = document.getElementById('splitViewport');
-      const cmpLeftSelect = document.getElementById('cmpLeftSelect');
-      const cmpRightSelect = document.getElementById('cmpRightSelect');
-      const cmpLeftImg = document.getElementById('cmpLeftImg');
-      const cmpRightImg = document.getElementById('cmpRightImg');
-      const cmpLeftTag = document.getElementById('cmpLeftTag');
-      const cmpRightTag = document.getElementById('cmpRightTag');
-      const riverMacroBtn = document.getElementById('riverMacroBtn');
-
-      function updateComparePair() {
-        const lv = cmpLeftSelect.value;
-        const rv = cmpRightSelect.value;
-        cmpLeftImg.src = VERSIONS[lv].preview;
-        cmpRightImg.src = VERSIONS[rv].preview;
-        cmpLeftTag.textContent = VERSIONS[lv].shortTag;
-        cmpRightTag.textContent = VERSIONS[rv].shortTag;
-      }
-      cmpLeftSelect.addEventListener('change', updateComparePair);
-      cmpRightSelect.addEventListener('change', updateComparePair);
-
-      riverMacroBtn.addEventListener('click', () => {
-        const on = splitViewport.classList.toggle('river-macro');
-        riverMacroBtn.classList.toggle('is-zoom', on);
-        riverMacroBtn.textContent = on ? '↺ 返回全幅海报对比' : '⊕ 切换江面水波 2.4× 微距对比';
-      });
-
-      let draggingSplit = false;
-      function setSplitFromClientX(clientX) {
-        const rect = splitViewport.getBoundingClientRect();
-        if (!rect.width) return;
-        const pct = Math.max(4, Math.min(96, ((clientX - rect.left) / rect.width) * 100));
-        splitViewport.style.setProperty('--split', pct.toFixed(1) + '%');
-      }
-      splitViewport.addEventListener('pointerdown', (e) => {
-        draggingSplit = true;
-        if (splitViewport.setPointerCapture) {
-          try { splitViewport.setPointerCapture(e.pointerId); } catch (_) {}
-        }
-        setSplitFromClientX(e.clientX);
-      });
-      splitViewport.addEventListener('pointermove', (e) => {
-        if (!draggingSplit) return;
-        setSplitFromClientX(e.clientX);
-      });
-      const endSplitDrag = () => { draggingSplit = false; };
-      splitViewport.addEventListener('pointerup', endSplitDrag);
-      splitViewport.addEventListener('pointercancel', endSplitDrag);
-
-      // 4. Original PART 03 Stage Hotspots + Stage Source Switcher
-      const stage = document.getElementById('posterStage');
-      const motherImg = document.getElementById('motherImg');
-      const toggleBtn = document.getElementById('toggleMarkersBtn');
-      const hotspots = Array.from(document.querySelectorAll('.hotspot'));
-      const zoneCards = Array.from(document.querySelectorAll('.zone-card'));
-      const stageSrcBtns = Array.from(document.querySelectorAll('.stage-src-btn'));
-
-      stageSrcBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          stageSrcBtns.forEach((b) => b.classList.remove('is-active'));
-          btn.classList.add('is-active');
-          currentStageVer = btn.dataset.stageSrc;
-          motherImg.src = VERSIONS[currentStageVer].preview;
+        Array.from(document.querySelectorAll('#reviewVerRadios2 .ver-radio-pill')).forEach((p) => {
+          p.classList.toggle('is-chosen', p.dataset.pick2 === ver);
         });
-      });
-
-      function activateZone(zoneId) {
-        hotspots.forEach((btn) => btn.classList.toggle('is-active', btn.dataset.zone === zoneId));
-        zoneCards.forEach((card) => card.classList.toggle('is-active', card.dataset.zone === zoneId));
+        chosenLiveBadge2.textContent = '✓ 当前选定：' + VERSIONS[ver].label;
+        if (mobNavPickTab2) mobNavPickTab2.textContent = '04 贰(' + VERSIONS[ver].code + ')';
+        syncDiptychBoard();
+        syncSheetPickButton();
+        if (persist !== false) saveState();
       }
-      hotspots.forEach((btn) => {
+
+      pickBtns2.forEach((btn) => {
         btn.addEventListener('click', (e) => {
           e.stopPropagation();
-          const z = btn.dataset.zone;
-          activateZone(z);
-          const target = zoneCards.find((c) => c.dataset.zone === z);
-          if (target && window.innerWidth < 980) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          applySelectedVersion2(btn.dataset.pick2, true);
+        });
+      });
+
+      // Mobile 2-col / 1-col switchers for both Poster 1 and Poster 2
+      function bindMobColSwitch(switchId, gridId, attrName) {
+        const grid = document.getElementById(gridId);
+        const btns = Array.from(document.querySelectorAll('#' + switchId + ' button'));
+        btns.forEach((b) => {
+          b.addEventListener('click', () => {
+            btns.forEach((x) => x.classList.remove('is-on'));
+            b.classList.add('is-on');
+            grid.classList.toggle('mob-single-col', b.getAttribute(attrName) === '1');
+          });
+        });
+      }
+      bindMobColSwitch('mobColSwitch', 'candGrid', 'data-cols');
+      bindMobColSwitch('mobColSwitch2', 'candGrid2', 'data-cols2');
+
+      // 4. Reusable Split-Slider Comparison Controller (for Poster 1 and Poster 2)
+      function initSplitComparator(cfg) {
+        const viewport = document.getElementById(cfg.viewportId);
+        const leftSel = document.getElementById(cfg.leftSelId);
+        const rightSel = document.getElementById(cfg.rightSelId);
+        const leftImg = document.getElementById(cfg.leftImgId);
+        const rightImg = document.getElementById(cfg.rightImgId);
+        const leftTag = document.getElementById(cfg.leftTagId);
+        const rightTag = document.getElementById(cfg.rightTagId);
+        const macroBtn = document.getElementById(cfg.macroBtnId);
+
+        function updatePair() {
+          const lv = leftSel.value;
+          const rv = rightSel.value;
+          if (VERSIONS[lv]) {
+            leftImg.src = VERSIONS[lv].preview;
+            leftTag.textContent = VERSIONS[lv].shortTag;
           }
+          if (VERSIONS[rv]) {
+            rightImg.src = VERSIONS[rv].preview;
+            rightTag.textContent = VERSIONS[rv].shortTag;
+          }
+        }
+        leftSel.addEventListener('change', updatePair);
+        rightSel.addEventListener('change', updatePair);
+
+        macroBtn.addEventListener('click', () => {
+          const on = viewport.classList.toggle('river-macro');
+          macroBtn.classList.toggle('is-zoom', on);
+          macroBtn.textContent = on ? '↺ 返回全幅海报对比' : cfg.macroTextOff;
         });
-      });
-      zoneCards.forEach((card) => {
-        card.addEventListener('click', () => activateZone(card.dataset.zone));
-      });
-      toggleBtn.addEventListener('click', () => {
-        const hidden = stage.classList.toggle('hide-markers');
-        toggleBtn.textContent = hidden ? '显示圆标' : '隐藏圆标';
+
+        let dragging = false;
+        function setSplitFromClientX(clientX) {
+          const rect = viewport.getBoundingClientRect();
+          if (!rect.width) return;
+          const pct = Math.max(4, Math.min(96, ((clientX - rect.left) / rect.width) * 100));
+          viewport.style.setProperty('--split', pct.toFixed(1) + '%');
+        }
+        viewport.addEventListener('pointerdown', (e) => {
+          dragging = true;
+          if (viewport.setPointerCapture) {
+            try { viewport.setPointerCapture(e.pointerId); } catch (_) {}
+          }
+          setSplitFromClientX(e.clientX);
+        });
+        viewport.addEventListener('pointermove', (e) => {
+          if (!dragging) return;
+          setSplitFromClientX(e.clientX);
+        });
+        const endDrag = () => { dragging = false; };
+        viewport.addEventListener('pointerup', endDrag);
+        viewport.addEventListener('pointercancel', endDrag);
+      }
+
+      initSplitComparator({
+        viewportId: 'splitViewport',
+        leftSelId: 'cmpLeftSelect',
+        rightSelId: 'cmpRightSelect',
+        leftImgId: 'cmpLeftImg',
+        rightImgId: 'cmpRightImg',
+        leftTagId: 'cmpLeftTag',
+        rightTagId: 'cmpRightTag',
+        macroBtnId: 'riverMacroBtn',
+        macroTextOff: '⊕ 切换江面水波 2.4× 微距对比'
       });
 
-      // 5. L2 Bottom-Up HD Inspection Sheet (with Hardware Edge-Swipe Back Parity)
+      initSplitComparator({
+        viewportId: 'splitViewport2',
+        leftSelId: 'cmpLeftSelect2',
+        rightSelId: 'cmpRightSelect2',
+        leftImgId: 'cmpLeftImg2',
+        rightImgId: 'cmpRightImg2',
+        leftTagId: 'cmpLeftTag2',
+        rightTagId: 'cmpRightTag2',
+        macroBtnId: 'riverMacroBtn2',
+        macroTextOff: '⊕ 切换寒江水波与古琴 2.4× 微距对比'
+      });
+
+      // 5. Reusable Stage Hotspots + Stage Source Switcher (for Poster 1 and Poster 2)
+      function initStageHotspots(cfg) {
+        const stageEl = document.getElementById(cfg.stageId);
+        const imgEl = document.getElementById(cfg.imgId);
+        const toggleMarkersEl = document.getElementById(cfg.toggleMarkersId);
+        const hotspots = Array.from(stageEl.querySelectorAll('[' + cfg.zoneAttr + ']'));
+        const zoneCards = Array.from(document.querySelectorAll('#' + cfg.zoneListId + ' [' + cfg.zoneAttr + ']'));
+        const srcBtns = Array.from(stageEl.parentElement.querySelectorAll('[' + cfg.srcAttr + ']'));
+
+        srcBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            srcBtns.forEach((b) => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+            const v = btn.getAttribute(cfg.srcAttr);
+            cfg.setStageVer(v);
+            if (VERSIONS[v]) imgEl.src = VERSIONS[v].preview;
+          });
+        });
+
+        function activateZone(z) {
+          hotspots.forEach((b) => b.classList.toggle('is-active', b.getAttribute(cfg.zoneAttr) === z));
+          zoneCards.forEach((c) => c.classList.toggle('is-active', c.getAttribute(cfg.zoneAttr) === z));
+        }
+
+        hotspots.forEach((btn) => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const z = btn.getAttribute(cfg.zoneAttr);
+            activateZone(z);
+            const target = zoneCards.find((c) => c.getAttribute(cfg.zoneAttr) === z);
+            if (target && window.innerWidth < 980) {
+              target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+          });
+        });
+
+        zoneCards.forEach((card) => {
+          card.addEventListener('click', () => activateZone(card.getAttribute(cfg.zoneAttr)));
+        });
+
+        toggleMarkersEl.addEventListener('click', () => {
+          const hidden = stageEl.classList.toggle('hide-markers');
+          toggleMarkersEl.textContent = hidden ? '显示圆标' : '隐藏圆标';
+        });
+
+        stageEl.addEventListener('click', () => openSheet(cfg.getStageVer()));
+      }
+
+      initStageHotspots({
+        stageId: 'posterStage',
+        imgId: 'motherImg',
+        toggleMarkersId: 'toggleMarkersBtn',
+        zoneListId: 'zoneList',
+        zoneAttr: 'data-zone',
+        srcAttr: 'data-stage-src',
+        getStageVer: () => currentStageVer1,
+        setStageVer: (v) => { currentStageVer1 = v; }
+      });
+
+      initStageHotspots({
+        stageId: 'posterStage2',
+        imgId: 'motherImg2',
+        toggleMarkersId: 'toggleMarkersBtn2',
+        zoneListId: 'zoneList2',
+        zoneAttr: 'data-zone2',
+        srcAttr: 'data-stage2-src',
+        getStageVer: () => currentStageVer2,
+        setStageVer: (v) => { currentStageVer2 = v; }
+      });
+
+      // 6. L2 Bottom-Up HD Inspection Sheet (Unified for Poster 1 & Poster 2)
       const sheetBackdrop = document.getElementById('sheetBackdrop');
       const sheetCloseBtn = document.getElementById('sheetCloseBtn');
       const sheetTabs = Array.from(document.querySelectorAll('.sheet-tab'));
+      const sheetSeriesSwitchBtn = document.getElementById('sheetSeriesSwitchBtn');
       const sheetZoomBtn = document.getElementById('sheetZoomBtn');
       const sheetCanvas = document.getElementById('sheetCanvas');
       const sheetImg = document.getElementById('sheetImg');
       const sheetCapTitle = document.getElementById('sheetCapTitle');
       const sheetCapSub = document.getElementById('sheetCapSub');
       const sheetDlBtn = document.getElementById('sheetDlBtn');
+      const sheetPickBtn = document.getElementById('sheetPickBtn');
 
       function syncSheetPickButton() {
-        if (currentSheetVer === 'mother') {
+        const info = VERSIONS[currentSheetVer];
+        if (!info || info.isMother) {
           sheetPickBtn.style.display = 'none';
           return;
         }
         sheetPickBtn.style.display = 'inline-block';
-        const isSel = currentSheetVer === selectedVer;
-        sheetPickBtn.textContent = isSel ? '✓ 已选为《壹》定稿' : '✓ 选定此版作为定稿';
-        sheetPickBtn.style.background = isSel ? '#2c5b68' : '#236b48';
+        if (info.poster === 1) {
+          const isSel = currentSheetVer === selectedVer1;
+          sheetPickBtn.textContent = isSel ? '✓ 已选为《壹》定稿' : '✓ 选定为《壹》定稿';
+          sheetPickBtn.style.background = isSel ? '#2c5b68' : '#236b48';
+        } else {
+          const isSel = currentSheetVer === selectedVer2;
+          sheetPickBtn.textContent = isSel ? '✓ 已选为《贰》定稿' : '✓ 选定为《贰》定稿';
+          sheetPickBtn.style.background = isSel ? '#2c5b68' : '#236b48';
+        }
       }
 
       function renderSheetVersion(ver) {
-        if (!VERSIONS[ver]) return;
-        // Preserve normalized scroll offset when flicking between A/B/C/D while zoomed!
+        const info = VERSIONS[ver];
+        if (!info) return;
         const rx = sheetCanvas.scrollWidth > sheetCanvas.clientWidth
           ? sheetCanvas.scrollLeft / (sheetCanvas.scrollWidth - sheetCanvas.clientWidth)
-          : 0.42;
+          : 0.44;
         const ry = sheetCanvas.scrollHeight > sheetCanvas.clientHeight
           ? sheetCanvas.scrollTop / (sheetCanvas.scrollHeight - sheetCanvas.clientHeight)
           : 0.58;
 
         currentSheetVer = ver;
-        const info = VERSIONS[ver];
         sheetImg.src = info.preview;
         sheetCapTitle.textContent = info.fullTitle;
         sheetCapSub.textContent = info.sub;
         sheetDlBtn.href = info.dlHref;
         sheetDlBtn.setAttribute('download', info.dlName);
-        sheetTabs.forEach((t) => t.classList.toggle('is-active', t.dataset.sheetVer === ver));
+
+        const grp = String(info.poster);
+        sheetTabs.forEach((t) => {
+          const sameGrp = t.dataset.posterGrp === grp;
+          t.style.display = sameGrp ? 'inline-block' : 'none';
+          t.classList.toggle('is-active', t.dataset.sheetVer === ver);
+        });
+        sheetSeriesSwitchBtn.textContent = info.poster === 1 ? '⇄ 切看《贰》' : '⇄ 切看《壹》';
         syncSheetPickButton();
 
         if (sheetCanvas.classList.contains('is-zoomed')) {
@@ -3009,6 +3839,16 @@
           });
         }
       }
+
+      sheetSeriesSwitchBtn.addEventListener('click', () => {
+        const info = VERSIONS[currentSheetVer];
+        if (!info) return;
+        if (info.poster === 1) {
+          renderSheetVersion(selectedVer2);
+        } else {
+          renderSheetVersion(selectedVer1);
+        }
+      });
 
       function openSheet(ver) {
         renderSheetVersion(ver);
@@ -3037,15 +3877,12 @@
       }
 
       window.addEventListener('popstate', () => {
-        if (sheetBackdrop.classList.contains('open')) {
-          closeSheet(true);
-        }
+        if (sheetBackdrop.classList.contains('open')) closeSheet(true);
       });
 
       Array.from(document.querySelectorAll('[data-open-sheet]')).forEach((el) => {
         el.addEventListener('click', () => openSheet(el.dataset.openSheet));
       });
-      stage.addEventListener('click', () => openSheet(currentStageVer));
       sheetTabs.forEach((t) => {
         t.addEventListener('click', () => renderSheetVersion(t.dataset.sheetVer));
       });
@@ -3063,19 +3900,23 @@
         sheetZoomBtn.textContent = zoomed ? '↺ 1× 全幅' : '⊕ 2.2× 细节';
         if (zoomed) {
           requestAnimationFrame(() => {
-            sheetCanvas.scrollLeft = (sheetCanvas.scrollWidth - sheetCanvas.clientWidth) * 0.42;
+            sheetCanvas.scrollLeft = (sheetCanvas.scrollWidth - sheetCanvas.clientWidth) * 0.44;
             sheetCanvas.scrollTop = (sheetCanvas.scrollHeight - sheetCanvas.clientHeight) * 0.58;
           });
         }
       });
 
       sheetPickBtn.addEventListener('click', () => {
-        if (currentSheetVer !== 'mother') {
-          applySelectedVersion(currentSheetVer, true);
+        const info = VERSIONS[currentSheetVer];
+        if (!info || info.isMother) return;
+        if (info.poster === 1) {
+          applySelectedVersion1(currentSheetVer, true);
+        } else {
+          applySelectedVersion2(currentSheetVer, true);
         }
       });
 
-      // 6. Review Checklist Persistence & 1-Click Summary Copy
+      // 7. Review Checklist Persistence & 1-Click Summary Copy
       const rows = Array.from(document.querySelectorAll('.check-row'));
       const globalNote = document.getElementById('globalNote');
       const toastMsg = document.getElementById('toastMsg');
@@ -3083,7 +3924,8 @@
       function saveState() {
         try {
           const data = {
-            selectedVer,
+            selectedVer1,
+            selectedVer2,
             rows: rows.map((row) => {
               const activeBtn = row.querySelector('.status-btn.active-ok, .status-btn.active-edit');
               const note = row.querySelector('.note-input').value;
@@ -3101,10 +3943,16 @@
       function loadState() {
         try {
           const raw = localStorage.getItem(STORAGE_KEY);
-          if (!raw) return;
+          if (!raw) {
+            syncDiptychBoard();
+            return;
+          }
           const data = JSON.parse(raw);
-          if (data.selectedVer && VERSIONS[data.selectedVer]) {
-            applySelectedVersion(data.selectedVer, false);
+          if (data.selectedVer1 && VERSIONS[data.selectedVer1]) {
+            applySelectedVersion1(data.selectedVer1, false);
+          }
+          if (data.selectedVer2 && VERSIONS[data.selectedVer2]) {
+            applySelectedVersion2(data.selectedVer2, false);
           }
           if (Array.isArray(data.rows)) {
             data.rows.forEach((saved, idx) => {
@@ -3125,7 +3973,10 @@
           if (typeof data.global === 'string') {
             globalNote.value = data.global;
           }
-        } catch (_) {}
+          syncDiptychBoard();
+        } catch (_) {
+          syncDiptychBoard();
+        }
       }
 
       rows.forEach((row) => {
@@ -3144,8 +3995,9 @@
 
       document.getElementById('copySummaryBtn').addEventListener('click', async () => {
         const lines = [
-          '【《过剩时代的“适度”》三联海报方案核对与选版反馈】',
-          '🎯 第一联《壹·取之有界》选定版本：' + VERSIONS[selectedVer].label
+          '【《过剩时代的“适度”》三联海报方案核对与双联选版反馈】',
+          '🎯 第一联《壹·取之有界》选定版本：' + VERSIONS[selectedVer1].label,
+          '🎯 第二联《贰·外物非缺》选定版本：' + VERSIONS[selectedVer2].label
         ];
         rows.forEach((row) => {
           const title = row.dataset.item;
@@ -3162,7 +4014,7 @@
         const text = lines.join('\n');
         try {
           await navigator.clipboard.writeText(text);
-          toastMsg.textContent = '✓ 已复制选版结论与核对汇总，可直接粘贴发送！';
+          toastMsg.textContent = '✓ 已复制《壹》《贰》双联选版结论与核对汇总，可直接粘贴发送！';
         } catch (_) {
           const ta = document.createElement('textarea');
           ta.value = text;
@@ -3170,16 +4022,16 @@
           ta.select();
           document.execCommand('copy');
           ta.remove();
-          toastMsg.textContent = '✓ 已复制选版结论与核对汇总，可直接粘贴发送！';
+          toastMsg.textContent = '✓ 已复制《壹》《贰》双联选版结论与核对汇总，可直接粘贴发送！';
         }
         setTimeout(() => { toastMsg.textContent = ''; }, 3500);
       });
 
       document.getElementById('printBtn').addEventListener('click', () => window.print());
 
-      // 7. Mobile Bottom Thumb Bar Scroll-Spy
+      // 8. Mobile Bottom Thumb Bar Scroll-Spy (5 Sections)
       const mnavItems = Array.from(document.querySelectorAll('.mnav-item'));
-      const secIds = ['sec-overview', 'sec-triptych', 'sec-poster1', 'sec-review'];
+      const secIds = ['sec-overview', 'sec-triptych', 'sec-poster1', 'sec-poster2', 'sec-review'];
       const secs = secIds.map((id) => document.getElementById(id)).filter(Boolean);
       if ('IntersectionObserver' in window && secs.length) {
         const io = new IntersectionObserver((entries) => {
@@ -3188,7 +4040,7 @@
               mnavItems.forEach((a) => a.classList.toggle('is-active', a.dataset.sec === ent.target.id));
             }
           });
-        }, { rootMargin: '-25% 0px -60% 0px' });
+        }, { rootMargin: '-22% 0px -62% 0px' });
         secs.forEach((s) => io.observe(s));
       }
     })();
