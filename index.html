@@ -2195,6 +2195,10 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
+    #p2DeepGrid .stage-src-btn {
+      padding: 5px 8px;
+      font-size: 11.5px;
+    }
     @media (max-width: 760px) {
       .diptych-board {
         padding: 15px 13px;
@@ -2231,14 +2235,14 @@
         </nav>
 
         <div class="dl-hub" id="dlHub">
-          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/贰-外物非缺-候选原图全集-300DPI.zip" download="贰-外物非缺-候选原图全集-300DPI.zip" title="一键打包下载第一联与第二联全部12张原图">
+          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/贰-外物非缺-候选原图全集-300DPI.zip" download="贰-外物非缺-候选原图全集-300DPI.zip" title="一键打包下载第一联与第二联全部14张原图">
             <span>⬇</span><span>一键下载<span class="hide-xs">全部</span>原图</span>
           </a>
           <button type="button" class="btn-dl-more" id="toggleDlMenuBtn" aria-expanded="false" aria-label="展开分张下载菜单">▾ 分张</button>
 
           <div class="dl-popover" id="dlPopover" role="dialog" aria-label="原图下载清单">
             <div class="dl-pop-head">
-              <strong>原图无损下载中心（壹 + 贰 共 12 张）</strong>
+              <strong>原图无损下载中心（壹 + 贰 共 14 文件）</strong>
               <button type="button" class="btn-ghost" id="closeDlMenuBtn" style="padding:3px 8px;min-height:28px;">关闭</button>
             </div>
 
@@ -2254,7 +2258,7 @@
               <a class="dl-zip-hero p2-zip" href="./assets/贰-外物非缺-候选原图全集-300DPI.zip" download="贰-外物非缺-候选原图全集-300DPI.zip">
                 <div>
                   📦 第二联《贰·外物非缺》原图全集 ZIP
-                  <span class="sub">含方案 A 代码水 + 方案 B 纯水 300DPI PNG/JPG + C/D 原稿（44.7 MB）</span>
+                  <span class="sub">含抚琴代码水/纯水 + 负手临风 300DPI PNG/JPG + C/D 原稿（64.3 MB）</span>
                 </div>
                 <span>保存《贰》⬇</span>
               </a>
@@ -2300,7 +2304,7 @@
             </div>
 
             <div class="dl-group-title p2">
-              <span>第二联 · 《贰·外物非缺》（6 文件）</span>
+              <span>第二联 · 《贰·外物非缺》（8 文件）</span>
               <span>3508×4961 · 300DPI</span>
             </div>
             <div class="dl-file-list">
@@ -2328,12 +2332,23 @@
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">贰 · 方案 C / D 对照原稿</div>
-                  <div class="fmeta">倚石浅酌原稿 · 负手临风原稿</div>
+                  <div class="fname">贰 · 方案 D · 负手临风纯水正式版</div>
+                  <div class="fmeta">3508×4961px · 300DPI 完稿</div>
                 </div>
                 <div class="dl-links-pair">
-                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-候选C-倚石浅酌原稿.png" download="贰-外物非缺-候选C-倚石浅酌原稿.png">方案C</a>
-                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-候选D-负手临风原稿.png" download="贰-外物非缺-候选D-负手临风原稿.png">方案D</a>
+                  <a class="dl-mini-a primary" href="./assets/originals/贰-外物非缺-负手临风-A3超清300DPI无损版.png" download="贰-外物非缺-负手临风-A3超清300DPI无损版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-负手临风-A3参赛提交版-300DPI.jpg" download="贰-外物非缺-负手临风-A3参赛提交版-300DPI.jpg">参赛JPG</a>
+                </div>
+              </div>
+
+              <div class="dl-file-row">
+                <div>
+                  <div class="fname">贰 · 方案 C / D 无字原稿存档</div>
+                  <div class="fmeta">倚石浅酌原稿 · 负手临风无字原稿</div>
+                </div>
+                <div class="dl-links-pair">
+                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-候选C-倚石浅酌原稿.png" download="贰-外物非缺-候选C-倚石浅酌原稿.png">方案C原稿</a>
+                  <a class="dl-mini-a" href="./assets/originals/贰-外物非缺-候选D-负手临风原稿.png" download="贰-外物非缺-候选D-负手临风原稿.png">负手原稿</a>
                 </div>
               </div>
             </div>
@@ -2375,7 +2390,7 @@
         </div>
         <div class="spec-pill">
           <div class="k">当前实出进度</div>
-          <div class="v">《壹》《贰》均已完成代码水+纯水 300DPI 双版</div>
+          <div class="v">《壹》双版 +《贰》抚琴双版&负手正式版</div>
         </div>
       </div>
     </section>
@@ -2575,8 +2590,10 @@
           </h3>
           <div class="diptych-controls">
             <button type="button" class="preset-pill" data-pair-preset="A-2A">统一代码水 (A+A)</button>
-            <button type="button" class="preset-pill" data-pair-preset="B-2B">统一纯天然水 (B+B)</button>
-            <button type="button" class="preset-pill" data-pair-preset="A-2B">壹代码水 + 贰纯水 (A+B)</button>
+            <button type="button" class="preset-pill" data-pair-preset="B-2B">抚琴纯水成套 (B+B)</button>
+            <button type="button" class="preset-pill" data-pair-preset="B-2D">负手纯水成套 (B+D)</button>
+            <button type="button" class="preset-pill" data-pair-preset="A-2D">壹代码水 + 贰负手 (A+D)</button>
+            <button type="button" class="preset-pill" data-pair-preset="A-2B">壹代码水 + 贰抚琴纯水 (A+B)</button>
             <button type="button" class="preset-pill ruler-btn" id="toggleRulerBtn">📏 显示排版同轴标尺线</button>
           </div>
         </div>
@@ -2911,7 +2928,7 @@
     <section id="sec-poster2" class="section">
       <div class="section-head">
         <h2 class="section-title"><span class="section-num">PART 04</span>第二张《贰·外物非缺》四版实出比选与两阶段执行细则</h2>
-        <span class="section-desc">完整对标第一联配置：同时提供 300DPI「水波代码版」与「纯水无代码版」及两版姿态演进原稿供同屏比选</span>
+        <span class="section-desc">完整对标第一联配置：同时提供盘石抚琴「代码水 / 纯水版」、负手临风「300DPI 纯水正式版」及倚石浅酌原稿供同屏比选</span>
       </div>
 
       <!-- 4A. 四版实出成稿比选墙 -->
@@ -3003,23 +3020,23 @@
           <!-- Plan 2D -->
           <article class="cand-card" data-ver2="2D">
             <div class="cand-thumb" data-open-sheet="2D">
-              <img src="./assets/previews/p2_plan_d.webp" alt="贰·方案D：负手临风·苍崖独立原稿" loading="lazy" />
+              <img src="./assets/previews/p2_plan_d.webp" alt="贰·方案D：负手临风·纯水正式版" loading="lazy" />
               <span class="cand-letter-tag">方案 D</span>
               <span class="cand-selected-flag">✓ 已选定稿</span>
               <span class="cand-zoom-chip">⊕ 点图放大</span>
             </div>
             <div class="cand-body">
-              <div class="cand-title">负手临风 · 苍崖独立原稿</div>
+              <div class="cand-title">负手临风 · 纯水正式版</div>
               <div class="cand-pills">
-                <span class="cpill">负手而立剪影</span>
-                <span class="cpill warm">冷峻高留白</span>
+                <span class="cpill ok">300DPI 超清完稿</span>
+                <span class="cpill warm">苍崖独立纯水</span>
               </div>
               <p class="cand-desc">
-                “自身非缺”三态推演原稿之二：高士负手立于江岸孤石，衣袂临风，骨相清绝疏朗；作为完整创作比选序列存档供评审参考。
+                高士负手立于江岸孤石、衣袂临风，背后秋月悬照雪岭，右岸红梅修竹相伴；已完成 3508×4961 宋画青黛精修与四级中文双印同轴完稿。
               </p>
               <div class="cand-actions">
                 <button type="button" class="btn-pick-cand" data-pick2="2D">选定此版</button>
-                <a class="btn-cand-dl" href="./assets/originals/贰-外物非缺-候选D-负手临风原稿.png" download="贰-外物非缺-候选D-负手临风原稿.png">⬇ 原图</a>
+                <a class="btn-cand-dl" href="./assets/originals/贰-外物非缺-负手临风-A3超清300DPI无损版.png" download="贰-外物非缺-负手临风-A3超清300DPI无损版.png">⬇ 原图</a>
               </div>
             </div>
           </article>
@@ -3033,16 +3050,16 @@
               <select class="cmp-select" id="cmpLeftSelect2" aria-label="第二联左侧对比版本">
                 <option value="2A" selected>左：方案 A（盘石抚琴·水波代码版）</option>
                 <option value="2B">左：方案 B（盘石抚琴·纯水无代码版）</option>
+                <option value="2D">左：方案 D（负手临风·纯水正式版）</option>
                 <option value="2C">左：方案 C（倚石浅酌原稿）</option>
-                <option value="2D">左：方案 D（负手临风原稿）</option>
                 <option value="2mother">左：阶段一无字母图</option>
               </select>
               <span class="vs-sep">VS</span>
               <select class="cmp-select" id="cmpRightSelect2" aria-label="第二联右侧对比版本">
                 <option value="2A">右：方案 A（盘石抚琴·水波代码版）</option>
                 <option value="2B" selected>右：方案 B（盘石抚琴·纯水无代码版）</option>
+                <option value="2D">右：方案 D（负手临风·纯水正式版）</option>
                 <option value="2C">右：方案 C（倚石浅酌原稿）</option>
-                <option value="2D">右：方案 D（负手临风原稿）</option>
                 <option value="2mother">右：阶段一无字母图</option>
               </select>
             </div>
@@ -3070,9 +3087,10 @@
         <aside class="mother-viewer">
           <div class="viewer-toolbar">
             <div class="stage-src-pills" role="tablist" aria-label="切换第二联画幅底图">
-              <button type="button" class="stage-src-btn" data-stage2-src="2mother">阶段一母图</button>
-              <button type="button" class="stage-src-btn is-active" data-stage2-src="2A">方案A 代码水</button>
-              <button type="button" class="stage-src-btn" data-stage2-src="2B">方案B 纯水</button>
+              <button type="button" class="stage-src-btn" data-stage2-src="2mother">母图</button>
+              <button type="button" class="stage-src-btn is-active" data-stage2-src="2A">A 代码水</button>
+              <button type="button" class="stage-src-btn" data-stage2-src="2B">B 纯水</button>
+              <button type="button" class="stage-src-btn" data-stage2-src="2D">D 负手版</button>
             </div>
             <button type="button" class="btn-ghost" id="toggleMarkersBtn2">隐藏圆标</button>
           </div>
@@ -3227,10 +3245,10 @@
             <strong>4. 第二张《贰·外物非缺》定稿版本选择与画面效果</strong>
             <span>请点选下方您最倾向作为第二联参赛定稿的版本（与上方卡片实时同步）：</span>
             <div class="inline-ver-radios" id="reviewVerRadios2">
-              <button type="button" class="ver-radio-pill is-chosen" data-pick2="2A">方案A · 水波代码版</button>
-              <button type="button" class="ver-radio-pill" data-pick2="2B">方案B · 纯水无代码版</button>
+              <button type="button" class="ver-radio-pill is-chosen" data-pick2="2A">方案A · 抚琴代码水版</button>
+              <button type="button" class="ver-radio-pill" data-pick2="2B">方案B · 抚琴纯水版</button>
+              <button type="button" class="ver-radio-pill" data-pick2="2D">方案D · 负手临风正式版</button>
               <button type="button" class="ver-radio-pill" data-pick2="2C">方案C · 倚石浅酌原稿</button>
-              <button type="button" class="ver-radio-pill" data-pick2="2D">方案D · 负手临风原稿</button>
             </div>
           </div>
           <div class="status-group">
@@ -3288,10 +3306,10 @@
           <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="D">壹·D 视窗</button>
           <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="mother">壹·母图</button>
           <!-- Poster 2 Tabs -->
-          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2A" style="display:none;">贰·A 代码水</button>
-          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2B" style="display:none;">贰·B 纯水</button>
-          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2C" style="display:none;">贰·C 浅酌</button>
-          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2D" style="display:none;">贰·D 负手</button>
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2A" style="display:none;">贰·A 抚琴代码水</button>
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2B" style="display:none;">贰·B 抚琴纯水</button>
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2D" style="display:none;">贰·D 负手正式版</button>
+          <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2C" style="display:none;">贰·C 浅酌原稿</button>
           <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2mother" style="display:none;">贰·母图</button>
         </div>
         <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
@@ -3422,14 +3440,14 @@
         '2D': {
           poster: 2,
           code: 'D',
-          label: '方案 D · 负手临风原稿',
-          shortTag: '方案 D · 负手临风',
-          diptychTag: '贰 · 方案 D · 负手临风原稿',
-          fullTitle: '《贰·外物非缺》方案 D · 负手临风 · 苍崖独立对照原稿',
-          sub: '1024×1536px 过程比选原稿 · 负手独立苍崖高留白构图（作为三态推演完整序列保留）',
+          label: '方案 D · 负手临风 · 纯水正式版',
+          shortTag: '方案 D · 负手正式版',
+          diptychTag: '贰 · 方案 D · 负手临风正式版',
+          fullTitle: '《贰·外物非缺》方案 D · 负手临风 · 纯水正式版（A3 300DPI 完稿）',
+          sub: '3508×4961px · 负手独立苍崖 + 雪岭秋月红梅修竹 · 四级中文与双印像素级同轴精修版',
           preview: './assets/previews/p2_plan_d.webp',
-          dlHref: './assets/originals/贰-外物非缺-候选D-负手临风原稿.png',
-          dlName: '贰-外物非缺-候选D-负手临风原稿.png'
+          dlHref: './assets/originals/贰-外物非缺-负手临风-A3超清300DPI无损版.png',
+          dlName: '贰-外物非缺-负手临风-A3超清300DPI无损版.png'
         },
         '2mother': {
           poster: 2,
