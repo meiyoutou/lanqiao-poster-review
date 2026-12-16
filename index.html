@@ -7,7 +7,7 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <link rel="icon" href="data:," />
-  <title>《过剩时代的“适度”》三联系列海报设计方案 · 壹&贰双联选版核对定稿单</title>
+  <title>《过剩时代的“适度”》三联系列海报设计方案 · 壹&贰&叁全套选版核对定稿单</title>
   <style>
     :root {
       --bg-page: #eef3f4;
@@ -2029,6 +2029,9 @@
     .dl-zip-hero.p2-zip {
       background: linear-gradient(135deg, #243b44 0%, #7d3629 100%);
     }
+    .dl-zip-hero.p3-zip {
+      background: linear-gradient(135deg, #253d37 0%, #9c3426 100%);
+    }
     .dl-group-title {
       font-size: 11.5px;
       font-weight: 700;
@@ -2043,6 +2046,10 @@
     .dl-group-title.p2 {
       color: var(--seal-red);
       border-left-color: var(--seal-red);
+    }
+    .dl-group-title.p3 {
+      color: #8b3626;
+      border-left-color: #8b3626;
     }
 
     /* Series Diptych Live Alignment Board in PART 02 */
@@ -2113,6 +2120,38 @@
       max-width: 780px;
       margin: 0 auto;
     }
+    .diptych-stage.triptych-stage {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      max-width: 1060px;
+    }
+    .triptych-dl-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .triptych-dl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: #f6f9fa;
+      color: var(--bg-dark);
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+    .triptych-dl-btn:hover {
+      border-color: var(--seal-red);
+      color: var(--seal-red);
+      background: #fff8f6;
+    }
     .diptych-slot {
       display: flex;
       flex-direction: column;
@@ -2154,8 +2193,14 @@
       #candGrid2 {
         grid-template-columns: repeat(3, 1fr);
       }
+      #candGrid3 {
+        grid-template-columns: repeat(2, minmax(0, 420px));
+        justify-content: center;
+        gap: 22px;
+      }
     }
-    #candGrid2 .cand-title {
+    #candGrid2 .cand-title,
+    #candGrid3 .cand-title {
       font-size: 16px;
       letter-spacing: -0.01em;
     }
@@ -2248,20 +2293,81 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
-    #p2DeepGrid .stage-src-btn {
+    #p2DeepGrid .stage-src-btn,
+    #p3DeepGrid .stage-src-btn {
       padding: 5px 8px;
       font-size: 11.5px;
     }
+
+    /* Poster 3 Split Viewport Dual Macro Focus (Right-Lower Scholar+Tea/Qin vs Mid-Left Boy+Red-Fur Horse) */
+    #splitViewport3 {
+      background: #f6f4ee;
+    }
+    #splitViewport3 .split-layer img {
+      object-position: 50% 50%;
+      transform-origin: 50% 50%;
+      transition: transform 0.28s ease, object-position 0.25s ease;
+    }
+    #splitViewport3.river-macro .split-layer img {
+      object-position: 50% 90%;
+      transform-origin: 60% 53%;
+      transform: scale(1.36);
+    }
+    #splitViewport3.figure-macro {
+      aspect-ratio: 16 / 11;
+      max-width: 760px;
+    }
+    #splitViewport3.figure-macro .split-layer img {
+      object-position: 50% 42%;
+      transform-origin: 22% 50%;
+      transform: scale(1.42);
+    }
+
+    /* 6-Section Top Nav -> Mobile Bottom Thumb Bar Breakpoint */
+    @media (max-width: 1060px) {
+      body {
+        padding-bottom: calc(82px + env(safe-area-inset-bottom));
+      }
+      .nav-links {
+        display: none;
+      }
+      .mobile-thumb-nav {
+        position: fixed;
+        left: 8px;
+        right: 8px;
+        bottom: calc(8px + env(safe-area-inset-bottom));
+        z-index: 115;
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 3px;
+        padding: 5px;
+        border-radius: 999px;
+        background: rgba(24, 42, 48, 0.92);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        box-shadow: 0 10px 28px rgba(15, 26, 31, 0.32);
+      }
+      .mnav-item {
+        font-size: 11px;
+        padding: 0 2px;
+      }
+    }
+
     @media (max-width: 760px) {
       .diptych-board {
         padding: 15px 13px;
       }
-      .diptych-stage {
-        gap: 8px;
+      .diptych-stage,
+      .diptych-stage.triptych-stage {
+        gap: 6px;
       }
       .diptych-slot-cap {
-        font-size: 10.5px;
-        padding: 4px 6px;
+        font-size: 10px;
+        padding: 4px 5px;
+      }
+      .diptych-slot-cap .slot-zoom-lbl {
+        display: none;
       }
     }
 
@@ -2274,6 +2380,7 @@
       <div class="brand-mini">
         <span class="seal-badge">壹</span>
         <span class="seal-badge" style="margin-left:-3px;">贰</span>
+        <span class="seal-badge" style="margin-left:-3px;">叁</span>
         <span class="brand-title-text">《过剩时代的“适度”》<span class="hide-xs">三联海报设计核对案</span></span>
         <span class="seal-outline hide-xs">适度</span>
       </div>
@@ -2281,28 +2388,37 @@
       <div class="nav-right-cluster">
         <nav class="nav-links">
           <a href="#sec-overview">一、全局总纲</a>
-          <a href="#sec-triptych">二、三联方案</a>
+          <a href="#sec-triptych">二、三联并置</a>
           <a href="#sec-poster1">三、壹·取之有界</a>
           <a href="#sec-poster2">四、贰·外物非缺</a>
-          <a href="#sec-review">五、核对导出</a>
+          <a href="#sec-poster3">五、叁·满中取乐</a>
+          <a href="#sec-review">六、核对导出</a>
         </nav>
 
         <div class="dl-hub" id="dlHub">
-          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip" download="贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip" title="一键打包下载第一联与第二联全部18个原图文件">
+          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/叁-满中取乐-候选原图全集-300DPI.zip" download="叁-满中取乐-候选原图全集-300DPI.zip" title="一键打包下载第一联、第二联与第三联全部27个原图文件">
             <span>⬇</span><span>一键下载<span class="hide-xs">全部</span>原图</span>
           </a>
           <button type="button" class="btn-dl-more" id="toggleDlMenuBtn" aria-expanded="false" aria-label="展开分张下载菜单">▾ 分张</button>
 
           <div class="dl-popover" id="dlPopover" role="dialog" aria-label="原图下载清单">
             <div class="dl-pop-head">
-              <strong>原图无损下载中心（壹 + 贰 共 18 文件）</strong>
+              <strong>原图无损下载中心（壹 + 贰 + 叁 共 27 文件）</strong>
               <button type="button" class="btn-ghost" id="closeDlMenuBtn" style="padding:3px 8px;min-height:28px;">关闭</button>
             </div>
 
             <div class="dl-zip-grid">
+              <a class="dl-zip-hero p3-zip" href="./assets/叁-满中取乐-候选原图全集-300DPI.zip" download="叁-满中取乐-候选原图全集-300DPI.zip">
+                <div>
+                  📦 第三联《叁·满中取乐》候选原图全集 ZIP（本轮最新）
+                  <span class="sub">含方案一 竹席烹泉候茶 + 方案二 膝横素琴听弦 300DPI PNG/JPG + 无字母图 + 双版三联总览图（29.3 MB）</span>
+                </div>
+                <span>保存《叁》⬇</span>
+              </a>
+
               <a class="dl-zip-hero p2-zip" href="./assets/贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip" download="贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip">
                 <div>
-                  📦 第二联《贰·留白仙境三方案》原图包 ZIP（最新推荐）
+                  📦 第二联《贰·留白仙境三方案》原图包 ZIP
                   <span class="sub">含方案一 水墨长街·边缘0/1代码消解 + 方案二 代码幻楼半码半玉 + 方案三 纯水墨 300DPI PNG/JPG（43.0 MB）</span>
                 </div>
                 <span>保存仙境包⬇</span>
@@ -2323,6 +2439,57 @@
                 </div>
                 <span>保存寒江包⬇</span>
               </a>
+            </div>
+
+            <div class="dl-group-title p3">
+              <span>第三联 · 《叁·满中取乐》（9 文件 · 双套 300DPI 完稿 + 三联总览）</span>
+              <span>3508×4961 · 300DPI</span>
+            </div>
+            <div class="dl-file-list">
+              <div class="dl-file-row">
+                <div>
+                  <div class="fname">★ 叁 · 方案一 · 竹席烹泉·执扇候茶版（方案2）</div>
+                  <div class="fmeta">3508×4961px · 书童牵千金裘白马入雾 + 竹席执蒲扇候茶烹泉</div>
+                </div>
+                <div class="dl-links-pair">
+                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-方案2-竹席烹泉候茶-A3超清300DPI无损版.png" download="叁-满中取乐-方案2-竹席烹泉候茶-A3超清300DPI无损版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-方案2-竹席烹泉候茶-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-方案2-竹席烹泉候茶-A3参赛提交版-300DPI.jpg">参赛JPG</a>
+                </div>
+              </div>
+
+              <div class="dl-file-row">
+                <div>
+                  <div class="fname">★ 叁 · 方案二 · 膝横素琴·焚香听弦版（方案3）</div>
+                  <div class="fmeta">3508×4961px · 书童牵千金裘白马入雾 + 膝横七弦古琴焚香听音</div>
+                </div>
+                <div class="dl-links-pair">
+                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-方案3-膝横素琴听弦-A3超清300DPI无损版.png" download="叁-满中取乐-方案3-膝横素琴听弦-A3超清300DPI无损版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-方案3-膝横素琴听弦-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-方案3-膝横素琴听弦-A3参赛提交版-300DPI.jpg">参赛JPG</a>
+                </div>
+              </div>
+
+              <div class="dl-file-row">
+                <div>
+                  <div class="fname">叁 · 阶段一纯景无字母图存档（双方案）</div>
+                  <div class="fmeta">未叠加文字印章前的纯净水墨底图</div>
+                </div>
+                <div class="dl-links-pair">
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-方案2-竹席烹泉候茶-无字母图.png" download="叁-满中取乐-方案2-竹席烹泉候茶-无字母图.png">烹泉母图</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-方案3-膝横素琴听弦-无字母图.png" download="叁-满中取乐-方案3-膝横素琴听弦-无字母图.png">素琴母图</a>
+                </div>
+              </div>
+
+              <div class="dl-file-row">
+                <div>
+                  <div class="fname">全套《壹·贰·叁》三联并置总览图 &amp; 双方案对比图</div>
+                  <div class="fmeta">高清成套并置总览 JPG（含烹泉版 / 素琴版 / 双案并置）</div>
+                </div>
+                <div class="dl-links-pair">
+                  <a class="dl-mini-a primary" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-方案2竹席烹泉版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-方案2竹席烹泉版.jpg">三联(烹泉)</a>
+                  <a class="dl-mini-a primary" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-方案3膝横素琴版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-方案3膝横素琴版.jpg">三联(素琴)</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-竹席烹泉与膝横素琴正式排版并置对比.jpg" download="叁-满中取乐-竹席烹泉与膝横素琴正式排版并置对比.jpg">双案对比</a>
+                </div>
+              </div>
             </div>
 
             <div class="dl-group-title">
@@ -2437,7 +2604,7 @@
             </div>
 
             <div class="wx-dl-tip" id="wxDlTip">
-              💡 手机提示：点击顶部「一键下载全部原图」将自动连下《壹》《贰》原图包；若微信内置浏览器拦截多文件下载，可在上方分别点击保存各 ZIP 或单张原图，或点右上角 <strong>··· → 在默认浏览器打开</strong>。
+              💡 手机提示：点击顶部「一键下载全部原图」将自动连下《壹》《贰》《叁》全部原图包；若微信内置浏览器拦截多文件下载，可在上方分别点击保存各 ZIP 或单张原图，或点右上角 <strong>··· → 在默认浏览器打开</strong>。
             </div>
           </div>
         </div>
@@ -2455,7 +2622,8 @@
       </p>
       <div class="hero-quick-jump">
         <a class="btn-hero-jump" href="#sec-poster1">👉 《壹·取之有界》四版比选</a>
-        <a class="btn-hero-jump" href="#sec-poster2">👉 《贰·外物非缺》五版比选（含水墨长街·边缘 0/1 代码消解版）</a>
+        <a class="btn-hero-jump" href="#sec-poster2">👉 《贰·外物非缺》五版比选</a>
+        <a class="btn-hero-jump" href="#sec-poster3">👉 《叁·满中取乐》双版比选（竹席烹泉 / 膝横素琴）</a>
         <a class="btn-hero-jump ghost" href="#sec-review">📋 填写核对单并一键复制反馈</a>
       </div>
       <div class="spec-strip">
@@ -2473,7 +2641,7 @@
         </div>
         <div class="spec-pill">
           <div class="k">当前实出进度</div>
-          <div class="v">《壹》双版 +《贰》五套 300DPI 完稿待选</div>
+          <div class="v">《壹》《贰》《叁》三联 300DPI 全部齐备</div>
         </div>
       </div>
     </section>
@@ -2562,8 +2730,8 @@
 
     <section id="sec-triptych" class="section">
       <div class="section-head">
-        <h2 class="section-title"><span class="section-num">PART 02</span>三联分主题完整定稿方案（壹 · 贰 · 叁）</h2>
-        <span class="section-desc">《壹》四版与《贰》五套 300DPI 成稿均已就绪，下方可同屏检验系列成套效果</span>
+        <h2 class="section-title"><span class="section-num">PART 02</span>三联分主题完整定稿方案与同屏成套并置台（壹 · 贰 · 叁）</h2>
+        <span class="section-desc">《壹》《贰》《叁》三联 300DPI 正式完稿均已齐备，下方可同屏检验三联成套气韵与四级中文同轴标尺对齐</span>
       </div>
 
       <div class="triptych-grid">
@@ -2631,7 +2799,7 @@
           </div>
         </article>
 
-        <article class="poster-card">
+        <article class="poster-card active-focus">
           <div class="poster-card-top">
             <div>
               <div class="poster-title-row">
@@ -2641,7 +2809,7 @@
               </div>
               <div style="font-size:12.5px;color:var(--ink-muted);">第三重：身处丰盈时代，主动择取真乐</div>
             </div>
-            <span class="poster-stage-pill">方案已锁定</span>
+            <a href="#sec-poster3" class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">双版成稿待比选 ↓</a>
           </div>
           <div class="poster-card-body">
             <div class="quote-panel">
@@ -2653,63 +2821,77 @@
               <span class="lbl">地脚箴言</span>
             </div>
             <div class="kv-list">
-              <div class="kv-item"><strong>核心破题（反清贫设计）：</strong>适度绝非苦行穷困，而是繁华敞开任取却主动卸下累赘（暗化“千金裘随手解下”之洒脱），腾出心力享受精神至乐。</div>
-              <div class="kv-item"><strong>空间比例：</strong>30% 上方敞开繁华高台 + 70% 清幽修竹暖雾留白。</div>
+              <div class="kv-item"><strong>核心破题（千金裘将出 × 反清贫）：</strong>适度绝非寒酸苦行，而是身处丰盈、<strong>呼儿将出千金裘与五花白马从容遣归云雾</strong>，却不嗜狂饮喧嚣，独取清茗素琴之本心至乐。</div>
+              <div class="kv-item"><strong>空间比例：</strong>30% 左中景牵马遣裘入雾 + 70% 暖阳疏竹通透大留白。</div>
             </div>
             <div class="contrast-split">
-              <div class="tag-excess"><strong>【过剩场 · 上方高台】</strong>无破墙阻隔，雾霭高台敞开堆叠礼盒群、信息流瀑与重重选择拱门（微人负重匆忙穿行）。</div>
-              <div class="tag-modest"><strong>【适度境 · 竹巷留白】</strong>竹径入口木架随意搭着<strong>主动解下的华美暖红锦裘</strong>；下方竹影间矮几仅置洁净<strong>一竹箪、一木瓢</strong>，主人公临风展卷烹茶自乐。</div>
+              <div class="tag-excess"><strong>【主动遣退 · 左中景】</strong>青衣小书童牵一匹鞍披华美<strong>朱砂红织金「千金裘」</strong>的骏美五花白马朝左缓步走入青黛晨雾，背影洒脱不恋外物。</div>
+              <div class="tag-modest"><strong>【满中取乐 · 右下竹席】</strong>高士头也不回地安坐清幽竹席，双案分呈<strong>执蒲扇候红泥小炉烹泉</strong>与<strong>膝横七弦素琴焚香听弦</strong>，旁置竹箪清盏书卷。</div>
             </div>
           </div>
         </article>
       </div>
 
-      <!-- 新增：壹 × 贰 双联同屏成套并置与像素级同轴标尺检视台 -->
+      <!-- 升级：壹 × 贰 × 叁 三联同屏成套并置与像素级同轴标尺检视台 -->
       <div class="diptych-board" id="seriesPairBoard">
         <div class="diptych-head">
           <h3>
-            <span>《壹·取之有界》×《贰·外物非缺》双联成套并置预览</span>
-            <span class="cpill ok">实时联动下方选版</span>
+            <span>《壹·取之有界》×《贰·外物非缺》×《叁·满中取乐》三联同屏成套并置预览</span>
+            <span class="cpill ok">实时联动三联选版</span>
           </h3>
           <div class="diptych-controls">
-            <button type="button" class="preset-pill is-active" data-pair-preset="A-2F">★ 壹代码水 + 贰水墨长街代码消解 [方案3]</button>
-            <button type="button" class="preset-pill" data-pair-preset="A-2G">★ 壹代码水 + 贰代码幻楼半码半玉 [附图款]</button>
-            <button type="button" class="preset-pill" data-pair-preset="A-2E">壹代码水 + 贰纯水墨仙境</button>
-            <button type="button" class="preset-pill" data-pair-preset="B-2E">壹纯水 + 贰纯水墨仙境</button>
-            <button type="button" class="preset-pill" data-pair-preset="B-2B">壹纯水 + 贰抚琴纯水</button>
-            <button type="button" class="preset-pill" data-pair-preset="B-2D">壹纯水 + 贰负手临风</button>
+            <button type="button" class="preset-pill is-active" data-trio-preset="A-2F-3A">★ 推荐①：壹代码水 + 贰长街代码消解 + 叁竹席烹泉</button>
+            <button type="button" class="preset-pill" data-trio-preset="A-2F-3B">★ 推荐②：壹代码水 + 贰长街代码消解 + 叁膝横素琴</button>
+            <button type="button" class="preset-pill" data-trio-preset="A-2G-3A">壹代码水 + 贰半码半玉 + 叁竹席烹泉</button>
+            <button type="button" class="preset-pill" data-trio-preset="A-2G-3B">壹代码水 + 贰半码半玉 + 叁膝横素琴</button>
+            <button type="button" class="preset-pill" data-trio-preset="B-2E-3A">纯水墨套①：壹纯水 + 贰纯水墨 + 叁竹席烹泉</button>
+            <button type="button" class="preset-pill" data-trio-preset="B-2E-3B">纯水墨套②：壹纯水 + 贰纯水墨 + 叁膝横素琴</button>
             <button type="button" class="preset-pill ruler-btn" id="toggleRulerBtn">📏 显示排版同轴标尺线</button>
           </div>
         </div>
 
-        <div class="diptych-stage" id="diptychStage">
+        <div class="diptych-stage triptych-stage" id="diptychStage">
           <div class="diptych-slot" id="diptychSlot1" title="点击放大检视第一联当前选定版本">
             <div class="diptych-img-wrap">
-              <img id="diptychImg1" src="./assets/previews/plan_a.webp?v=6" alt="第一联当前选定版本预览" />
+              <img id="diptychImg1" src="./assets/previews/plan_a.webp?v=7" alt="第一联当前选定版本预览" />
             </div>
             <div class="diptych-slot-cap">
               <span id="diptychCap1">壹 · 方案 A · 水波代码版</span>
-              <span>⊕ 放大</span>
+              <span class="slot-zoom-lbl">⊕ 放大</span>
             </div>
           </div>
           <div class="diptych-slot" id="diptychSlot2" title="点击放大检视第二联当前选定版本">
             <div class="diptych-img-wrap">
-              <img id="diptychImg2" src="./assets/previews/p2_plan_f.webp?v=6" alt="第二联当前选定版本预览" />
+              <img id="diptychImg2" src="./assets/previews/p2_plan_f.webp?v=7" alt="第二联当前选定版本预览" />
             </div>
             <div class="diptych-slot-cap">
-              <span id="diptychCap2">贰 · 方案一 · 水墨长街·边缘 0/1 代码消解版</span>
-              <span>⊕ 放大</span>
+              <span id="diptychCap2">贰 · 方案一 · 长街代码消解版</span>
+              <span class="slot-zoom-lbl">⊕ 放大</span>
+            </div>
+          </div>
+          <div class="diptych-slot" id="diptychSlot3" title="点击放大检视第三联当前选定版本">
+            <div class="diptych-img-wrap">
+              <img id="diptychImg3" src="./assets/previews/p3_plan_tea.webp?v=7" alt="第三联当前选定版本预览" />
+            </div>
+            <div class="diptych-slot-cap">
+              <span id="diptychCap3">叁 · 方案一 · 竹席烹泉候茶版</span>
+              <span class="slot-zoom-lbl">⊕ 放大</span>
             </div>
           </div>
 
           <div class="diptych-rulers" aria-hidden="true">
-            <div class="ruler-line" style="top:3.3%;"><span>天头眉题 + 壹/贰朱砂印同轴线</span></div>
+            <div class="ruler-line" style="top:3.3%;"><span>天头眉题 + 壹/贰/叁朱砂印同轴线</span></div>
             <div class="ruler-line" style="top:69.7%;"><span>竖排大号主标题起首同轴线</span></div>
             <div class="ruler-line" style="top:91.8%;"><span>「适度」朱文押脚印同轴线</span></div>
             <div class="ruler-line" style="top:96.8%;"><span>地脚 6+6 现代对仗箴言基线</span></div>
           </div>
         </div>
-        <p class="viewer-hint">点击上方预设可一键对比「水墨长街代码消解 vs 代码幻楼半码半玉 vs 纯水墨成套组合」· 开启标尺可核验四级中文与双印像素级对齐</p>
+
+        <div class="triptych-dl-row">
+          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-方案2竹席烹泉版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-方案2竹席烹泉版.jpg">⬇ 下载《壹·贰·叁》三联并置高清总览图（竹席烹泉版）</a>
+          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-方案3膝横素琴版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-方案3膝横素琴版.jpg">⬇ 下载《壹·贰·叁》三联并置高清总览图（膝横素琴版）</a>
+        </div>
+        <p class="viewer-hint">点击任一画幅即可打开高清放大抽屉秒切对比 · 开启同轴标尺可核验《壹》《贰》《叁》三联四级中文与双印像素级齐平，以及 65% → 40% → 30%「雾退白生」递进节奏</p>
       </div>
 
       <div class="table-scroll">
@@ -2756,7 +2938,7 @@
     <section id="sec-poster1" class="section">
       <div class="section-head">
         <h2 class="section-title"><span class="section-num">PART 03</span>第一张《壹·取之有界》四版实出比选与两阶段执行细则</h2>
-        <span class="section-desc">请点击画幅放大对比细节，选定您最认可的第一联定稿版本（选择结果自动同步至双联并置台与底部核对单）</span>
+        <span class="section-desc">请点击画幅放大对比细节，选定您最认可的第一联定稿版本（选择结果自动同步至三联并置台与底部核对单）</span>
       </div>
 
       <div class="cand-board">
@@ -3306,11 +3488,235 @@
       </div>
     </section>
 
-    <!-- ==================== PART 05: 方案核对单 ==================== -->
+    <!-- ==================== PART 05: 海报 3 《叁·满中取乐》 ==================== -->
+    <section id="sec-poster3" class="section">
+      <div class="section-head">
+        <h2 class="section-title"><span class="section-num">PART 05</span>第三张《叁·满中取乐》双版实出比选与两阶段执行细则</h2>
+        <span class="section-desc">以「呼儿将出千金裘与五花白马遣归晨雾 × 竹席烹泉或素琴听弦」破除穷困寒酸与贪杯俗态，支持左右拉杆与双微距比选</span>
+      </div>
+
+      <!-- 5A. 双版实出成稿比选墙 -->
+      <div class="cand-board">
+        <div class="cand-board-top">
+          <h3>
+            <span>《叁·满中取乐》双版正式完稿对比</span>
+            <span class="chosen-live-pill" id="chosenLiveBadge3">✓ 当前选定：方案一 · 竹席烹泉·执扇候茶版（方案2）</span>
+          </h3>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <a class="triptych-dl-btn" href="./assets/originals/叁-满中取乐-竹席烹泉与膝横素琴正式排版并置对比.jpg" download="叁-满中取乐-竹席烹泉与膝横素琴正式排版并置对比.jpg">⬇ 双方案同框对比大图</a>
+            <div class="mob-col-switch" id="mobColSwitch3" aria-label="第三联手机视图列数切换">
+              <button type="button" data-cols3="2" class="is-on">双列同屏</button>
+              <button type="button" data-cols3="1">单列大图</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cand-grid" id="candGrid3">
+          <!-- Plan 3A (方案一 / 原方案2: 竹席烹泉·执扇候茶版) -->
+          <article class="cand-card is-selected" data-ver3="3A">
+            <div class="cand-thumb" data-open-sheet="3A">
+              <img src="./assets/previews/p3_plan_tea.webp?v=7" alt="叁·方案一（方案2）：竹席烹泉·执扇候茶版" loading="eager" />
+              <span class="cand-letter-tag">方案一 · 方案2</span>
+              <span class="cand-selected-flag">✓ 已选定稿</span>
+              <span class="cand-new-ribbon">★ 本轮定稿 · 竹席烹泉</span>
+              <span class="cand-zoom-chip">⊕ 点图放大</span>
+            </div>
+            <div class="cand-body">
+              <div class="cand-title">竹席烹泉 · 执扇候茶版（方案2）</div>
+              <div class="cand-pills">
+                <span class="cpill ok">300DPI 完稿 · 呼儿遣裘</span>
+                <span class="cpill warm">执蒲扇候茶烹泉</span>
+              </div>
+              <p class="cand-desc">
+                左中景青衣小书童牵披<strong>朱砂红织金「千金裘」</strong>的五花白马朝左入雾（千金外物洒脱遣出）；右下高士安坐竹席，手执细编蒲扇垂眸浅笑候红泥小炭炉白瓷执壶水沸，旁置双青瓷盏、竹箪与展卷，清雅温润。
+              </p>
+              <div class="cand-actions">
+                <button type="button" class="btn-pick-cand" data-pick3="3A">✓ 已选此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-方案2-竹席烹泉候茶-A3超清300DPI无损版.png" download="叁-满中取乐-方案2-竹席烹泉候茶-A3超清300DPI无损版.png">⬇ 原图</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plan 3B (方案二 / 原方案3: 膝横素琴·焚香听弦版) -->
+          <article class="cand-card" data-ver3="3B">
+            <div class="cand-thumb" data-open-sheet="3B">
+              <img src="./assets/previews/p3_plan_qin.webp?v=7" alt="叁·方案二（方案3）：膝横素琴·焚香听弦版" loading="eager" />
+              <span class="cand-letter-tag">方案二 · 方案3</span>
+              <span class="cand-selected-flag">✓ 已选定稿</span>
+              <span class="cand-new-ribbon">★ 本轮定稿 · 膝横素琴</span>
+              <span class="cand-zoom-chip">⊕ 点图放大</span>
+            </div>
+            <div class="cand-body">
+              <div class="cand-title">膝横素琴 · 焚香听弦版（方案3）</div>
+              <div class="cand-pills">
+                <span class="cpill ok">300DPI 完稿 · 呼儿遣裘</span>
+                <span class="cpill warm">膝横七弦焚香听音</span>
+              </div>
+              <p class="cand-desc">
+                同源左中景书童牵朱砂红千金裘白马缓步入雾与右上 70% 暖阳疏竹大留白；右下高士盘坐竹席、双膝横置<strong>古朴深木七弦素琴</strong>轻拢慢捻垂眸听弦，席前青瓷三足小香炉袅起细烟，旁置竹箪与木瓢，高洁脱俗。
+              </p>
+              <div class="cand-actions">
+                <button type="button" class="btn-pick-cand" data-pick3="3B">选定此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-方案3-膝横素琴听弦-A3超清300DPI无损版.png" download="叁-满中取乐-方案3-膝横素琴听弦-A3超清300DPI无损版.png">⬇ 原图</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 5B. 第三联双版本同屏拉杆细节对比 -->
+        <div class="compare-panel">
+          <div class="compare-bar">
+            <div class="compare-selectors">
+              <span>↔ 左右拉杆同屏对比：</span>
+              <select class="cmp-select" id="cmpLeftSelect3" aria-label="第三联左侧对比版本">
+                <option value="3A" selected>左：方案一 · 竹席烹泉·执扇候茶版（方案2）</option>
+                <option value="3B">左：方案二 · 膝横素琴·焚香听弦版（方案3）</option>
+                <option value="3mother_tea">左：竹席烹泉·阶段一无字母图</option>
+                <option value="3mother_qin">左：膝横素琴·阶段一无字母图</option>
+              </select>
+              <span class="vs-sep">VS</span>
+              <select class="cmp-select" id="cmpRightSelect3" aria-label="第三联右侧对比版本">
+                <option value="3A">右：方案一 · 竹席烹泉·执扇候茶版（方案2）</option>
+                <option value="3B" selected>右：方案二 · 膝横素琴·焚香听弦版（方案3）</option>
+                <option value="3mother_tea">右：竹席烹泉·阶段一无字母图</option>
+                <option value="3mother_qin">右：膝横素琴·阶段一无字母图</option>
+              </select>
+            </div>
+            <div class="compare-zoom-group">
+              <button type="button" class="btn-river-zoom" id="riverMacroBtn3">⊕ 高士神态与茶琴雅器 2.3× 微距</button>
+              <button type="button" class="btn-river-zoom" id="figureMacroBtn3">⊕ 红裘白马与牵马书童 2.3× 微距</button>
+            </div>
+          </div>
+
+          <div class="split-viewport" id="splitViewport3">
+            <div class="split-layer layer-right">
+              <img id="cmpRightImg3" src="./assets/previews/p3_plan_qin.webp?v=7" alt="第三联右侧对比图" />
+            </div>
+            <div class="split-layer layer-left">
+              <img id="cmpLeftImg3" src="./assets/previews/p3_plan_tea.webp?v=7" alt="第三联左侧对比图" />
+            </div>
+            <span class="split-tag left" id="cmpLeftTag3">方案一 · 竹席烹泉候茶</span>
+            <span class="split-tag right" id="cmpRightTag3">方案二 · 膝横素琴听弦</span>
+            <div class="split-divider"></div>
+            <div class="split-knob" title="左右拖动滑块对比细节">⇆</div>
+          </div>
+          <p class="viewer-hint">默认对阵「方案一 竹席烹泉·执扇候茶版」VS「方案二 膝横素琴·焚香听弦版」· 点击右上双微距按钮可放大审视高士茶琴雅器或左中景千金裘白马</p>
+        </div>
+      </div>
+
+      <!-- 5C. 第三联两阶段分区联动细则 -->
+      <div class="p1-deep-grid" id="p3DeepGrid">
+        <aside class="mother-viewer">
+          <div class="viewer-toolbar">
+            <div class="stage-src-pills" role="tablist" aria-label="切换第三联画幅底图">
+              <button type="button" class="stage-src-btn is-active" data-stage3-src="3A">一 竹席烹泉</button>
+              <button type="button" class="stage-src-btn" data-stage3-src="3B">二 膝横素琴</button>
+              <button type="button" class="stage-src-btn" data-stage3-src="3mother_tea">烹泉母图</button>
+              <button type="button" class="stage-src-btn" data-stage3-src="3mother_qin">素琴母图</button>
+            </div>
+            <button type="button" class="btn-ghost" id="toggleMarkersBtn3">隐藏圆标</button>
+          </div>
+
+          <div class="img-stage" id="posterStage3" title="点击放大查看第三联高清画幅">
+            <img id="motherImg3" src="./assets/previews/p3_plan_tea.webp?v=7" alt="《叁·满中取乐》分区联动检视图" />
+            <button type="button" class="hotspot is-active" data-zone3="1" style="left:52%;top:18%;" aria-label="区域1：右上暖阳疏竹与 70% 通透大留白">①</button>
+            <button type="button" class="hotspot" data-zone3="2" style="left:32%;top:43%;" aria-label="区域2：左中景青衣书童牵朱砂红千金裘白马入雾">②</button>
+            <button type="button" class="hotspot" data-zone3="3" style="left:56%;top:74%;" aria-label="区域3：右下竹席高士执扇烹泉 vs 膝横素琴">③</button>
+            <button type="button" class="hotspot protect" data-zone3="4" style="left:16%;top:76%;" aria-label="区域4：左下四级中文满中取乐与双印同轴保护区">④</button>
+          </div>
+
+          <div class="viewer-hint">点击图中 ①～④ 圆标联动右侧细则 · 上方按钮可秒切方案一 / 方案二 / 无字母图</div>
+        </aside>
+
+        <div>
+          <div class="phase-block">
+            <div class="phase-header">
+              <h3>第一阶段（已完成）：多轮推演打磨锁定的「满中取乐」四大基底</h3>
+              <span class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">意境与坐标已核验锁定</span>
+            </div>
+            <div class="locked-grid">
+              <div class="locked-item">
+                <strong>1. 65% → 40% → 30%「雾退白生」终章收束</strong>
+                全幅 70% 化作澄明暖阳宣白与清透疏竹留白，仅左中景 30% 保留淡青黛远山晨雾，三联并置呈现从浓雾压境到豁然通透的视觉呼吸。
+              </div>
+              <div class="locked-item">
+                <strong>2. 「呼儿将出千金裘」叙事动作化繁为简</strong>
+                摒弃堆砌礼盒高台，改用宋画叙事神来一笔——青衣书童牵披<strong>朱砂红织金千金裘</strong>的五花白马朝左入雾离场，一眼点明“家有千金却主动遣出”。
+              </div>
+              <div class="locked-item">
+                <strong>3. 破除贪杯俗态，以烹泉听琴立名士清欢</strong>
+                摒弃仰头豪饮与夸张狂笑，高士不恋外物、垂眸含蓄微笑安坐竹席，以<strong>执扇候茶烹泉</strong>或<strong>膝横素琴焚香</strong>搭配竹箪清器，尽显内敛风骨。
+              </div>
+              <div class="locked-item">
+                <strong>4. 像素级复刻前两联四级中文与双印坐标</strong>
+                零英文纯净版面：天头眉题、右上「叁」白文印、左下「满中取乐」配「适度」朱文小印（落于“乐”字右下角）、《论语》题跋与地脚箴言严丝合缝同轴。
+              </div>
+            </div>
+          </div>
+
+          <div class="phase-block" style="margin-bottom:0;">
+            <div class="phase-header">
+              <h3>第二阶段（分区对照）：四区视觉叙事与双版差异细则</h3>
+              <span class="poster-stage-pill" style="background:var(--apricot-soft);color:var(--russet);">千金轻遣 · 独取真乐</span>
+            </div>
+            <p style="font-size:13.2px;color:var(--ink-body);margin-bottom:14px;">
+              围绕“满而能舍、舍中取乐”的诗意张力，形成以下四区精细对照：
+            </p>
+
+            <div class="zone-list" id="zoneList3">
+              <div class="zone-card is-active" data-zone3="1">
+                <div class="zone-head">
+                  <div class="zone-title"><span class="zone-index">1</span>右上清幽修竹与暖阳晨雾 → 70% 通透大留白境</div>
+                  <span class="zone-badge">三联最舒朗终章呼吸区</span>
+                </div>
+                <p class="zone-desc">
+                  右上斜出数竿苍劲青墨修竹与疏朗新叶，微暖晨光晕染素白画底，把第一联的深谷浓雾与第二联的云端幻街彻底涤净，化作内心充盈自在的天地留白。
+                </p>
+                <div class="zone-redline">防翻车红线：严禁在留白区堆塞多余家具杂物或重墨背景，保持 70% 宋画级空灵呼吸感。</div>
+              </div>
+
+              <div class="zone-card" data-zone3="2">
+                <div class="zone-head">
+                  <div class="zone-title"><span class="zone-index">2</span>左中景青衣小书童牵「朱砂红千金裘」五花白马入雾</div>
+                  <span class="zone-badge">反清贫点睛 · 主动舍弃符号</span>
+                </div>
+                <p class="zone-desc">
+                  小书童牵骏美五花白马朝左远去、渐入淡青黛雾霭；马背随意披搭的<strong>一袭暖朱砂红织金锦裘</strong>成为全幅唯一高饱和点睛色，与《壹》红叶、《贰》覆雪红梅形成三联一脉相承的朱砂视觉锚点。
+                </p>
+                <div class="zone-redline">防翻车红线：马匹骨骼修长端庄似宋人李公麟鞍马画法，朝左离去绝不回头拉扯，体现“主动遣退外物”之洒脱。</div>
+              </div>
+
+              <div class="zone-card" data-zone3="3">
+                <div class="zone-head">
+                  <div class="zone-title"><span class="zone-index">3</span>竹席高士雅事：执扇烹泉候茶（方案一）vs 膝横素琴听弦（方案二）</div>
+                  <span class="zone-badge">双案核心比选区</span>
+                </div>
+                <p class="zone-desc">
+                  <strong>方案一（竹席烹泉版）</strong>手执细编蒲扇候红泥炭炉白瓷壶水沸，旁置双青瓷盏、竹箪与展开书卷，更具人间烟火暖意；<strong>方案二（膝横素琴版）</strong>双膝横置七弦古琴抚弦听音，席前青瓷香炉升烟、旁置竹箪木瓢，更显高古琴心禅韵。
+                </p>
+                <div class="zone-redline">防翻车红线：高士神态恬淡垂眸浅笑（绝无酒态或夸张露齿笑），器物精炼克制（3～4 件雅器恰到好处）。</div>
+              </div>
+
+              <div class="zone-card zone-protect" data-zone3="4">
+                <div class="zone-head">
+                  <div class="zone-title"><span class="zone-index">4</span>左下「满中取乐」四级中文与双小印 → 同轴收官保护区</div>
+                  <span class="zone-badge">100% 纯净留白 · 三联像素级齐平</span>
+                </div>
+                <p class="zone-desc" style="margin-bottom:0;">
+                  竖排大字<code>满中取乐</code>钤<code>适度</code>朱文印，配《论语》“一箪食，一瓢饮…”双列题跋与地脚<code>繁华触手可及，只取心之所欢。</code>，字后纯净宣白毫无遮挡，与前两联并置如出一辙。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PART 06: 方案核对单 ==================== -->
     <section id="sec-review" class="section">
       <div class="section-head">
-        <h2 class="section-title"><span class="section-num">PART 05</span>方案核对单与双联选版意见一键汇总</h2>
-        <span class="section-desc">核对人可直接点选《壹》《贰》各自喜欢的版本与每项结论，点击底部按钮即可一键复制整洁汇总</span>
+        <h2 class="section-title"><span class="section-num">PART 06</span>方案核对单与三联选版意见一键汇总</h2>
+        <span class="section-desc">核对人可直接点选《壹》《贰》《叁》各自选定的定稿版本与每项结论，点击底部按钮即可一键复制整洁汇总</span>
       </div>
 
       <div class="review-card">
@@ -3375,23 +3781,27 @@
           <input type="text" class="note-input" placeholder="选填：倾向水墨长街代码消解、半码半玉还是纯水墨，或局部微调建议…" />
         </div>
 
-        <div class="check-row" data-item="5. 第三张《叁·满中取乐》构图与反清贫巧思">
+        <div class="check-row" data-item="5. 第三张《叁·满中取乐》定稿版本选择">
           <div class="check-label">
-            <strong>5. 第三张《叁·满中取乐》构图与反清贫巧思</strong>
-            <span>高台敞开繁华 + 竹径木架搭主动解下的暖红锦裘 + 竹影箪瓢展卷自乐</span>
+            <strong>5. 第三张《叁·满中取乐》定稿版本选择与画面效果</strong>
+            <span>请点选下方您最倾向作为第三联参赛定稿的版本（与上方卡片及三联并置台实时同步）：</span>
+            <div class="inline-ver-radios" id="reviewVerRadios3">
+              <button type="button" class="ver-radio-pill is-chosen" data-pick3="3A">★ 方案一 · 竹席烹泉·执扇候茶版(方案2)</button>
+              <button type="button" class="ver-radio-pill" data-pick3="3B">★ 方案二 · 膝横素琴·焚香听弦版(方案3)</button>
+            </div>
           </div>
           <div class="status-group">
             <button type="button" class="status-btn active-ok" data-val="确认通过">确认通过</button>
             <button type="button" class="status-btn" data-val="建议微调">建议微调</button>
           </div>
-          <input type="text" class="note-input" placeholder="选填：对第三张构图或细节的建议…" />
+          <input type="text" class="note-input" placeholder="选填：倾向竹席烹泉候茶还是膝横素琴听弦，或三联搭配备注…" />
         </div>
 
-        <textarea class="global-note" id="globalNote" placeholder="整体补充意见（选填，例如《壹》《贰》组合搭配偏好、第三张推进重点等）…"></textarea>
+        <textarea class="global-note" id="globalNote" placeholder="整体补充意见（选填，例如《壹》《贰》《叁》最终成套提交组合偏好、参赛装裱或展板说明等）…"></textarea>
 
         <div class="action-bar">
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <button type="button" class="btn-primary" id="copySummaryBtn">📋 复制双联选版结论与修改意见</button>
+            <button type="button" class="btn-primary" id="copySummaryBtn">📋 复制《壹·贰·叁》三联选版结论与核对意见</button>
             <button type="button" class="btn-ghost" id="printBtn" style="padding:10px 15px;font-size:13px;">打印 / 导出 PDF</button>
           </div>
           <div class="toast-msg" id="toastMsg" role="status" aria-live="polite"></div>
@@ -3401,16 +3811,17 @@
 
   </main>
 
-  <!-- Mobile Bottom Frosted-Glass Thumb Navigation (5 Sections) -->
+  <!-- Mobile Bottom Frosted-Glass Thumb Navigation (6 Sections) -->
   <nav class="mobile-thumb-nav" id="mobileThumbNav" aria-label="手机底部章节快速导航">
-    <a class="mnav-item is-active" href="#sec-overview" data-sec="sec-overview">01 总纲</a>
-    <a class="mnav-item" href="#sec-triptych" data-sec="sec-triptych">02 三联</a>
-    <a class="mnav-item" href="#sec-poster1" data-sec="sec-poster1" id="mobNavPickTab">03 壹(A)</a>
-    <a class="mnav-item" href="#sec-poster2" data-sec="sec-poster2" id="mobNavPickTab2">04 贰(一)</a>
-    <a class="mnav-item" href="#sec-review" data-sec="sec-review">05 核对</a>
+    <a class="mnav-item is-active" href="#sec-overview" data-sec="sec-overview">总纲</a>
+    <a class="mnav-item" href="#sec-triptych" data-sec="sec-triptych">三联</a>
+    <a class="mnav-item" href="#sec-poster1" data-sec="sec-poster1" id="mobNavPickTab">壹(A)</a>
+    <a class="mnav-item" href="#sec-poster2" data-sec="sec-poster2" id="mobNavPickTab2">贰(一)</a>
+    <a class="mnav-item" href="#sec-poster3" data-sec="sec-poster3" id="mobNavPickTab3">叁(一)</a>
+    <a class="mnav-item" href="#sec-review" data-sec="sec-review">核对</a>
   </nav>
 
-  <!-- L2 Bottom-Up HD Inspection & Quick-Switch Sheet (Supports Poster 1 & Poster 2) -->
+  <!-- L2 Bottom-Up HD Inspection & Quick-Switch Sheet (Supports Poster 1, Poster 2 & Poster 3) -->
   <div class="sheet-backdrop" id="sheetBackdrop" aria-hidden="true">
     <div class="inspect-sheet" role="dialog" aria-modal="true" aria-label="海报高清放大与版本秒切检视台">
       <div class="sheet-topbar">
@@ -3429,6 +3840,11 @@
           <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2B" style="display:none;">贰·四 抚琴纯水</button>
           <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2D" style="display:none;">贰·五 负手临风</button>
           <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2mother" style="display:none;">贰·母图</button>
+          <!-- Poster 3 Tabs -->
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3A" style="display:none;">★ 叁·一 竹席烹泉候茶(方案2)</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3B" style="display:none;">★ 叁·二 膝横素琴听弦(方案3)</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_tea" style="display:none;">叁·烹泉无字母图</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_qin" style="display:none;">叁·素琴无字母图</button>
         </div>
         <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
           <button type="button" class="sheet-series-switch" id="sheetSeriesSwitchBtn">⇄ 切看《贰》</button>
@@ -3605,22 +4021,79 @@
           preview: './assets/previews/p2_mother.webp?v=6',
           dlHref: './assets/originals/贰-外物非缺-投光负手仙境-无字母图原稿.png',
           dlName: '贰-外物非缺-投光负手仙境-无字母图原稿.png'
+        },
+
+        // ===== Poster 3 =====
+        '3A': {
+          poster: 3,
+          code: '一',
+          label: '方案一 · 竹席烹泉·执扇候茶版（方案2）',
+          shortTag: '方案一 · 竹席烹泉候茶',
+          diptychTag: '叁 · 方案一 · 竹席烹泉候茶版',
+          fullTitle: '《叁·满中取乐》方案一（方案2）· 竹席烹泉 · 执扇候茶正式版（A3 300DPI）',
+          sub: '3508×4961px · 呼儿牵朱砂红千金裘白马入雾 + 70% 暖阳疏竹留白 + 竹席执蒲扇候茶烹泉 · 像素级同轴排版',
+          preview: './assets/previews/p3_plan_tea.webp?v=7',
+          dlHref: './assets/originals/叁-满中取乐-方案2-竹席烹泉候茶-A3超清300DPI无损版.png',
+          dlName: '叁-满中取乐-方案2-竹席烹泉候茶-A3超清300DPI无损版.png',
+          jpgHref: './assets/originals/叁-满中取乐-方案2-竹席烹泉候茶-A3参赛提交版-300DPI.jpg',
+          jpgName: '叁-满中取乐-方案2-竹席烹泉候茶-A3参赛提交版-300DPI.jpg'
+        },
+        '3B': {
+          poster: 3,
+          code: '二',
+          label: '方案二 · 膝横素琴·焚香听弦版（方案3）',
+          shortTag: '方案二 · 膝横素琴听弦',
+          diptychTag: '叁 · 方案二 · 膝横素琴听弦版',
+          fullTitle: '《叁·满中取乐》方案二（方案3）· 膝横素琴 · 焚香听弦正式版（A3 300DPI）',
+          sub: '3508×4961px · 呼儿牵朱砂红千金裘白马入雾 + 70% 暖阳疏竹留白 + 膝横七弦古琴青瓷炉焚香 · 像素级同轴排版',
+          preview: './assets/previews/p3_plan_qin.webp?v=7',
+          dlHref: './assets/originals/叁-满中取乐-方案3-膝横素琴听弦-A3超清300DPI无损版.png',
+          dlName: '叁-满中取乐-方案3-膝横素琴听弦-A3超清300DPI无损版.png',
+          jpgHref: './assets/originals/叁-满中取乐-方案3-膝横素琴听弦-A3参赛提交版-300DPI.jpg',
+          jpgName: '叁-满中取乐-方案3-膝横素琴听弦-A3参赛提交版-300DPI.jpg'
+        },
+        '3mother_tea': {
+          poster: 3,
+          code: 'mother',
+          isMother: true,
+          label: '阶段一 · 竹席烹泉纯景无字母图',
+          shortTag: '竹席烹泉无字母图',
+          fullTitle: '《叁·满中取乐》竹席烹泉版 · 第一阶段纯景无字母图',
+          sub: '未叠加文字印章前的纯净底图（含书童牵朱砂红千金裘白马入雾、70%暖阳修竹留白与竹席烹泉高士）',
+          preview: './assets/previews/p3_mother_tea.webp?v=7',
+          dlHref: './assets/originals/叁-满中取乐-方案2-竹席烹泉候茶-无字母图.png',
+          dlName: '叁-满中取乐-方案2-竹席烹泉候茶-无字母图.png'
+        },
+        '3mother_qin': {
+          poster: 3,
+          code: 'mother',
+          isMother: true,
+          label: '阶段一 · 膝横素琴纯景无字母图',
+          shortTag: '膝横素琴无字母图',
+          fullTitle: '《叁·满中取乐》膝横素琴版 · 第一阶段纯景无字母图',
+          sub: '未叠加文字印章前的纯净底图（含书童牵朱砂红千金裘白马入雾、70%暖阳修竹留白与膝横素琴高士）',
+          preview: './assets/previews/p3_mother_qin.webp?v=7',
+          dlHref: './assets/originals/叁-满中取乐-方案3-膝横素琴听弦-无字母图.png',
+          dlName: '叁-满中取乐-方案3-膝横素琴听弦-无字母图.png'
         }
       };
 
       const ZIP_P1 = './assets/壹-取之有界-候选原图全集-300DPI.zip';
       const ZIP_P2_A = './assets/贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip';
       const ZIP_P2_B = './assets/贰-外物非缺-寒江纯水对照原图包(方案四_五)-300DPI.zip';
+      const ZIP_P3 = './assets/叁-满中取乐-候选原图全集-300DPI.zip';
 
-      const STORAGE_KEY = 'siluna_moderation_poster_review_v6';
+      const STORAGE_KEY = 'siluna_moderation_poster_review_v7';
       let selectedVer1 = 'A';
       let selectedVer2 = '2F';
+      let selectedVer3 = '3A';
       let currentStageVer1 = 'A';
       let currentStageVer2 = '2F';
-      let currentSheetVer = '2F';
+      let currentStageVer3 = '3A';
+      let currentSheetVer = '3A';
       let sheetOpenHistoryPushed = false;
 
-      // 1. Top-Right Download Hub (1-Click Dual-ZIP + Popover)
+      // 1. Top-Right Download Hub (1-Click Quad-ZIP + Popover)
       const dlPopover = document.getElementById('dlPopover');
       const toggleDlMenuBtn = document.getElementById('toggleDlMenuBtn');
       const closeDlMenuBtn = document.getElementById('closeDlMenuBtn');
@@ -3658,30 +4131,37 @@
             a.click();
             setTimeout(() => a.remove(), 1200);
           };
-          triggerDl(ZIP_P2_A, '贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip');
+          triggerDl(ZIP_P3, '叁-满中取乐-候选原图全集-300DPI.zip');
           setTimeout(() => {
-            triggerDl(ZIP_P1, '壹-取之有界-候选原图全集-300DPI.zip');
+            triggerDl(ZIP_P2_A, '贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip');
           }, 480);
           setTimeout(() => {
-            triggerDl(ZIP_P2_B, '贰-外物非缺-寒江纯水对照原图包(方案四_五)-300DPI.zip');
+            triggerDl(ZIP_P1, '壹-取之有界-候选原图全集-300DPI.zip');
           }, 960);
+          setTimeout(() => {
+            triggerDl(ZIP_P2_B, '贰-外物非缺-寒江纯水对照原图包(方案四_五)-300DPI.zip');
+          }, 1440);
         }
       });
 
-      // 2. Series Diptych Live Preview Sync
+      // 2. Series Triptych Live Preview Sync (壹 × 贰 × 叁)
       const diptychImg1 = document.getElementById('diptychImg1');
       const diptychImg2 = document.getElementById('diptychImg2');
+      const diptychImg3 = document.getElementById('diptychImg3');
       const diptychCap1 = document.getElementById('diptychCap1');
       const diptychCap2 = document.getElementById('diptychCap2');
+      const diptychCap3 = document.getElementById('diptychCap3');
       const diptychSlot1 = document.getElementById('diptychSlot1');
       const diptychSlot2 = document.getElementById('diptychSlot2');
+      const diptychSlot3 = document.getElementById('diptychSlot3');
       const diptychStage = document.getElementById('diptychStage');
       const toggleRulerBtn = document.getElementById('toggleRulerBtn');
-      const presetPills = Array.from(document.querySelectorAll('[data-pair-preset]'));
+      const presetPills = Array.from(document.querySelectorAll('[data-trio-preset]'));
 
       function syncDiptychBoard() {
         const v1 = VERSIONS[selectedVer1];
         const v2 = VERSIONS[selectedVer2];
+        const v3 = VERSIONS[selectedVer3];
         if (v1) {
           diptychImg1.src = v1.preview;
           diptychCap1.textContent = v1.diptychTag;
@@ -3690,17 +4170,22 @@
           diptychImg2.src = v2.preview;
           diptychCap2.textContent = v2.diptychTag;
         }
-        const curKey = selectedVer1 + '-' + selectedVer2;
+        if (v3 && diptychImg3 && diptychCap3) {
+          diptychImg3.src = v3.preview;
+          diptychCap3.textContent = v3.diptychTag;
+        }
+        const curKey = selectedVer1 + '-' + selectedVer2 + '-' + selectedVer3;
         presetPills.forEach((p) => {
-          p.classList.toggle('is-active', p.dataset.pairPreset === curKey);
+          p.classList.toggle('is-active', p.dataset.trioPreset === curKey);
         });
       }
 
       presetPills.forEach((btn) => {
         btn.addEventListener('click', () => {
-          const [p1, p2] = btn.dataset.pairPreset.split('-');
+          const [p1, p2, p3] = btn.dataset.trioPreset.split('-');
           applySelectedVersion1(p1, false);
           applySelectedVersion2(p2, false);
+          if (p3) applySelectedVersion3(p3, false);
           saveState();
         });
       });
@@ -3713,6 +4198,7 @@
 
       diptychSlot1.addEventListener('click', () => openSheet(selectedVer1));
       diptychSlot2.addEventListener('click', () => openSheet(selectedVer2));
+      if (diptychSlot3) diptychSlot3.addEventListener('click', () => openSheet(selectedVer3));
 
       // 3A. Poster 1 Candidate Selection
       const candCards1 = Array.from(document.querySelectorAll('#candGrid .cand-card'));
@@ -3733,7 +4219,7 @@
           p.classList.toggle('is-chosen', p.dataset.pick === ver);
         });
         chosenLiveBadge1.textContent = '✓ 当前选定：' + VERSIONS[ver].label;
-        if (mobNavPickTab1) mobNavPickTab1.textContent = '03 壹(' + VERSIONS[ver].code + ')';
+        if (mobNavPickTab1) mobNavPickTab1.textContent = '壹(' + VERSIONS[ver].code + ')';
         syncDiptychBoard();
         syncSheetPickButton();
         if (persist !== false) saveState();
@@ -3765,7 +4251,7 @@
           p.classList.toggle('is-chosen', p.dataset.pick2 === ver);
         });
         chosenLiveBadge2.textContent = '✓ 当前选定：' + VERSIONS[ver].label;
-        if (mobNavPickTab2) mobNavPickTab2.textContent = '04 贰(' + VERSIONS[ver].code + ')';
+        if (mobNavPickTab2) mobNavPickTab2.textContent = '贰(' + VERSIONS[ver].code + ')';
         syncDiptychBoard();
         syncSheetPickButton();
         if (persist !== false) saveState();
@@ -3778,9 +4264,42 @@
         });
       });
 
-      // Mobile 2-col / 1-col switchers for both Poster 1 and Poster 2
+      // 3C. Poster 3 Candidate Selection
+      const candCards3 = Array.from(document.querySelectorAll('#candGrid3 .cand-card'));
+      const pickBtns3 = Array.from(document.querySelectorAll('[data-pick3]'));
+      const chosenLiveBadge3 = document.getElementById('chosenLiveBadge3');
+      const mobNavPickTab3 = document.getElementById('mobNavPickTab3');
+
+      function applySelectedVersion3(ver, persist) {
+        if (!VERSIONS[ver] || VERSIONS[ver].poster !== 3 || VERSIONS[ver].isMother) return;
+        selectedVer3 = ver;
+        candCards3.forEach((c) => {
+          const match = c.dataset.ver3 === ver;
+          c.classList.toggle('is-selected', match);
+          const btn = c.querySelector('.btn-pick-cand');
+          if (btn) btn.textContent = match ? '✓ 已选此版' : '选定此版';
+        });
+        Array.from(document.querySelectorAll('#reviewVerRadios3 .ver-radio-pill')).forEach((p) => {
+          p.classList.toggle('is-chosen', p.dataset.pick3 === ver);
+        });
+        if (chosenLiveBadge3) chosenLiveBadge3.textContent = '✓ 当前选定：' + VERSIONS[ver].label;
+        if (mobNavPickTab3) mobNavPickTab3.textContent = '叁(' + VERSIONS[ver].code + ')';
+        syncDiptychBoard();
+        syncSheetPickButton();
+        if (persist !== false) saveState();
+      }
+
+      pickBtns3.forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          applySelectedVersion3(btn.dataset.pick3, true);
+        });
+      });
+
+      // Mobile 2-col / 1-col switchers for Poster 1, Poster 2 & Poster 3
       function bindMobColSwitch(switchId, gridId, attrName) {
         const grid = document.getElementById(gridId);
+        if (!grid) return;
         const btns = Array.from(document.querySelectorAll('#' + switchId + ' button'));
         btns.forEach((b) => {
           b.addEventListener('click', () => {
@@ -3792,6 +4311,7 @@
       }
       bindMobColSwitch('mobColSwitch', 'candGrid', 'data-cols');
       bindMobColSwitch('mobColSwitch2', 'candGrid2', 'data-cols2');
+      bindMobColSwitch('mobColSwitch3', 'candGrid3', 'data-cols3');
 
       // 4. Reusable Split-Slider Comparison Controller (for Poster 1 and Poster 2)
       function initSplitComparator(cfg) {
@@ -3894,7 +4414,21 @@
         altMacroTextOff: '⊕ 人物与覆雪梅枝 2.4× 微距'
       });
 
-      // 5. Reusable Stage Hotspots + Stage Source Switcher (for Poster 1 and Poster 2)
+      initSplitComparator({
+        viewportId: 'splitViewport3',
+        leftSelId: 'cmpLeftSelect3',
+        rightSelId: 'cmpRightSelect3',
+        leftImgId: 'cmpLeftImg3',
+        rightImgId: 'cmpRightImg3',
+        leftTagId: 'cmpLeftTag3',
+        rightTagId: 'cmpRightTag3',
+        macroBtnId: 'riverMacroBtn3',
+        macroTextOff: '⊕ 高士神态与茶琴雅器 2.3× 微距',
+        altMacroBtnId: 'figureMacroBtn3',
+        altMacroTextOff: '⊕ 红裘白马与牵马书童 2.3× 微距'
+      });
+
+      // 5. Reusable Stage Hotspots + Stage Source Switcher (for Poster 1, Poster 2 & Poster 3)
       function initStageHotspots(cfg) {
         const stageEl = document.getElementById(cfg.stageId);
         const imgEl = document.getElementById(cfg.imgId);
@@ -3964,7 +4498,18 @@
         setStageVer: (v) => { currentStageVer2 = v; }
       });
 
-      // 6. L2 Bottom-Up HD Inspection Sheet (Unified for Poster 1 & Poster 2)
+      initStageHotspots({
+        stageId: 'posterStage3',
+        imgId: 'motherImg3',
+        toggleMarkersId: 'toggleMarkersBtn3',
+        zoneListId: 'zoneList3',
+        zoneAttr: 'data-zone3',
+        srcAttr: 'data-stage3-src',
+        getStageVer: () => currentStageVer3,
+        setStageVer: (v) => { currentStageVer3 = v; }
+      });
+
+      // 6. L2 Bottom-Up HD Inspection Sheet (Unified for Poster 1, Poster 2 & Poster 3)
       const sheetBackdrop = document.getElementById('sheetBackdrop');
       const sheetCloseBtn = document.getElementById('sheetCloseBtn');
       const sheetTabs = Array.from(document.querySelectorAll('.sheet-tab'));
@@ -3989,9 +4534,13 @@
           const isSel = currentSheetVer === selectedVer1;
           sheetPickBtn.textContent = isSel ? '✓ 已选为《壹》定稿' : '✓ 选定为《壹》定稿';
           sheetPickBtn.style.background = isSel ? '#2c5b68' : '#236b48';
-        } else {
+        } else if (info.poster === 2) {
           const isSel = currentSheetVer === selectedVer2;
           sheetPickBtn.textContent = isSel ? '✓ 已选为《贰》定稿' : '✓ 选定为《贰》定稿';
+          sheetPickBtn.style.background = isSel ? '#2c5b68' : '#236b48';
+        } else {
+          const isSel = currentSheetVer === selectedVer3;
+          sheetPickBtn.textContent = isSel ? '✓ 已选为《叁》定稿' : '✓ 选定为《叁》定稿';
           sheetPickBtn.style.background = isSel ? '#2c5b68' : '#236b48';
         }
       }
@@ -3999,7 +4548,7 @@
       function renderSheetVersion(ver) {
         const info = VERSIONS[ver];
         if (!info) return;
-        const defaultRy = (ver === '2F' || ver === '2G') ? 0.24 : 0.58;
+        const defaultRy = (ver === '2F' || ver === '2G') ? 0.24 : (info.poster === 3 ? 0.62 : 0.58);
         const rx = sheetCanvas.scrollWidth > sheetCanvas.clientWidth
           ? sheetCanvas.scrollLeft / (sheetCanvas.scrollWidth - sheetCanvas.clientWidth)
           : 0.48;
@@ -4029,7 +4578,9 @@
           t.style.display = sameGrp ? 'inline-block' : 'none';
           t.classList.toggle('is-active', t.dataset.sheetVer === ver);
         });
-        sheetSeriesSwitchBtn.textContent = info.poster === 1 ? '⇄ 切看《贰》' : '⇄ 切看《壹》';
+        sheetSeriesSwitchBtn.textContent = info.poster === 1
+          ? '⇄ 切看《贰》'
+          : (info.poster === 2 ? '⇄ 切看《叁》' : '⇄ 切看《壹》');
         syncSheetPickButton();
 
         if (sheetCanvas.classList.contains('is-zoomed')) {
@@ -4045,6 +4596,8 @@
         if (!info) return;
         if (info.poster === 1) {
           renderSheetVersion(selectedVer2);
+        } else if (info.poster === 2) {
+          renderSheetVersion(selectedVer3);
         } else {
           renderSheetVersion(selectedVer1);
         }
@@ -4099,7 +4652,10 @@
         sheetZoomBtn.classList.toggle('zoomed', zoomed);
         sheetZoomBtn.textContent = zoomed ? '↺ 1× 全幅' : '⊕ 2.2× 细节';
         if (zoomed) {
-          const targetRy = (currentSheetVer === '2F' || currentSheetVer === '2G') ? 0.24 : 0.58;
+          const curInfo = VERSIONS[currentSheetVer];
+          const targetRy = (currentSheetVer === '2F' || currentSheetVer === '2G')
+            ? 0.24
+            : (curInfo && curInfo.poster === 3 ? 0.62 : 0.58);
           requestAnimationFrame(() => {
             sheetCanvas.scrollLeft = (sheetCanvas.scrollWidth - sheetCanvas.clientWidth) * 0.48;
             sheetCanvas.scrollTop = (sheetCanvas.scrollHeight - sheetCanvas.clientHeight) * targetRy;
@@ -4112,8 +4668,10 @@
         if (!info || info.isMother) return;
         if (info.poster === 1) {
           applySelectedVersion1(currentSheetVer, true);
-        } else {
+        } else if (info.poster === 2) {
           applySelectedVersion2(currentSheetVer, true);
+        } else {
+          applySelectedVersion3(currentSheetVer, true);
         }
       });
 
@@ -4127,6 +4685,7 @@
           const data = {
             selectedVer1,
             selectedVer2,
+            selectedVer3,
             rows: rows.map((row) => {
               const activeBtn = row.querySelector('.status-btn.active-ok, .status-btn.active-edit');
               const note = row.querySelector('.note-input').value;
@@ -4154,6 +4713,9 @@
           }
           if (data.selectedVer2 && VERSIONS[data.selectedVer2]) {
             applySelectedVersion2(data.selectedVer2, false);
+          }
+          if (data.selectedVer3 && VERSIONS[data.selectedVer3]) {
+            applySelectedVersion3(data.selectedVer3, false);
           }
           if (Array.isArray(data.rows)) {
             data.rows.forEach((saved, idx) => {
@@ -4196,9 +4758,10 @@
 
       document.getElementById('copySummaryBtn').addEventListener('click', async () => {
         const lines = [
-          '【《过剩时代的“适度”》三联海报方案核对与双联选版反馈】',
+          '【《过剩时代的“适度”》三联系列海报方案核对与全套选版反馈】',
           '🎯 第一联《壹·取之有界》选定版本：' + VERSIONS[selectedVer1].label,
-          '🎯 第二联《贰·外物非缺》选定版本：' + VERSIONS[selectedVer2].label
+          '🎯 第二联《贰·外物非缺》选定版本：' + VERSIONS[selectedVer2].label,
+          '🎯 第三联《叁·满中取乐》选定版本：' + VERSIONS[selectedVer3].label
         ];
         rows.forEach((row) => {
           const title = row.dataset.item;
@@ -4215,7 +4778,7 @@
         const text = lines.join('\n');
         try {
           await navigator.clipboard.writeText(text);
-          toastMsg.textContent = '✓ 已复制《壹》《贰》双联选版结论与核对汇总，可直接粘贴发送！';
+          toastMsg.textContent = '✓ 已复制《壹·贰·叁》三联选版结论与核对汇总，可直接粘贴发送！';
         } catch (_) {
           const ta = document.createElement('textarea');
           ta.value = text;
@@ -4223,16 +4786,16 @@
           ta.select();
           document.execCommand('copy');
           ta.remove();
-          toastMsg.textContent = '✓ 已复制《壹》《贰》双联选版结论与核对汇总，可直接粘贴发送！';
+          toastMsg.textContent = '✓ 已复制《壹·贰·叁》三联选版结论与核对汇总，可直接粘贴发送！';
         }
         setTimeout(() => { toastMsg.textContent = ''; }, 3500);
       });
 
       document.getElementById('printBtn').addEventListener('click', () => window.print());
 
-      // 8. Mobile Bottom Thumb Bar Scroll-Spy (5 Sections)
+      // 8. Mobile Bottom Thumb Bar Scroll-Spy (6 Sections)
       const mnavItems = Array.from(document.querySelectorAll('.mnav-item'));
-      const secIds = ['sec-overview', 'sec-triptych', 'sec-poster1', 'sec-poster2', 'sec-review'];
+      const secIds = ['sec-overview', 'sec-triptych', 'sec-poster1', 'sec-poster2', 'sec-poster3', 'sec-review'];
       const secs = secIds.map((id) => document.getElementById(id)).filter(Boolean);
       if ('IntersectionObserver' in window && secs.length) {
         const io = new IntersectionObserver((entries) => {
