@@ -1144,8 +1144,7 @@
       touch-action: pan-y;
       --split: 50%;
     }
-    .split-viewport.river-macro,
-    #splitViewport.figure-macro {
+    .split-viewport.river-macro {
       aspect-ratio: 16 / 11;
       max-width: 760px;
     }
@@ -1166,11 +1165,6 @@
     }
     .split-viewport.river-macro .split-layer img {
       transform: scale(2.35);
-    }
-    #splitViewport.figure-macro .split-layer img {
-      object-position: 36% 20%;
-      transform-origin: 32% 22%;
-      transform: scale(1.92);
     }
     .split-layer.layer-left {
       clip-path: inset(0 calc(100% - var(--split)) 0 0);
@@ -2194,7 +2188,7 @@
     }
     @media (min-width: 1041px) {
       #candGrid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(4, 1fr);
       }
       #candGrid2 {
         grid-template-columns: repeat(3, 1fr);
@@ -2203,15 +2197,10 @@
         grid-template-columns: repeat(3, 1fr);
       }
     }
-    #candGrid .cand-title,
     #candGrid2 .cand-title,
     #candGrid3 .cand-title {
       font-size: 16px;
       letter-spacing: -0.01em;
-    }
-    #sec-poster1 .stage-src-btn {
-      padding: 5px 8px;
-      font-size: 11.5px;
     }
     .cand-new-ribbon {
       position: absolute;
@@ -2308,7 +2297,7 @@
       font-size: 11.5px;
     }
 
-    /* Poster 3 Split Viewport Dual Macro Focus (Right-Lower Scholar+Stove vs Upper Distant-Mountain / Blank Sky) */
+    /* Poster 3 Split Viewport Dual Macro Focus (Right-Lower Scholar+Cottage vs Upper/Mid-Left Wireframe Horse+Pavilion) */
     #splitViewport3 {
       background: #f6f4ee;
     }
@@ -2319,7 +2308,7 @@
     }
     #splitViewport3.river-macro .split-layer img {
       object-position: 60% 74%;
-      transform-origin: 68% 58%;
+      transform-origin: 68% 60%;
       transform: scale(1.38);
     }
     #splitViewport3.figure-macro {
@@ -2327,9 +2316,14 @@
       max-width: 760px;
     }
     #splitViewport3.figure-macro .split-layer img {
-      object-position: 45% 24%;
-      transform-origin: 38% 36%;
-      transform: scale(1.18);
+      object-position: 48% 18%;
+      transform-origin: 46% 24%;
+      transform: scale(1.26);
+    }
+    #splitViewport3.figure-macro.blank-horse-focus .split-layer img {
+      object-position: 34% 46%;
+      transform-origin: 33% 47%;
+      transform: scale(1.34);
     }
 
     /* 6-Section Top Nav -> Mobile Bottom Thumb Bar Breakpoint */
@@ -2405,46 +2399,30 @@
         </nav>
 
         <div class="dl-hub" id="dlHub">
-          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/壹-取之有界-新方案A(苍灰原山化码)原图包-300DPI.zip" download="壹-取之有界-新方案A(苍灰原山化码)原图包-300DPI.zip" title="一键打包下载第一联、第二联与第三联全部50个原图文件">
+          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip" download="叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip" title="一键打包下载第一联、第二联与第三联全部42个原图文件">
             <span>⬇</span><span>一键下载<span class="hide-xs">全部</span>原图</span>
           </a>
           <button type="button" class="btn-dl-more" id="toggleDlMenuBtn" aria-expanded="false" aria-label="展开分张下载菜单">▾ 分张</button>
 
           <div class="dl-popover" id="dlPopover" role="dialog" aria-label="原图下载清单">
             <div class="dl-pop-head">
-              <strong>原图无损下载中心（壹 + 贰 + 叁 共 50 文件）</strong>
+              <strong>原图无损下载中心（壹 + 贰 + 叁 共 42 文件）</strong>
               <button type="button" class="btn-ghost" id="closeDlMenuBtn" style="padding:3px 8px;min-height:28px;">关闭</button>
             </div>
 
             <div class="dl-zip-grid">
-              <a class="dl-zip-hero" href="./assets/壹-取之有界-新方案A(苍灰原山化码)原图包-300DPI.zip" download="壹-取之有界-新方案A(苍灰原山化码)原图包-300DPI.zip">
+              <a class="dl-zip-hero p3-zip" href="./assets/叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip" download="叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip">
                 <div>
-                  📦 第一联《壹·取之有界》新方案 A · 苍灰原山全景化码包 ZIP（本轮定版）
-                  <span class="sub">含苍灰原山全景分层化码 300DPI PNG/JPG + 三联总览 + AB并置对比（25.0 MB）</span>
+                  📦 第三联《叁·满中取乐》真代码消解双版 + 陋巷满景原图包 ZIP（本轮最新）
+                  <span class="sub">含满景真代码(裘马琼楼化码) + 留白真代码(倚坐赏竹·裘马化码) + 陋巷纯水墨 300DPI PNG/JPG + 母图 + 三联总览（67.2 MB）</span>
                 </div>
-                <span>保存新A《壹》⬇</span>
-              </a>
-
-              <a class="dl-zip-hero" href="./assets/壹-取之有界-新方案B(白宣复刻化码)原图包-300DPI.zip" download="壹-取之有界-新方案B(白宣复刻化码)原图包-300DPI.zip">
-                <div>
-                  📦 第一联《壹·取之有界》新方案 B · 宋韵白宣复刻化码包 ZIP（本轮定版）
-                  <span class="sub">含 #FEFEFE 宋韵白宣全景化码 300DPI PNG/JPG + 三联总览 + AB并置对比（21.8 MB）</span>
-                </div>
-                <span>保存新B《壹》⬇</span>
-              </a>
-
-              <a class="dl-zip-hero p3-zip" href="./assets/叁-满中取乐-幽篁陋巷满景系列原图包-300DPI.zip" download="叁-满中取乐-幽篁陋巷满景系列原图包-300DPI.zip">
-                <div>
-                  📦 第三联《叁·满中取乐》水墨顶楼·幽篁陋巷满景系列 ZIP
-                  <span class="sub">含幽篁茅斋泥炉版 + 陋巷箪瓢自乐版 + 顶楼代码消解版 300DPI PNG/JPG + 母图 + 三联总览（75.8 MB）</span>
-                </div>
-                <span>保存满景《叁》⬇</span>
+                <span>保存真代码《叁》⬇</span>
               </a>
 
               <a class="dl-zip-hero p3-zip" style="opacity:0.93;" href="./assets/叁-满中取乐-候选原图全集-300DPI.zip" download="叁-满中取乐-候选原图全集-300DPI.zip">
                 <div>
-                  📦 第三联《叁·满中取乐》宋画留白系列原图包 ZIP
-                  <span class="sub">含方案一 远岚背竹垂眸版（有远山）+ 前面空白版 澄白持盏/赏竹大留白版 300DPI PNG/JPG + 母图（46.8 MB）</span>
+                  📦 第三联《叁·满中取乐》宋画留白纯水墨系列原图包 ZIP
+                  <span class="sub">含倚坐赏竹纯水墨版 + 持盏浅笑留白版 + 远岚背竹版 300DPI PNG/JPG + 母图（46.8 MB）</span>
                 </div>
                 <span>保存留白《叁》⬇</span>
               </a>
@@ -2475,25 +2453,36 @@
             </div>
 
             <div class="dl-group-title p3">
-              <span>第三联 · 《叁·满中取乐》（25 文件 · 幽篁陋巷满景 + 宋画留白六版完稿）</span>
+              <span>第三联 · 《叁·满中取乐》（24 文件 · 原生真代码双版 + 纯水墨四版完稿）</span>
               <span>3508×4961 · 300DPI</span>
             </div>
             <div class="dl-file-list">
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">★ 叁 · 满景① · 幽篁茅斋·泥炉烹茗版（纯享正稿·顶水墨重楼+幽篁斜阳）</div>
-                  <div class="fmeta">3508×4961px · 上30%纯青灰水墨琼楼盛宴归马 + 下70%斜阳竹林茅斋苔石烹茗</div>
+                  <div class="fname">★ 叁 · 满景真代码① · 陋巷箪瓢·裘马琼楼代码消解版（本轮原生重绘）</div>
+                  <div class="fmeta">3508×4961px · 书童白马红裘与高台琼楼全数原生化作三维线框+0/1流丝 + 下70%陋巷茅斋箪瓢</div>
                 </div>
                 <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-幽篁茅斋版-A3超清300DPI无损版.png" download="叁-满中取乐-幽篁茅斋版-A3超清300DPI无损版.png">无损PNG</a>
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-幽篁茅斋版-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-幽篁茅斋版-A3参赛提交版-300DPI.jpg">参赛JPG</a>
+                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-陋巷代码消解版-A3超清300DPI无损版.png" download="叁-满中取乐-陋巷代码消解版-A3超清300DPI无损版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-陋巷代码消解版-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-陋巷代码消解版-A3参赛提交版-300DPI.jpg">参赛JPG</a>
                 </div>
               </div>
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">★ 叁 · 满景② · 陋巷茅斋·箪瓢自乐版（纯享正稿·顶水墨重楼+柴门箪瓢）</div>
-                  <div class="fmeta">3508×4961px · 上30%水墨高台重楼归马 + 下70%竹巷柴门粉墙与合盖竹箪素木瓢</div>
+                  <div class="fname">★ 叁 · 留白真代码② · 澄白赏竹·身后裘马代码消解版（本轮原生重绘）</div>
+                  <div class="fmeta">3508×4961px · 70%纯白大留白 + 身后书童白马三维经纬线框与淡朱砂0/1粒子流 + 倚坐赏竹高士</div>
+                </div>
+                <div class="dl-links-pair">
+                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-背马朝右赏竹代码版-A3超清300DPI无损版.png" download="叁-满中取乐-背马朝右赏竹代码版-A3超清300DPI无损版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-背马朝右赏竹代码版-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-背马朝右赏竹代码版-A3参赛提交版-300DPI.jpg">参赛JPG</a>
+                </div>
+              </div>
+
+              <div class="dl-file-row">
+                <div>
+                  <div class="fname">★ 叁 · 满景纯水墨③ · 陋巷茅斋·箪瓢自乐纯水墨版（保留正稿）</div>
+                  <div class="fmeta">3508×4961px · 上30%纯水墨高台重楼归马 + 下70%竹巷柴门粉墙与合盖竹箪素木瓢</div>
                 </div>
                 <div class="dl-links-pair">
                   <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-陋巷箪瓢版-A3超清300DPI无损版.png" download="叁-满中取乐-陋巷箪瓢版-A3超清300DPI无损版.png">无损PNG</a>
@@ -2503,29 +2492,18 @@
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">叁 · 满景③ · 幽篁茅斋·顶楼 0/1 代码消解版（配套代码套）</div>
-                  <div class="fmeta">3508×4961px · 右上水墨重楼边缘抽丝化作 0/1 二进制暗纹，呼应《壹·代码水》《贰·长街代码》</div>
+                  <div class="fname">叁 · 留白纯水墨④ · 澄白留空·倚坐赏竹版（与留白代码版同构图对照）</div>
+                  <div class="fmeta">3508×4961px · 上半幅 70% 纯白大留白 + 单膝微支倚坐仰观翠竹浅笑（纯水墨归马）</div>
                 </div>
                 <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-幽篁顶楼代码消解版-A3超清300DPI无损版.png" download="叁-满中取乐-幽篁顶楼代码消解版-A3超清300DPI无损版.png">无损PNG</a>
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-幽篁顶楼代码消解版-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-幽篁顶楼代码消解版-A3参赛提交版-300DPI.jpg">参赛JPG</a>
+                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png" download="叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-背马朝右赏竹版-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-背马朝右赏竹版-A3参赛提交版-300DPI.jpg">参赛JPG</a>
                 </div>
               </div>
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">★ 叁 · 留白方案一 · 远岚背竹·垂眸品茗版（顶部远山压顶）</div>
-                  <div class="fmeta">3508×4961px · 北宋三远章法：顶部远岚归马 + 背竹倚石持盏垂眸浅笑</div>
-                </div>
-                <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png" download="叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png">无损PNG</a>
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-远岚背竹垂眸版-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-远岚背竹垂眸版-A3参赛提交版-300DPI.jpg">参赛JPG</a>
-                </div>
-              </div>
-
-              <div class="dl-file-row">
-                <div>
-                  <div class="fname">★ 叁 · 留白方案二 · 澄白留空·持盏浅笑版（前面空白版①）</div>
+                  <div class="fname">叁 · 留白纯水墨⑤ · 澄白留空·持盏浅笑版（前面空白版①）</div>
                   <div class="fmeta">3508×4961px · 上半幅 70% 纯白大留白 + 背马朝右持粗陶盏舒眉浅笑</div>
                 </div>
                 <div class="dl-links-pair">
@@ -2536,84 +2514,50 @@
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">叁 · 留白方案三 · 澄白留空·倚坐赏竹版（前面空白版②备选）</div>
-                  <div class="fmeta">3508×4961px · 上半幅 70% 纯白大留白 + 单膝微支倚坐仰观翠竹浅笑</div>
+                  <div class="fname">叁 · 留白纯水墨⑥ · 远岚背竹·垂眸品茗版（顶部远山压顶）</div>
+                  <div class="fmeta">3508×4961px · 北宋三远章法：顶部远岚归马 + 背竹倚石持盏垂眸浅笑</div>
                 </div>
                 <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png" download="叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png">无损PNG</a>
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-背马朝右赏竹版-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-背马朝右赏竹版-A3参赛提交版-300DPI.jpg">参赛JPG</a>
+                  <a class="dl-mini-a primary" href="./assets/originals/叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png" download="叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png">无损PNG</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-远岚背竹垂眸版-A3参赛提交版-300DPI.jpg" download="叁-满中取乐-远岚背竹垂眸版-A3参赛提交版-300DPI.jpg">参赛JPG</a>
                 </div>
               </div>
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">叁 · 纯景无字母图存档（幽篁茅斋 / 陋巷箪瓢 / 远岚 / 空白）</div>
+                  <div class="fname">叁 · 纯景无字母图存档（陋巷代码 / 赏竹代码 / 陋巷纯墨 / 赏竹纯墨）</div>
                   <div class="fmeta">未叠加文字印章前的纯净底图</div>
                 </div>
                 <div class="dl-links-pair">
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-幽篁茅斋版-无字母图.png" download="叁-满中取乐-幽篁茅斋版-无字母图.png">幽篁母图</a>
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-陋巷箪瓢版-无字母图.png" download="叁-满中取乐-陋巷箪瓢版-无字母图.png">陋巷母图</a>
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-远岚背竹垂眸版-无字母图.png" download="叁-满中取乐-远岚背竹垂眸版-无字母图.png">远岚母图</a>
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-背马朝右持盏版-无字母图.png" download="叁-满中取乐-背马朝右持盏版-无字母图.png">持盏空白</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-陋巷代码消解版-无字母图.png" download="叁-满中取乐-陋巷代码消解版-无字母图.png">陋巷代码</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-背马朝右赏竹代码版-无字母图.png" download="叁-满中取乐-背马朝右赏竹代码版-无字母图.png">赏竹代码</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-陋巷箪瓢版-无字母图.png" download="叁-满中取乐-陋巷箪瓢版-无字母图.png">陋巷纯墨</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-背马朝右赏竹版-无字母图.png" download="叁-满中取乐-背马朝右赏竹版-无字母图.png">赏竹纯墨</a>
                 </div>
               </div>
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">全套《壹·贰·叁》三联并置总览图（幽篁陋巷满景套 &amp; 宋画留白套）</div>
-                  <div class="fmeta">高清成套并置总览 JPG（含幽篁茅斋套 / 陋巷箪瓢套 / 顶楼代码套 / 远岚套 / 空白套 / 四案总览）</div>
+                  <div class="fname">全套《壹·贰·叁》三联并置总览图（满景代码套 / 留白代码套 / 纯水墨套）</div>
+                  <div class="fmeta">高清成套并置总览 JPG（含陋巷代码套 / 赏竹代码留白套 / 陋巷纯墨套 / 真代码双版三联对照）</div>
                 </div>
                 <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-幽篁茅斋满景版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-幽篁茅斋满景版.jpg">三联(幽篁)</a>
-                  <a class="dl-mini-a primary" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-陋巷箪瓢满景版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-陋巷箪瓢满景版.jpg">三联(陋巷)</a>
-                  <a class="dl-mini-a" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-顶楼代码幽篁版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-顶楼代码幽篁版.jpg">三联(代码)</a>
-                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-幽篁满景与宋画留白四案对照总览.jpg" download="叁-满中取乐-幽篁满景与宋画留白四案对照总览.jpg">四案总览</a>
+                  <a class="dl-mini-a primary" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-陋巷代码满景版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-陋巷代码满景版.jpg">三联(满景码)</a>
+                  <a class="dl-mini-a primary" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-赏竹代码留白版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-赏竹代码留白版.jpg">三联(留白码)</a>
+                  <a class="dl-mini-a" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-陋巷箪瓢满景版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-陋巷箪瓢满景版.jpg">三联(纯墨)</a>
+                  <a class="dl-mini-a" href="./assets/originals/叁-满中取乐-真代码双版与陋巷纯享对照总览.jpg" download="叁-满中取乐-真代码双版与陋巷纯享对照总览.jpg">三版对照</a>
                 </div>
               </div>
             </div>
 
             <div class="dl-group-title">
-              <span>第一联 · 《壹·取之有界》（13 文件 · 置顶全景分层化码双定稿）</span>
+              <span>第一联 · 《壹·取之有界》（6 文件）</span>
               <span>3508×4961 · 300DPI</span>
             </div>
             <div class="dl-file-list">
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">★ 壹 · 新方案 A · 苍灰原山·全景分层化码版（本轮定稿）</div>
-                  <div class="fmeta">3508×4961px · 1:1复刻原山 + 远山孤亭三道山门寒江分层化码 + 原境真雾 + 五雁清波</div>
-                </div>
-                <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/壹-取之有界-方案A(苍灰原山化码)-A3超清300DPI无损版.png" download="壹-取之有界-方案A(苍灰原山化码)-A3超清300DPI无损版.png">无损PNG</a>
-                  <a class="dl-mini-a" href="./assets/originals/壹-取之有界-方案A(苍灰原山化码)-A3参赛提交版-300DPI.jpg" download="壹-取之有界-方案A(苍灰原山化码)-A3参赛提交版-300DPI.jpg">参赛JPG</a>
-                </div>
-              </div>
-
-              <div class="dl-file-row">
-                <div>
-                  <div class="fname">★ 壹 · 新方案 B · 宋韵白宣·全景复刻化码版（本轮定稿）</div>
-                  <div class="fmeta">3508×4961px · #FEFEFE宋画白宣雾境 + 远山孤亭三门寒江全景分层化码 + 五雁清波</div>
-                </div>
-                <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/壹-取之有界-方案B(白宣复刻化码)-A3超清300DPI无损版.png" download="壹-取之有界-方案B(白宣复刻化码)-A3超清300DPI无损版.png">无损PNG</a>
-                  <a class="dl-mini-a" href="./assets/originals/壹-取之有界-方案B(白宣复刻化码)-A3参赛提交版-300DPI.jpg" download="壹-取之有界-方案B(白宣复刻化码)-A3参赛提交版-300DPI.jpg">参赛JPG</a>
-                </div>
-              </div>
-
-              <div class="dl-file-row">
-                <div>
-                  <div class="fname">壹 · 新方案 A/B 并置对比与成套三联总览图</div>
-                  <div class="fmeta">苍灰化码 vs 白宣化码同屏对照 · 配套两套《壹·贰·叁》三联总览 JPG</div>
-                </div>
-                <div class="dl-links-pair">
-                  <a class="dl-mini-a primary" href="./assets/originals/壹-取之有界-方案A与方案B并置对比总览.jpg" download="壹-取之有界-方案A与方案B并置对比总览.jpg">AB并置对比</a>
-                  <a class="dl-mini-a" href="./assets/originals/过剩时代的适度-方案A(苍灰原山化码)三联总览.jpg" download="过剩时代的适度-方案A(苍灰原山化码)三联总览.jpg">三联(新A)</a>
-                  <a class="dl-mini-a" href="./assets/originals/过剩时代的适度-方案B(白宣复刻化码)三联总览.jpg" download="过剩时代的适度-方案B(白宣复刻化码)三联总览.jpg">三联(新B)</a>
-                </div>
-              </div>
-
-              <div class="dl-file-row">
-                <div>
-                  <div class="fname">壹 · 原方案 A · 山门水波代码版（仅江水代码基线）</div>
+                  <div class="fname">壹 · 方案 A · 山门水波代码版</div>
                   <div class="fmeta">3508×4961px · 300DPI 完稿</div>
                 </div>
                 <div class="dl-links-pair">
@@ -2624,7 +2568,7 @@
 
               <div class="dl-file-row">
                 <div>
-                  <div class="fname">壹 · 原方案 B · 纯天然宋水无代码版</div>
+                  <div class="fname">壹 · 方案 B · 纯天然宋水无代码版</div>
                   <div class="fmeta">3508×4961px · 300DPI 完稿</div>
                 </div>
                 <div class="dl-links-pair">
@@ -2735,9 +2679,9 @@
         跳出传统“节约环保、日常断舍离”的浅层劝导，直击当下<strong>海量商品、爆炸信息流、无限机会选项</strong>中“越多越好”的惯性思维。以当代雾霭青黛东方写意山水为审美母体，融合庄禅古典哲思与现代超现实隐秘同构，通过<strong>「壹·取之有界 → 贰·外物非缺 → 叁·满中取乐」</strong>层层递进，诠释主动划界、不随外物攀比、于丰盈中择取本心真乐的生活态度。
       </p>
       <div class="hero-quick-jump">
-        <a class="btn-hero-jump" href="#sec-poster1">👉 《壹·取之有界》全景化码等六版比选</a>
+        <a class="btn-hero-jump" href="#sec-poster1">👉 《壹·取之有界》四版比选</a>
         <a class="btn-hero-jump" href="#sec-poster2">👉 《贰·外物非缺》五版比选</a>
-        <a class="btn-hero-jump" href="#sec-poster3">👉 《叁·满中取乐》幽篁陋巷满景 &amp; 宋画留白六版比选</a>
+        <a class="btn-hero-jump" href="#sec-poster3">👉 《叁·满中取乐》真代码消解双版 &amp; 纯水墨四版比选</a>
         <a class="btn-hero-jump ghost" href="#sec-review">📋 填写核对单并一键复制反馈</a>
       </div>
       <div class="spec-strip">
@@ -2859,7 +2803,7 @@
               </div>
               <div style="font-size:12.5px;color:var(--ink-muted);">第一重：面对海量供给，确立摄取边界</div>
             </div>
-            <a href="#sec-poster1" class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">全景化码等六版 ↓</a>
+            <a href="#sec-poster1" class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">四版成稿待比选 ↓</a>
           </div>
           <div class="poster-card-body">
             <div class="quote-panel">
@@ -2875,7 +2819,7 @@
               <div class="kv-item"><strong>空间比例：</strong>65% 深青黛崇山大河浓雾境 + 35% 左下浅云雾白留白区。</div>
             </div>
             <div class="contrast-split">
-              <div class="tag-excess"><strong>【过剩场 · 左与中】</strong>左上远山、山顶飞檐孤亭与三道山门由远及近分层化作 <code>0/1</code> 代码并隐入原境真雾；五雁掠过清澈波光代码寒江与“水中幻日”（同步提供苍灰原山 A 版与宋韵白宣 B 版）。</div>
+              <div class="tag-excess"><strong>【过剩场 · 左与中】</strong>左上雾林暗藏山脊发光窄门与微人攀爬孤亭；半空散雁扑向江心微缩代码波纹（或纯水幻日）与虚浮暖橙“水中幻日”。</div>
               <div class="tag-modest"><strong>【适度境 · 右下】</strong>江岸苍石间扎根体量克制的温润暖赭红叶古木，唯一一只<strong>白羽绶带鸟</strong>安栖一枝，隔水静观喧嚣。</div>
             </div>
           </div>
@@ -2923,7 +2867,7 @@
               </div>
               <div style="font-size:12.5px;color:var(--ink-muted);">第三重：身处丰盈时代，主动择取真乐</div>
             </div>
-            <a href="#sec-poster3" class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">幽篁满景+留白六版 ↓</a>
+            <a href="#sec-poster3" class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">真代码双版+纯墨四版 ↓</a>
           </div>
           <div class="poster-card-body">
             <div class="quote-panel">
@@ -2935,12 +2879,12 @@
               <span class="lbl">地脚箴言</span>
             </div>
             <div class="kv-list">
-              <div class="kv-item"><strong>核心破题（千金裘将出 × 幽篁茅斋一盏）：</strong>适度绝非清贫苦行，而是<strong>顶部水墨琼楼盛宴触手可及，却从容遣归朱砂红千金裘与五花白马</strong>，归守幽篁茅斋或陋巷柴门自得真乐。</div>
-              <div class="kv-item"><strong>双审美成套齐备：</strong>新增<strong>水墨顶楼·幽篁陋巷满景风（上30%水墨重楼呼应《贰》，下70%专属幽篁茅斋/陋巷箪瓢，青黛色温与前两联一致）</strong>，并保留<strong>宋画远岚版 &amp; 70%纯白大留白版</strong>。</div>
+              <div class="kv-item"><strong>核心破题（五花马千金裘皆虚浮化码 × 陋巷修竹真乐）：</strong>世俗高台盛宴与红裘白马同属外物幻景，<strong>以三维线框与 <code>0/1</code> 代码流一并消解</strong>，唯有陋巷箪瓢与粗茶翠竹是踏实本真之境。</div>
+              <div class="kv-item"><strong>真代码双版 + 纯水墨四版齐备：</strong>本轮月帛 AI 原生重绘<strong>满景真代码版（裘马+琼楼化码）</strong>与<strong>留白真代码版（倚坐赏竹·身后裘马化码）</strong>，并保留陋巷及留白纯水墨版。</div>
             </div>
             <div class="contrast-split">
-              <div class="tag-excess"><strong>【主动遣退 · 顶部水墨重楼归马】</strong>上 30% 纯青灰水墨琼楼盛宴朦胧隐现，纯背身青衣书童牵披<strong>暖朱砂红千金裘</strong>的白马沿云径从容远去。</div>
-              <div class="tag-modest"><strong>【满中取乐 · 幽篁茅斋 / 陋巷箪瓢】</strong>下 70% 斜阳穿竹照映茅斋矮篱苔阶（或竹巷柴门），高士与《贰》同人同衣同长髯，轻捧粗陶盏旁置泥炉或竹箪木瓢舒眉浅笑。</div>
+              <div class="tag-excess"><strong>【虚浮外物消解 · 裘马与琼楼化码】</strong>远去的书童、五花白马与高台琼楼化作青黛三维几何线框与垂落 <code>0/1</code> 流丝，马背千金红裘化作淡朱砂 <code>0/1</code> 粒子流消散。</div>
+              <div class="tag-modest"><strong>【满中取乐 · 陋巷箪瓢 / 倚坐赏竹】</strong>下半幅 100% 纯正笔墨实景：晨晖柴扉粉墙茅斋旁高士捧碗伴竹箪木瓢（或澄白留空倚坐仰观翠竹），舒眉浅笑。</div>
             </div>
           </div>
         </article>
@@ -2954,14 +2898,12 @@
             <span class="cpill ok">实时联动三联选版</span>
           </h3>
           <div class="diptych-controls">
-            <button type="button" class="preset-pill is-active" data-trio-preset="1A-2F-3F">★ 本轮最新（苍灰全景化码统调套）：壹苍灰全景化码(新A) + 贰长街代码消解(一) + 叁顶楼代码消解版</button>
-            <button type="button" class="preset-pill" data-trio-preset="1B-2G-3A">★ 本轮最新（宋韵白宣代码套）：壹白宣复刻化码(新B) + 贰半码半玉圆月(二) + 叁远岚背竹版</button>
-            <button type="button" class="preset-pill" data-trio-preset="1B-2F-3F">★ 白宣化码满景呼应套：壹白宣复刻化码(新B) + 贰长街代码消解(一) + 叁顶楼代码消解版</button>
-            <button type="button" class="preset-pill" data-trio-preset="1A-2F-3D">苍灰化码+幽篁纯享套：壹苍灰全景化码(新A) + 贰长街代码消解(一) + 叁幽篁茅斋泥炉版</button>
-            <button type="button" class="preset-pill" data-trio-preset="B-2D-3D">纯水墨满景套①：壹纯水(原B) + 贰负手临风(五) + 叁幽篁茅斋泥炉版</button>
-            <button type="button" class="preset-pill" data-trio-preset="B-2D-3E">纯水墨满景套②：壹纯水(原B) + 贰负手临风(五) + 叁陋巷茅斋箪瓢版</button>
-            <button type="button" class="preset-pill" data-trio-preset="A-2F-3F">仅水码消解套：壹仅水码(原A) + 贰长街代码消解(一) + 叁幽篁顶楼代码消解版</button>
-            <button type="button" class="preset-pill" data-trio-preset="B-2E-3B">纯水墨大留白套：壹纯水(原B) + 贰纯水墨仙境(三) + 叁前面空白持盏版</button>
+            <button type="button" class="preset-pill is-active" data-trio-preset="A-2F-3F">★ 满景真代码套（本轮最新）：壹代码水(A) + 贰长街代码消解(一) + 叁陋巷裘马琼楼代码版</button>
+            <button type="button" class="preset-pill" data-trio-preset="A-2F-3G">★ 留白真代码套（本轮最新·雾退白生）：壹代码水(A) + 贰长街代码消解(一) + 叁赏竹裘马代码留白版</button>
+            <button type="button" class="preset-pill" data-trio-preset="A-2G-3G">★ 仙境半码圆月套：壹代码水(A) + 贰半码半玉圆月(二) + 叁赏竹裘马代码留白版</button>
+            <button type="button" class="preset-pill" data-trio-preset="B-2D-3E">★ 满景纯水墨套：壹纯水(B) + 贰负手临风(五) + 叁陋巷箪瓢纯水墨版</button>
+            <button type="button" class="preset-pill" data-trio-preset="A-2F-3A">宋画远岚天际套：壹代码水 + 贰长街代码消解 + 叁远岚背竹版</button>
+            <button type="button" class="preset-pill" data-trio-preset="B-2E-3C">纯水墨大留白套：壹纯水 + 贰纯水墨仙境 + 叁倚坐赏竹留白版</button>
             <button type="button" class="preset-pill ruler-btn" id="toggleRulerBtn">📏 显示排版同轴标尺线</button>
           </div>
         </div>
@@ -2969,16 +2911,16 @@
         <div class="diptych-stage triptych-stage" id="diptychStage">
           <div class="diptych-slot" id="diptychSlot1" title="点击放大检视第一联当前选定版本">
             <div class="diptych-img-wrap">
-              <img id="diptychImg1" src="./assets/previews/p1_master_a.webp?v=11" alt="第一联当前选定版本预览" />
+              <img id="diptychImg1" src="./assets/previews/plan_a.webp?v=12" alt="第一联当前选定版本预览" />
             </div>
             <div class="diptych-slot-cap">
-              <span id="diptychCap1">壹 · 新方案 A · 苍灰原山全景化码版</span>
+              <span id="diptychCap1">壹 · 方案 A · 水波代码版</span>
               <span class="slot-zoom-lbl">⊕ 放大</span>
             </div>
           </div>
           <div class="diptych-slot" id="diptychSlot2" title="点击放大检视第二联当前选定版本">
             <div class="diptych-img-wrap">
-              <img id="diptychImg2" src="./assets/previews/p2_plan_f.webp?v=6" alt="第二联当前选定版本预览" />
+              <img id="diptychImg2" src="./assets/previews/p2_plan_f.webp?v=12" alt="第二联当前选定版本预览" />
             </div>
             <div class="diptych-slot-cap">
               <span id="diptychCap2">贰 · 方案一 · 水墨长街·边缘 0/1 代码消解版</span>
@@ -2987,10 +2929,10 @@
           </div>
           <div class="diptych-slot" id="diptychSlot3" title="点击放大检视第三联当前选定版本">
             <div class="diptych-img-wrap">
-              <img id="diptychImg3" src="./assets/previews/p3_plan_youhuang_code.webp?v=10" alt="第三联当前选定版本预览" />
+              <img id="diptychImg3" src="./assets/previews/p3_plan_louxiang_code.webp?v=12" alt="第三联当前选定版本预览" />
             </div>
             <div class="diptych-slot-cap">
-              <span id="diptychCap3">叁 · 满景③ · 幽篁顶楼代码消解版</span>
+              <span id="diptychCap3">叁 · 满景真代码 · 陋巷裘马琼楼代码消解版</span>
               <span class="slot-zoom-lbl">⊕ 放大</span>
             </div>
           </div>
@@ -3004,14 +2946,11 @@
         </div>
 
         <div class="triptych-dl-row">
-          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-方案A(苍灰原山化码)三联总览.jpg" download="过剩时代的适度-方案A(苍灰原山化码)三联总览.jpg">⬇ 下载《壹·贰·叁》三联总览（★新方案A·苍灰全景化码套）</a>
-          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-方案B(白宣复刻化码)三联总览.jpg" download="过剩时代的适度-方案B(白宣复刻化码)三联总览.jpg">⬇ 下载《壹·贰·叁》三联总览（★新方案B·白宣复刻化码套）</a>
-          <a class="triptych-dl-btn" href="./assets/originals/壹-取之有界-方案A与方案B并置对比总览.jpg" download="壹-取之有界-方案A与方案B并置对比总览.jpg">⬇ 下载《壹·新方案A vs 新方案B》并置对比总览</a>
-          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-幽篁茅斋满景版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-幽篁茅斋满景版.jpg">⬇ 下载《壹·贰·叁》三联总览图（幽篁茅斋满景套）</a>
-          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-陋巷箪瓢满景版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-陋巷箪瓢满景版.jpg">⬇ 下载《壹·贰·叁》三联总览图（陋巷箪瓢满景套）</a>
-          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-顶楼代码幽篁版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-顶楼代码幽篁版.jpg">⬇ 下载《壹·贰·叁》三联总览图（顶楼代码幽篁套）</a>
+          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-陋巷代码满景版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-陋巷代码满景版.jpg">⬇ 下载《壹·贰·叁》三联总览图（陋巷真代码满景套）</a>
+          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-赏竹代码留白版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-赏竹代码留白版.jpg">⬇ 下载《壹·贰·叁》三联总览图（赏竹真代码留白套）</a>
+          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-陋巷箪瓢满景版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-陋巷箪瓢满景版.jpg">⬇ 下载《壹·贰·叁》三联总览图（陋巷箪瓢纯水墨套）</a>
           <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-远岚背竹垂眸版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-远岚背竹垂眸版.jpg">⬇ 下载三联总览（宋画远岚版）</a>
-          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-背马朝右持盏版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-背马朝右持盏版.jpg">⬇ 下载三联总览（前面空白版）</a>
+          <a class="triptych-dl-btn" href="./assets/originals/过剩时代的适度-壹贰叁三联并置总览图-背马朝右持盏版.jpg" download="过剩时代的适度-壹贰叁三联并置总览图-背马朝右持盏版.jpg">⬇ 下载三联总览（纯水墨留白版）</a>
         </div>
         <p class="viewer-hint">点击任一画幅即可打开高清放大抽屉秒切对比 · 开启同轴标尺可核验《壹》《贰》《叁》三联四级中文与双印像素级齐平，以及 65% → 40% → 30%「雾退白生」递进节奏</p>
       </div>
@@ -3059,15 +2998,15 @@
     <!-- ==================== PART 03: 海报 1 《壹·取之有界》 ==================== -->
     <section id="sec-poster1" class="section">
       <div class="section-head">
-        <h2 class="section-title"><span class="section-num">PART 03</span>第一张《壹·取之有界》六版实出比选与全景分层化码细则</h2>
-        <span class="section-desc">已置顶合入「新方案 A · 苍灰原山·全景分层化码版」与「新方案 B · 宋韵白宣·全景复刻化码版」，支持双微距拉杆与三联实时联动</span>
+        <h2 class="section-title"><span class="section-num">PART 03</span>第一张《壹·取之有界》四版实出比选与两阶段执行细则</h2>
+        <span class="section-desc">请点击画幅放大对比细节，选定您最认可的第一联定稿版本（选择结果自动同步至三联并置台与底部核对单）</span>
       </div>
 
       <div class="cand-board">
         <div class="cand-board-top">
           <h3>
-            <span>《壹·取之有界》六版候选方案对比</span>
-            <span class="chosen-live-pill" id="chosenLiveBadge">✓ 当前选定：新方案 A · 苍灰原山·全景分层化码版</span>
+            <span>《壹·取之有界》四版候选方案对比</span>
+            <span class="chosen-live-pill" id="chosenLiveBadge">✓ 当前选定：方案 A · 水波代码版</span>
           </h3>
           <div class="mob-col-switch" id="mobColSwitch" aria-label="第一联手机视图列数切换">
             <button type="button" data-cols="2" class="is-on">双列同屏</button>
@@ -3076,72 +3015,24 @@
         </div>
 
         <div class="cand-grid" id="candGrid">
-          <article class="cand-card is-selected" data-ver="1A">
-            <div class="cand-thumb" data-open-sheet="1A">
-              <img src="./assets/previews/p1_master_a.webp?v=11" alt="新方案A：苍灰原山·全景分层化码版" loading="eager" />
-              <span class="cand-letter-tag">★ 新方案 A</span>
-              <span class="cand-new-ribbon">本轮定稿 · 苍灰全景化码</span>
-              <span class="cand-selected-flag">✓ 已选定稿</span>
-              <span class="cand-zoom-chip">⊕ 点图放大</span>
-            </div>
-            <div class="cand-body">
-              <div class="cand-title">苍灰原山 · 全景分层化码版</div>
-              <div class="cand-pills">
-                <span class="cpill ok">300DPI 超清定稿</span>
-                <span class="cpill">山楼三门江水化码</span>
-              </div>
-              <p class="cand-desc">
-                1:1 复刻原定版苍灰雾境，按<strong>「远山脊线 → 飞檐孤亭 → 三道山门 → 寒江波纹」</strong>由远及近分层化作 <code>0/1</code> 代码并融入依山真雾遮挡，完整保留五雁与清澈波光。
-              </p>
-              <div class="cand-actions">
-                <button type="button" class="btn-pick-cand" data-pick="1A">✓ 已选此版</button>
-                <a class="btn-cand-dl" href="./assets/originals/壹-取之有界-方案A(苍灰原山化码)-A3超清300DPI无损版.png" download="壹-取之有界-方案A(苍灰原山化码)-A3超清300DPI无损版.png">⬇ 原图</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="cand-card" data-ver="1B">
-            <div class="cand-thumb" data-open-sheet="1B">
-              <img src="./assets/previews/p1_master_b.webp?v=11" alt="新方案B：宋韵白宣·全景复刻化码版" loading="eager" />
-              <span class="cand-letter-tag">★ 新方案 B</span>
-              <span class="cand-new-ribbon">本轮定稿 · 白宣复刻化码</span>
-              <span class="cand-selected-flag">✓ 已选定稿</span>
-              <span class="cand-zoom-chip">⊕ 点图放大</span>
-            </div>
-            <div class="cand-body">
-              <div class="cand-title">宋韵白宣 · 全景复刻化码版</div>
-              <div class="cand-pills">
-                <span class="cpill ok">300DPI 超清定稿</span>
-                <span class="cpill warm">#FEFEFE 宋韵白宣</span>
-              </div>
-              <p class="cand-desc">
-                将同套 1:1 复刻的远山、代码孤亭、三道发光代码窄门、五雁及清波代码寒江置于纯净 <code>#FEFEFE</code> 宋画白宣雾境，与《贰》《叁》白宣留白系列清雅统调。
-              </p>
-              <div class="cand-actions">
-                <button type="button" class="btn-pick-cand" data-pick="1B">选定此版</button>
-                <a class="btn-cand-dl" href="./assets/originals/壹-取之有界-方案B(白宣复刻化码)-A3超清300DPI无损版.png" download="壹-取之有界-方案B(白宣复刻化码)-A3超清300DPI无损版.png">⬇ 原图</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="cand-card" data-ver="A">
+          <article class="cand-card is-selected" data-ver="A">
             <div class="cand-thumb" data-open-sheet="A">
-              <img src="./assets/previews/plan_a.webp" alt="原方案A：山门引众·仅江水代码基线版" loading="lazy" />
-              <span class="cand-letter-tag">原方案 A</span>
+              <img src="./assets/previews/plan_a.webp" alt="方案A：山门引众·水波代码版" loading="eager" />
+              <span class="cand-letter-tag">方案 A</span>
               <span class="cand-selected-flag">✓ 已选定稿</span>
               <span class="cand-zoom-chip">⊕ 点图放大</span>
             </div>
             <div class="cand-body">
-              <div class="cand-title">山门引众 · 仅江水代码基线</div>
+              <div class="cand-title">山门引众 · 水波代码版</div>
               <div class="cand-pills">
-                <span class="cpill ok">300DPI 早期基线</span>
-                <span class="cpill">仅水面代码暗纹</span>
+                <span class="cpill ok">300DPI 超清完稿</span>
+                <span class="cpill">随波代码暗纹</span>
               </div>
               <p class="cand-desc">
-                前期定版基线：山脊窄门与孤亭保持纯水墨形态，仅在江面融入随波浪起伏变形的半透明 <code>01</code> 二进制暗纹，可与上方全景分层化码版对照检视。
+                山脊 5 座琥珀微光窄门引人群攀行，江面融入随波浪起伏变形的半透明 <code>01</code> 二进制暗纹，直扣“信息与机会过剩”；已完成 3508×4961 精修与零错字校对。
               </p>
               <div class="cand-actions">
-                <button type="button" class="btn-pick-cand" data-pick="A">选定此版</button>
+                <button type="button" class="btn-pick-cand" data-pick="A">✓ 已选此版</button>
                 <a class="btn-cand-dl" href="./assets/originals/壹-取之有界-A3超清300DPI无损版.png" download="壹-取之有界-A3超清300DPI无损版.png">⬇ 原图</a>
               </div>
             </div>
@@ -3149,8 +3040,8 @@
 
           <article class="cand-card" data-ver="B">
             <div class="cand-thumb" data-open-sheet="B">
-              <img src="./assets/previews/plan_b.webp" alt="原方案B：山门引众·纯水无代码版" loading="lazy" />
-              <span class="cand-letter-tag">原方案 B</span>
+              <img src="./assets/previews/plan_b.webp" alt="方案B：山门引众·纯水无代码版" loading="eager" />
+              <span class="cand-letter-tag">方案 B</span>
               <span class="cand-selected-flag">✓ 已选定稿</span>
               <span class="cand-zoom-chip">⊕ 点图放大</span>
             </div>
@@ -3222,42 +3113,35 @@
             <div class="compare-selectors">
               <span>↔ 左右拉杆同屏对比：</span>
               <select class="cmp-select" id="cmpLeftSelect" aria-label="第一联左侧对比版本">
-                <option value="1A" selected>左：★ 新方案 A（苍灰原山·全景分层化码版）</option>
-                <option value="1B">左：★ 新方案 B（宋韵白宣·全景复刻化码版）</option>
-                <option value="A">左：原方案 A（仅江水代码基线版）</option>
-                <option value="B">左：原方案 B（纯水无代码版）</option>
+                <option value="A" selected>左：方案 A（水波代码版）</option>
+                <option value="B">左：方案 B（纯水无代码版）</option>
                 <option value="C">左：方案 C（千门纯水原稿）</option>
                 <option value="D">左：方案 D（视窗叠浪原稿）</option>
               </select>
               <span class="vs-sep">VS</span>
               <select class="cmp-select" id="cmpRightSelect" aria-label="第一联右侧对比版本">
-                <option value="1A">右：★ 新方案 A（苍灰原山·全景分层化码版）</option>
-                <option value="1B" selected>右：★ 新方案 B（宋韵白宣·全景复刻化码版）</option>
-                <option value="A">右：原方案 A（仅江水代码基线版）</option>
-                <option value="B">右：原方案 B（纯水无代码版）</option>
+                <option value="A">右：方案 A（水波代码版）</option>
+                <option value="B" selected>右：方案 B（纯水无代码版）</option>
                 <option value="C">右：方案 C（千门纯水原稿）</option>
                 <option value="D">右：方案 D（视窗叠浪原稿）</option>
               </select>
             </div>
-            <div class="compare-zoom-group">
-              <button type="button" class="btn-river-zoom" id="mountainMacroBtn">⊕ 顶部远山孤亭与三门 2.0× 微距</button>
-              <button type="button" class="btn-river-zoom" id="riverMacroBtn">⊕ 江面水波与代码 2.4× 微距</button>
-            </div>
+            <button type="button" class="btn-river-zoom" id="riverMacroBtn">⊕ 切换江面水波 2.4× 微距对比</button>
           </div>
 
           <div class="split-viewport" id="splitViewport">
             <div class="split-layer layer-right">
-              <img id="cmpRightImg" src="./assets/previews/p1_master_b.webp?v=11" alt="第一联右侧对比图" />
+              <img id="cmpRightImg" src="./assets/previews/plan_b.webp" alt="第一联右侧对比图" />
             </div>
             <div class="split-layer layer-left">
-              <img id="cmpLeftImg" src="./assets/previews/p1_master_a.webp?v=11" alt="第一联左侧对比图" />
+              <img id="cmpLeftImg" src="./assets/previews/plan_a.webp" alt="第一联左侧对比图" />
             </div>
-            <span class="split-tag left" id="cmpLeftTag">新方案 A · 苍灰化码</span>
-            <span class="split-tag right" id="cmpRightTag">新方案 B · 白宣化码</span>
+            <span class="split-tag left" id="cmpLeftTag">方案 A · 水波代码</span>
+            <span class="split-tag right" id="cmpRightTag">方案 B · 纯水无码</span>
             <div class="split-divider"></div>
             <div class="split-knob" title="左右拖动滑块对比细节">⇆</div>
           </div>
-          <p class="viewer-hint">手指或鼠标左右拖动滑块，同屏比对「新方案A 苍灰原山化码 vs 新方案B 宋韵白宣化码」及原版基线在山门、真雾遮挡与水面代码上的细节差异</p>
+          <p class="viewer-hint">手指或鼠标左右拖动滑块，同屏比对《壹·取之有界》「水波代码暗纹 vs 纯天然宋水」及山体细节差异</p>
         </div>
       </div>
 
@@ -3265,24 +3149,22 @@
         <aside class="mother-viewer">
           <div class="viewer-toolbar">
             <div class="stage-src-pills" role="tablist" aria-label="切换第一联画幅底图">
-              <button type="button" class="stage-src-btn is-active" data-stage-src="1A">★新A 苍灰化码</button>
-              <button type="button" class="stage-src-btn" data-stage-src="1B">★新B 白宣化码</button>
-              <button type="button" class="stage-src-btn" data-stage-src="A">原A 水码</button>
-              <button type="button" class="stage-src-btn" data-stage-src="B">原B 纯水</button>
-              <button type="button" class="stage-src-btn" data-stage-src="mother">母图</button>
+              <button type="button" class="stage-src-btn" data-stage-src="mother">阶段一母图</button>
+              <button type="button" class="stage-src-btn is-active" data-stage-src="A">方案A 代码水</button>
+              <button type="button" class="stage-src-btn" data-stage-src="B">方案B 纯水</button>
             </div>
             <button type="button" class="btn-ghost" id="toggleMarkersBtn">隐藏圆标</button>
           </div>
 
           <div class="img-stage" id="posterStage" title="点击放大查看高清画幅">
-            <img id="motherImg" src="./assets/previews/p1_master_a.webp?v=11" alt="《壹·取之有界》分区联动检视图" />
+            <img id="motherImg" src="./assets/previews/plan_a.webp" alt="《壹·取之有界》分区联动检视图" />
             <button type="button" class="hotspot is-active" data-zone="1" style="left:17%;top:35%;" aria-label="区域1：左上崇山雾林">①</button>
             <button type="button" class="hotspot" data-zone="2" style="left:25%;top:19%;" aria-label="区域2：盘山脊道与孤亭">②</button>
             <button type="button" class="hotspot" data-zone="3" style="left:53%;top:55%;" aria-label="区域3：深青江面与水中圆日">③</button>
             <button type="button" class="hotspot protect" data-zone="4" style="left:75%;top:47%;" aria-label="区域4：右下红叶古木与白羽绶带鸟">④</button>
           </div>
 
-          <div class="viewer-hint">点击图中 ①～④ 圆标联动右侧细则 · 上方按钮可秒切新方案A / 新方案B / 原A / 原B / 母图</div>
+          <div class="viewer-hint">点击图中 ①～④ 圆标联动右侧细则 · 上方按钮可秒切母图 / 方案A / 方案B</div>
         </aside>
 
         <div>
@@ -3334,22 +3216,22 @@
 
               <div class="zone-card" data-zone="2">
                 <div class="zone-head">
-                  <div class="zone-title"><span class="zone-index">2</span>远山脊线、飞檐孤亭与三道山门 → 「先远后近分层化码 + 依山真雾遮挡」</div>
-                  <span class="zone-badge">分层代码化 · 真雾隐现</span>
+                  <div class="zone-title"><span class="zone-index">2</span>亮雾盘山脊道与孤亭 → 植入「选择与内卷过剩」</div>
+                  <span class="zone-badge">发光窄门 · 趋附人流</span>
                 </div>
                 <p class="zone-desc">
-                  <strong>新方案 A / 新方案 B</strong> 采用先远山、再孤亭、后三道山门的分层建造法则，将远峰轮廓、飞檐亭阁与琥珀微光山门悉数化作精细 <code>0/1</code> 代码矩阵，并依原图山坳走势覆以自然流淌的山谷真雾遮挡，杜绝生硬贴图感。
+                  在通往山顶飞檐孤亭的亮雾山脊道节点立起微缩<strong>暖琥珀微光选择窄门</strong>（方案 A/B 取克制 5 门，方案 C 取密集千门），微缩人群在窄门间争相攀爬。
                 </p>
-                <div class="zone-redline">防翻车红线：窄门与孤亭严格服从远山空气透视尺度，雾气顺山谷与水际自然消融，完整保留半空五只飞雁。</div>
+                <div class="zone-redline">防翻车红线：窄门与岔道必须严格服从远山透视微缩尺度，绝不画成突兀的现代建筑大门。</div>
               </div>
 
               <div class="zone-card" data-zone="3">
                 <div class="zone-head">
-                  <div class="zone-title"><span class="zone-index">3</span>寒江清波代码与底色气韵 → 新A「苍灰原山」vs 新B「宋韵白宣」vs 原B「纯水」</div>
-                  <span class="zone-badge">核心选版比选区</span>
+                  <div class="zone-title"><span class="zone-index">3</span>深青江面与水中圆日 → 方案 A「水波代码」vs 方案 B「纯水留真」</div>
+                  <span class="zone-badge">核心分歧比选区</span>
                 </div>
                 <p class="zone-desc">
-                  江面保留清澈宋画寒江横向波光肌理，同时将随波透视延展的微缩 <code>0/1</code> 代码流由远岸贯通至近水幻日：<strong>新方案 A</strong> 保留原定版苍灰水墨雾境，<strong>新方案 B</strong> 换为 <code>#FEFEFE</code> 宋韵白宣底，<strong>原方案 B</strong> 保留零代码纯真水。
+                  <strong>方案 A</strong> 在江面水波中融入随波浪起伏拉伸变形的半透明微缩 <code>01</code> 代码暗纹，直指信息洪流；<strong>方案 B</strong> 则完全剔除代码，保留 100% 天然宋画寒江波光与暖金幻日，供评审按审美偏好定夺。
                 </p>
                 <div class="zone-redline">防翻车红线：严禁赛博朋克荧光绿、严禁白底红框大号通知气泡；不干扰左下正式中文排版。</div>
               </div>
@@ -3670,19 +3552,19 @@
     <!-- ==================== PART 05: 海报 3 《叁·满中取乐》 ==================== -->
     <section id="sec-poster3" class="section">
       <div class="section-head">
-        <h2 class="section-title"><span class="section-num">PART 05</span>第三张《叁·满中取乐》「水墨顶楼·幽篁陋巷满景 + 宋画留白」六版比选与细则</h2>
-        <span class="section-desc">上半幅 30% 纯青灰水墨琼楼盛宴归马（呼应《贰》重楼蜃景）+ 下半幅 70% 海报三专属幽篁茅斋/陋巷箪瓢意境（青黛色温同频前两联），同时保留宋画远岚版与前面空白版</span>
+        <h2 class="section-title"><span class="section-num">PART 05</span>第三张《叁·满中取乐》「月帛原生真代码消解双版 + 纯水墨四版」六版比选与细则</h2>
+        <span class="section-desc">遵循“红裘白马与高台琼楼同属世俗虚浮外物”的核心立意，本轮原生重绘满景真代码版与留白真代码版（三维建模线框 + 青黛/淡朱砂 0/1 粒子流），并剔除旧废稿</span>
       </div>
 
       <!-- 5A. 六版实出成稿比选墙 -->
       <div class="cand-board">
         <div class="cand-board-top">
           <h3>
-            <span>《叁·满中取乐》水墨顶楼·幽篁陋巷满景三版 vs 宋画留白三版对比</span>
-            <span class="chosen-live-pill" id="chosenLiveBadge3">✓ 当前选定：满景① · 幽篁茅斋·泥炉烹茗版（纯享正稿·顶水墨重楼+幽篁斜阳）</span>
+            <span>《叁·满中取乐》原生真代码消解双版 vs 纯水墨对照四版</span>
+            <span class="chosen-live-pill" id="chosenLiveBadge3">✓ 当前选定：满景真代码① · 陋巷箪瓢·裘马琼楼代码消解版</span>
           </h3>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-            <a class="triptych-dl-btn" href="./assets/originals/叁-满中取乐-幽篁满景与宋画留白四案对照总览.jpg" download="叁-满中取乐-幽篁满景与宋画留白四案对照总览.jpg">⬇ 幽篁满景与宋画留白四案对照大图</a>
+            <a class="triptych-dl-btn" href="./assets/originals/叁-满中取乐-真代码双版与陋巷纯享对照总览.jpg" download="叁-满中取乐-真代码双版与陋巷纯享对照总览.jpg">⬇ 真代码双版与陋巷纯享三联对照大图</a>
             <div class="mob-col-switch" id="mobColSwitch3" aria-label="第三联手机视图列数切换">
               <button type="button" data-cols3="2" class="is-on">双列同屏</button>
               <button type="button" data-cols3="1">单列大图</button>
@@ -3691,48 +3573,72 @@
         </div>
 
         <div class="cand-grid" id="candGrid3">
-          <!-- Plan 3D (本轮主推纯享①: 幽篁茅斋·泥炉烹茗版) -->
-          <article class="cand-card is-selected" data-ver3="3D">
-            <div class="cand-thumb" data-open-sheet="3D">
-              <img src="./assets/previews/p3_plan_youhuang.webp?v=10" alt="叁·满景①：幽篁茅斋·泥炉烹茗版（纯享正稿）" loading="eager" />
-              <span class="cand-letter-tag">满景① · 幽篁茅斋</span>
+          <!-- Plan 3F (本轮原生重绘①: 满景真代码 · 陋巷箪瓢·裘马琼楼代码消解版) -->
+          <article class="cand-card is-selected" data-ver3="3F">
+            <div class="cand-thumb" data-open-sheet="3F">
+              <img src="./assets/previews/p3_plan_louxiang_code.webp?v=12" alt="叁·满景真代码①：陋巷箪瓢·裘马琼楼代码消解版" loading="eager" />
+              <span class="cand-letter-tag">满景真代码①</span>
               <span class="cand-selected-flag">✓ 已选定稿</span>
-              <span class="cand-new-ribbon">★ 本轮最新 · 纯水墨顶楼+幽篁</span>
+              <span class="cand-new-ribbon">★ 本轮原生重绘 · 裘马+琼楼全化码</span>
               <span class="cand-zoom-chip">⊕ 点图放大</span>
             </div>
             <div class="cand-body">
-              <div class="cand-title">幽篁茅斋 · 泥炉烹茗版（纯享①）</div>
+              <div class="cand-title">陋巷箪瓢 · 裘马琼楼代码消解版</div>
               <div class="cand-pills">
-                <span class="cpill ok">300DPI 完稿 · 顶水墨重楼</span>
-                <span class="cpill warm">幽篁斜阳茅斋</span>
+                <span class="cpill ok">300DPI 完稿 · 三维线框+0/1</span>
+                <span class="cpill warm">淡朱砂红裘粒子流</span>
               </div>
               <p class="cand-desc">
-                上半幅 30% 纯青灰水墨琼楼盛宴朦胧隐现，纯背身书童牵披<strong>朱砂红千金裘</strong>的白马沿云径离去；下半幅 70% 暖金斜阳穿翠竹照映茅斋草檐、矮竹篱与苔阶，高士安坐苔石旁置粗陶小泥炉垂眸品茗浅笑。
+                上半幅 30% 远去的书童白马与高台重檐琼楼<strong>全数原生重构为青黛三维建模线框与垂落 <code>0/1</code> 代码流丝</strong>，马背千金红裘化作向右飘散的淡朱砂 <code>0/1</code> 粒子流；下半幅 70% 陋巷柴扉茅斋与捧碗高士、竹箪木瓢保持 100% 笔墨真境。
               </p>
               <div class="cand-actions">
-                <button type="button" class="btn-pick-cand" data-pick3="3D">✓ 已选此版</button>
-                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-幽篁茅斋版-A3超清300DPI无损版.png" download="叁-满中取乐-幽篁茅斋版-A3超清300DPI无损版.png">⬇ 原图</a>
+                <button type="button" class="btn-pick-cand" data-pick3="3F">✓ 已选此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-陋巷代码消解版-A3超清300DPI无损版.png" download="叁-满中取乐-陋巷代码消解版-A3超清300DPI无损版.png">⬇ 原图</a>
               </div>
             </div>
           </article>
 
-          <!-- Plan 3E (本轮纯享②: 陋巷茅斋·箪瓢自乐版) -->
-          <article class="cand-card" data-ver3="3E">
-            <div class="cand-thumb" data-open-sheet="3E">
-              <img src="./assets/previews/p3_plan_louxiang.webp?v=10" alt="叁·满景②：陋巷茅斋·箪瓢自乐版（纯享正稿）" loading="eager" />
-              <span class="cand-letter-tag">满景② · 陋巷箪瓢</span>
+          <!-- Plan 3G (本轮原生重绘②: 留白真代码 · 澄白赏竹·身后裘马代码消解版) -->
+          <article class="cand-card" data-ver3="3G">
+            <div class="cand-thumb" data-open-sheet="3G">
+              <img src="./assets/previews/p3_plan_blank_lean_code.webp?v=12" alt="叁·留白真代码②：澄白赏竹·身后裘马代码消解版" loading="eager" />
+              <span class="cand-letter-tag">留白真代码②</span>
               <span class="cand-selected-flag">✓ 已选定稿</span>
-              <span class="cand-new-ribbon">★ 本轮最新 · 直扣一箪食一瓢饮</span>
+              <span class="cand-new-ribbon">★ 本轮原生重绘 · 70%纯白+裘马化码</span>
               <span class="cand-zoom-chip">⊕ 点图放大</span>
             </div>
             <div class="cand-body">
-              <div class="cand-title">陋巷茅斋 · 箪瓢自乐版（纯享②）</div>
+              <div class="cand-title">澄白赏竹 · 身后裘马代码消解版</div>
               <div class="cand-pills">
-                <span class="cpill ok">300DPI 完稿 · 柴门竹巷</span>
+                <span class="cpill ok">300DPI 完稿 · 雾退白生终章</span>
+                <span class="cpill warm">五花马经纬线框+0/1</span>
+              </div>
+              <p class="cand-desc">
+                严守 70% 纯白宣纸大留白，高士身后远去的书童与五花白马<strong>原生重构为精致青黛三维曲面经纬线框并升垂 <code>0/1</code> 代码流丝</strong>，马背红裘化作半透明淡朱砂线框与飘散 <code>0/1</code> 微粒；右下倚坐赏竹高士 100% 宋画白描实景。
+              </p>
+              <div class="cand-actions">
+                <button type="button" class="btn-pick-cand" data-pick3="3G">选定此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-背马朝右赏竹代码版-A3超清300DPI无损版.png" download="叁-满中取乐-背马朝右赏竹代码版-A3超清300DPI无损版.png">⬇ 原图</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Plan 3E (保留满景纯水墨③: 陋巷茅斋·箪瓢自乐纯水墨版) -->
+          <article class="cand-card" data-ver3="3E">
+            <div class="cand-thumb" data-open-sheet="3E">
+              <img src="./assets/previews/p3_plan_louxiang.webp?v=12" alt="叁·满景纯水墨③：陋巷茅斋·箪瓢自乐版" loading="eager" />
+              <span class="cand-letter-tag">满景纯水墨③</span>
+              <span class="cand-selected-flag">✓ 已选定稿</span>
+              <span class="cand-zoom-chip">⊕ 点图放大</span>
+            </div>
+            <div class="cand-body">
+              <div class="cand-title">陋巷茅斋 · 箪瓢自乐纯水墨版</div>
+              <div class="cand-pills">
+                <span class="cpill ok">300DPI 完稿 · 零代码纯水墨</span>
                 <span class="cpill warm">合盖竹箪素木瓢</span>
               </div>
               <p class="cand-desc">
-                上半幅 30% 纯青灰水墨高台重楼与红裘归马隐入青霭；下半幅 70% 晨晖竹巷、编竹柴门与粉墙茅斋，高士安坐苔石轻捧单只粗陶碗盏含笑，身旁置<strong>合盖小竹箪与素木瓢</strong>，直扣《论语》“在陋巷，回也不改其乐”。
+                与「满景真代码①」同源构图的纯水墨正稿：上半幅 30% 纯青灰水墨高台重楼与红裘归马隐入青霭；下半幅 70% 晨晖竹巷、编竹柴门与粉墙茅斋，适合搭配《壹·纯水》《贰·负手临风》组成零代码纯水墨三联。
               </p>
               <div class="cand-actions">
                 <button type="button" class="btn-pick-cand" data-pick3="3E">选定此版</button>
@@ -3741,70 +3647,46 @@
             </div>
           </article>
 
-          <!-- Plan 3F (配套代码版③: 幽篁顶楼·边缘 0/1 代码消解版) -->
-          <article class="cand-card" data-ver3="3F">
-            <div class="cand-thumb" data-open-sheet="3F">
-              <img src="./assets/previews/p3_plan_youhuang_code.webp?v=10" alt="叁·满景③：幽篁茅斋·顶楼 0/1 代码消解版" loading="eager" />
-              <span class="cand-letter-tag">满景③ · 顶楼代码消解</span>
+          <!-- Plan 3C (留白纯水墨④: 澄白留空·倚坐赏竹纯水墨版) -->
+          <article class="cand-card" data-ver3="3C">
+            <div class="cand-thumb" data-open-sheet="3C">
+              <img src="./assets/previews/p3_plan_blank_lean.webp?v=12" alt="叁·留白纯水墨④：澄白留空·倚坐赏竹纯水墨版" loading="lazy" />
+              <span class="cand-letter-tag">留白纯水墨④</span>
               <span class="cand-selected-flag">✓ 已选定稿</span>
               <span class="cand-zoom-chip">⊕ 点图放大</span>
             </div>
             <div class="cand-body">
-              <div class="cand-title">幽篁茅斋 · 顶楼代码消解版</div>
+              <div class="cand-title">澄白留空 · 倚坐赏竹纯水墨版</div>
               <div class="cand-pills">
-                <span class="cpill ok">300DPI 完稿 · 顶楼0/1消解</span>
-                <span class="cpill">配前两联代码套</span>
+                <span class="cpill ok">300DPI 完稿 · 同构图纯墨对照</span>
+                <span class="cpill">倚坐仰观翠竹</span>
               </div>
               <p class="cand-desc">
-                基于幽篁茅斋满景母版，右上水墨琼楼飞檐边缘抽丝化作半透明 <code>0/1</code> 二进制暗纹消散于青雾（下半幅竹林茅斋、高士与文字区 100% 零代码侵染），与《壹·代码水》《贰·长街代码消解》严整成套。
+                与「留白真代码②」同源构图的纯水墨对照版：左中景纯背身书童牵朱砂红千金裘白马以宋画白描淡彩呈现，右下高士单膝微支倚坐仰观翠竹浅笑，可在下方拉杆一键对比「纯水墨 vs 真代码消解」。
               </p>
               <div class="cand-actions">
-                <button type="button" class="btn-pick-cand" data-pick3="3F">选定此版</button>
-                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-幽篁顶楼代码消解版-A3超清300DPI无损版.png" download="叁-满中取乐-幽篁顶楼代码消解版-A3超清300DPI无损版.png">⬇ 原图</a>
+                <button type="button" class="btn-pick-cand" data-pick3="3C">选定此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png" download="叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png">⬇ 原图</a>
               </div>
             </div>
           </article>
 
-          <!-- Plan 3A (留白方案一: 远岚背竹·垂眸品茗版 — 顶部远山压顶) -->
-          <article class="cand-card" data-ver3="3A">
-            <div class="cand-thumb" data-open-sheet="3A">
-              <img src="./assets/previews/p3_plan_sanyuan.webp?v=8" alt="叁·留白方案一：远岚背竹·垂眸品茗版（顶部远山压顶）" loading="lazy" />
-              <span class="cand-letter-tag">留白一 · 有远山</span>
-              <span class="cand-selected-flag">✓ 已选定稿</span>
-              <span class="cand-zoom-chip">⊕ 点图放大</span>
-            </div>
-            <div class="cand-body">
-              <div class="cand-title">远岚背竹 · 垂眸品茗版（留白①）</div>
-              <div class="cand-pills">
-                <span class="cpill ok">300DPI 完稿 · 宋绢三远</span>
-                <span class="cpill warm">配留白仙境套</span>
-              </div>
-              <p class="cand-desc">
-                北宋山水「三远章法」纸绢留白风：天头淡青墨远岚山径上小书童牵披<strong>朱砂红千金裘</strong>的白马隐入晨雾；中景云白呼吸，右下高士倚苔石背翠竹，手持粗陶盏垂眸浅笑。
-              </p>
-              <div class="cand-actions">
-                <button type="button" class="btn-pick-cand" data-pick3="3A">选定此版</button>
-                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png" download="叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png">⬇ 原图</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Plan 3B (留白方案二: 澄白留空·持盏浅笑版 — 前面空白版①) -->
+          <!-- Plan 3B (留白纯水墨⑤: 澄白留空·持盏浅笑版 — 前面空白版①) -->
           <article class="cand-card" data-ver3="3B">
             <div class="cand-thumb" data-open-sheet="3B">
-              <img src="./assets/previews/p3_plan_blank_cup.webp?v=8" alt="叁·留白方案二：澄白留空·持盏浅笑版（前面空白版①）" loading="lazy" />
-              <span class="cand-letter-tag">留白二 · 前面空白①</span>
+              <img src="./assets/previews/p3_plan_blank_cup.webp?v=12" alt="叁·留白纯水墨⑤：澄白留空·持盏浅笑版" loading="lazy" />
+              <span class="cand-letter-tag">留白纯水墨⑤</span>
               <span class="cand-selected-flag">✓ 已选定稿</span>
               <span class="cand-zoom-chip">⊕ 点图放大</span>
             </div>
             <div class="cand-body">
-              <div class="cand-title">澄白留空 · 持盏浅笑版（前面空白①）</div>
+              <div class="cand-title">澄白留空 · 持盏浅笑纯水墨版</div>
               <div class="cand-pills">
                 <span class="cpill ok">300DPI 完稿 · 70% 纯白大留白</span>
-                <span class="cpill warm">雾退白生终章</span>
+                <span class="cpill warm">持盏垂眸浅笑</span>
               </div>
               <p class="cand-desc">
-                保留上半幅 <strong>70% 纯白通透大留白</strong>，使三联并置呈现从《壹》浓雾、《贰》半雾消散到《叁》豁然澄明的「雾退白生」节奏；纯背身书童牵红裘白马左行，高士背马朝右持盏浅笑。
+                保留上半幅 <strong>70% 纯白通透大留白</strong>，纯背身书童牵红裘白马左行，右下高士盘坐苔石背马朝右持粗陶盏舒眉浅笑。
               </p>
               <div class="cand-actions">
                 <button type="button" class="btn-pick-cand" data-pick3="3B">选定此版</button>
@@ -3813,26 +3695,26 @@
             </div>
           </article>
 
-          <!-- Plan 3C (留白方案三: 澄白留空·倚坐赏竹版 — 前面空白版②备选) -->
-          <article class="cand-card" data-ver3="3C">
-            <div class="cand-thumb" data-open-sheet="3C">
-              <img src="./assets/previews/p3_plan_blank_lean.webp?v=8" alt="叁·留白方案三：澄白留空·倚坐赏竹版（前面空白版②）" loading="lazy" />
-              <span class="cand-letter-tag">留白三 · 前面空白②</span>
+          <!-- Plan 3A (留白纯水墨⑥: 远岚背竹·垂眸品茗版 — 顶部远山压顶) -->
+          <article class="cand-card" data-ver3="3A">
+            <div class="cand-thumb" data-open-sheet="3A">
+              <img src="./assets/previews/p3_plan_sanyuan.webp?v=12" alt="叁·留白纯水墨⑥：远岚背竹·垂眸品茗版" loading="lazy" />
+              <span class="cand-letter-tag">留白纯水墨⑥</span>
               <span class="cand-selected-flag">✓ 已选定稿</span>
               <span class="cand-zoom-chip">⊕ 点图放大</span>
             </div>
             <div class="cand-body">
-              <div class="cand-title">澄白留空 · 倚坐赏竹版（前面空白②）</div>
+              <div class="cand-title">远岚背竹 · 垂眸品茗版（有远山）</div>
               <div class="cand-pills">
-                <span class="cpill ok">300DPI 完稿 · 70% 纯白大留白</span>
-                <span class="cpill">倚坐仰观翠竹</span>
+                <span class="cpill ok">300DPI 完稿 · 宋绢三远</span>
+                <span class="cpill warm">远山云径归马</span>
               </div>
               <p class="cand-desc">
-                同批上半幅 70% 纯白大留白备选方案：左中景纯背身书童牵朱砂红千金裘白马从容离去，右下高士单膝微支自在倚坐、仰首观望新篁修竹舒展浅笑，身旁置粗陶小风炉与单盏。
+                北宋山水「三远章法」纸绢留白风：天头淡青墨远岚山径上小书童牵披<strong>朱砂红千金裘</strong>的白马隐入晨雾；中景云白呼吸，右下高士倚苔石背翠竹持盏浅笑。
               </p>
               <div class="cand-actions">
-                <button type="button" class="btn-pick-cand" data-pick3="3C">选定此版</button>
-                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png" download="叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png">⬇ 原图</a>
+                <button type="button" class="btn-pick-cand" data-pick3="3A">选定此版</button>
+                <a class="btn-cand-dl" href="./assets/originals/叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png" download="叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png">⬇ 原图</a>
               </div>
             </div>
           </article>
@@ -3844,46 +3726,46 @@
             <div class="compare-selectors">
               <span>↔ 左右拉杆同屏对比：</span>
               <select class="cmp-select" id="cmpLeftSelect3" aria-label="第三联左侧对比版本">
-                <option value="3D" selected>左：满景① · 幽篁茅斋·泥炉烹茗版（纯享正稿）</option>
-                <option value="3E">左：满景② · 陋巷茅斋·箪瓢自乐版（纯享正稿）</option>
-                <option value="3F">左：满景③ · 幽篁茅斋·顶楼0/1代码消解版</option>
-                <option value="3A">左：留白一 · 远岚背竹·垂眸品茗版（宋绢三远）</option>
-                <option value="3B">左：留白二 · 澄白留空·持盏浅笑版（前面空白①）</option>
-                <option value="3C">左：留白三 · 澄白留空·倚坐赏竹版（前面空白②）</option>
-                <option value="3mother_youhuang">左：幽篁茅斋·无字母图原稿</option>
-                <option value="3mother_louxiang">左：陋巷箪瓢·无字母图原稿</option>
+                <option value="3F" selected>左：满景真代码① · 陋巷箪瓢·裘马琼楼代码消解版</option>
+                <option value="3G">左：留白真代码② · 澄白赏竹·身后裘马代码消解版</option>
+                <option value="3E">左：满景纯水墨③ · 陋巷茅斋·箪瓢自乐纯水墨版</option>
+                <option value="3C">左：留白纯水墨④ · 澄白留空·倚坐赏竹纯水墨版</option>
+                <option value="3B">左：留白纯水墨⑤ · 澄白留空·持盏浅笑版</option>
+                <option value="3A">左：留白纯水墨⑥ · 远岚背竹·垂眸品茗版</option>
+                <option value="3mother_louxiang_code">左：满景真代码·无字母图原稿</option>
+                <option value="3mother_blank_lean_code">左：留白真代码·无字母图原稿</option>
               </select>
               <span class="vs-sep">VS</span>
               <select class="cmp-select" id="cmpRightSelect3" aria-label="第三联右侧对比版本">
-                <option value="3D">右：满景① · 幽篁茅斋·泥炉烹茗版（纯享正稿）</option>
-                <option value="3E" selected>右：满景② · 陋巷茅斋·箪瓢自乐版（纯享正稿）</option>
-                <option value="3F">右：满景③ · 幽篁茅斋·顶楼0/1代码消解版</option>
-                <option value="3A">右：留白一 · 远岚背竹·垂眸品茗版（宋绢三远）</option>
-                <option value="3B">右：留白二 · 澄白留空·持盏浅笑版（前面空白①）</option>
-                <option value="3C">右：留白三 · 澄白留空·倚坐赏竹版（前面空白②）</option>
-                <option value="3mother_youhuang">右：幽篁茅斋·无字母图原稿</option>
-                <option value="3mother_louxiang">右：陋巷箪瓢·无字母图原稿</option>
+                <option value="3F">右：满景真代码① · 陋巷箪瓢·裘马琼楼代码消解版</option>
+                <option value="3G" selected>右：留白真代码② · 澄白赏竹·身后裘马代码消解版</option>
+                <option value="3E">右：满景纯水墨③ · 陋巷茅斋·箪瓢自乐纯水墨版</option>
+                <option value="3C">右：留白纯水墨④ · 澄白留空·倚坐赏竹纯水墨版</option>
+                <option value="3B">右：留白纯水墨⑤ · 澄白留空·持盏浅笑版</option>
+                <option value="3A">右：留白纯水墨⑥ · 远岚背竹·垂眸品茗版</option>
+                <option value="3mother_louxiang_code">右：满景真代码·无字母图原稿</option>
+                <option value="3mother_blank_lean_code">右：留白真代码·无字母图原稿</option>
               </select>
             </div>
             <div class="compare-zoom-group">
-              <button type="button" class="btn-river-zoom" id="riverMacroBtn3">⊕ 右下茅斋高士与泥炉箪瓢 2.3× 微距</button>
-              <button type="button" class="btn-river-zoom" id="figureMacroBtn3">⊕ 顶部水墨琼楼与红裘归马 2.0× 微距</button>
+              <button type="button" class="btn-river-zoom" id="riverMacroBtn3">⊕ 右下高士与茅斋箪瓢 2.2× 微距</button>
+              <button type="button" class="btn-river-zoom" id="figureMacroBtn3">⊕ 裘马与琼楼 0/1 化码微距</button>
             </div>
           </div>
 
           <div class="split-viewport" id="splitViewport3">
             <div class="split-layer layer-right">
-              <img id="cmpRightImg3" src="./assets/previews/p3_plan_louxiang.webp?v=10" alt="第三联右侧对比图" />
+              <img id="cmpRightImg3" src="./assets/previews/p3_plan_blank_lean_code.webp?v=12" alt="第三联右侧对比图" />
             </div>
             <div class="split-layer layer-left">
-              <img id="cmpLeftImg3" src="./assets/previews/p3_plan_youhuang.webp?v=10" alt="第三联左侧对比图" />
+              <img id="cmpLeftImg3" src="./assets/previews/p3_plan_louxiang_code.webp?v=12" alt="第三联左侧对比图" />
             </div>
-            <span class="split-tag left" id="cmpLeftTag3">幽篁茅斋 · 泥炉烹茗</span>
-            <span class="split-tag right" id="cmpRightTag3">陋巷茅斋 · 箪瓢自乐</span>
+            <span class="split-tag left" id="cmpLeftTag3">满景真代码 · 裘马琼楼化码</span>
+            <span class="split-tag right" id="cmpRightTag3">留白真代码 · 倚坐赏竹化码</span>
             <div class="split-divider"></div>
             <div class="split-knob" title="左右拖动滑块对比细节">⇆</div>
           </div>
-          <p class="viewer-hint">默认对阵「幽篁茅斋·泥炉烹茗版」VS「陋巷茅斋·箪瓢自乐版」，下拉菜单亦可随时切看「顶楼代码消解版」「宋画远岚版」与「前面空白版」</p>
+          <p class="viewer-hint">默认对阵「满景真代码①」VS「留白真代码②」；亦可在下拉框切「满景真代码① VS 满景纯水墨③」或「留白真代码② VS 留白纯水墨④」同构图秒切核验三维线框与 0/1 粒子流</p>
         </div>
       </div>
 
@@ -3892,102 +3774,102 @@
         <aside class="mother-viewer">
           <div class="viewer-toolbar">
             <div class="stage-src-pills" role="tablist" aria-label="切换第三联画幅底图">
-              <button type="button" class="stage-src-btn is-active" data-stage3-src="3D">幽篁茅斋①</button>
-              <button type="button" class="stage-src-btn" data-stage3-src="3E">陋巷箪瓢②</button>
-              <button type="button" class="stage-src-btn" data-stage3-src="3F">顶楼代码③</button>
-              <button type="button" class="stage-src-btn" data-stage3-src="3A">远岚背竹</button>
-              <button type="button" class="stage-src-btn" data-stage3-src="3B">前面空白①</button>
+              <button type="button" class="stage-src-btn is-active" data-stage3-src="3F">满景真代码①</button>
+              <button type="button" class="stage-src-btn" data-stage3-src="3G">留白真代码②</button>
+              <button type="button" class="stage-src-btn" data-stage3-src="3E">陋巷纯水墨③</button>
+              <button type="button" class="stage-src-btn" data-stage3-src="3C">赏竹纯水墨④</button>
+              <button type="button" class="stage-src-btn" data-stage3-src="3A">远岚背竹⑥</button>
             </div>
             <button type="button" class="btn-ghost" id="toggleMarkersBtn3">隐藏圆标</button>
           </div>
 
           <div class="img-stage" id="posterStage3" title="点击放大查看第三联高清画幅">
-            <img id="motherImg3" src="./assets/previews/p3_plan_youhuang.webp?v=10" alt="《叁·满中取乐》分区联动检视图" />
-            <button type="button" class="hotspot is-active" data-zone3="1" style="left:60%;top:13%;" aria-label="区域1：顶部30%纯青灰水墨琼楼盛宴蜃景">①</button>
-            <button type="button" class="hotspot" data-zone3="2" style="left:28%;top:18%;" aria-label="区域2：云径纯背身书童牵朱砂红千金裘白马离去">②</button>
-            <button type="button" class="hotspot" data-zone3="3" style="left:65%;top:64%;" aria-label="区域3：幽篁茅斋/陋巷柴门与泥炉烹茗/箪瓢自乐高士">③</button>
-            <button type="button" class="hotspot protect" data-zone3="4" style="left:16%;top:76%;" aria-label="区域4：左下浅青竹雾与四级中文满中取乐保护区">④</button>
+            <img id="motherImg3" src="./assets/previews/p3_plan_louxiang_code.webp?v=12" alt="《叁·满中取乐》分区联动检视图" />
+            <button type="button" class="hotspot is-active" data-zone3="1" style="left:62%;top:13%;" aria-label="区域1：高台琼楼青黛三维建模线框与垂落0/1流丝">①</button>
+            <button type="button" class="hotspot" data-zone3="2" style="left:29%;top:19%;" aria-label="区域2：书童白马三维经纬线框与淡朱砂红裘0/1粒子流">②</button>
+            <button type="button" class="hotspot" data-zone3="3" style="left:66%;top:64%;" aria-label="区域3：陋巷柴门茅斋箪瓢/倚坐赏竹100%笔墨实景">③</button>
+            <button type="button" class="hotspot protect" data-zone3="4" style="left:16%;top:76%;" aria-label="区域4：左下满中取乐四级中文双印零代码净空区">④</button>
           </div>
 
-          <div class="viewer-hint">点击图中 ①～④ 圆标联动右侧细则 · 上方按钮可秒切幽篁茅斋 / 陋巷箪瓢 / 顶楼代码 / 宋画远岚 / 前面空白版</div>
+          <div class="viewer-hint">点击图中 ①～④ 圆标联动右侧细则 · 上方按钮可秒切满景真代码 / 留白真代码 / 陋巷纯水墨 / 赏竹纯水墨 / 远岚背竹版</div>
         </aside>
 
         <div>
           <div class="phase-block">
             <div class="phase-header">
-              <h3>第一阶段（已完成）：上水墨琼楼 + 下幽篁陋巷专属场景重构</h3>
-              <span class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">去 AI 感精修已核验锁定</span>
+              <h3>第一阶段（已完成）：虚浮外物（裘马+琼楼）原生三维线框与 0/1 消解</h3>
+              <span class="poster-stage-pill" style="background:var(--ok-soft);color:var(--ok-green);">月帛 AI 原生重绘已锁定</span>
             </div>
             <div class="locked-grid">
               <div class="locked-item">
-                <strong>1. 上 30% 纯水墨重楼盛宴，直承《贰》过剩幻景</strong>
-                上半幅采用纯青灰水墨界画笔意描绘琼楼玉宇与高台华筵（满景③同步提供右上边缘<code>0/1</code>代码抽丝消解款），与第二联顶部水墨重楼一脉相承。
+                <strong>1. 立意贯通：红裘白马与琼楼盛宴同属虚浮幻景</strong>
+                “五花马、千金裘”与高台华筵皆为世俗过剩名利之象，不再将其保留为水墨实景，而是与前两联数字洪流一脉相承地化作三维线框与 <code>0/1</code> 代码消解。
               </div>
               <div class="locked-item">
-                <strong>2. 下 70% 告别图二雪山寒江，回归海报三专属幽篁陋巷</strong>
-                彻底摒弃图二寒江雪岭，构建契合《论语》题跋的<strong>斜阳幽篁茅斋矮竹篱苔阶</strong>与<strong>晨晖竹巷编竹柴门粉墙草舍</strong>，青黛色温与前两联严丝合缝统一。
+                <strong>2. 告别脚本假叠字，月帛原生构建三维线框与粒子流</strong>
+                彻底摒弃生硬脚本叠字，调用月帛生图模型参考《贰·长街代码消解》原生绘出重檐建筑线框、白马曲面经纬网格、方块体素与淡朱砂 <code>0/1</code> 粒子流。
               </div>
               <div class="locked-item">
-                <strong>3. 同源高士背对离马，泥炉烹茗 / 箪瓢自乐零 AI 感</strong>
-                纯背身书童牵朱砂红千金裘白马踏云径从容远去；高士与《贰》同貌同浅赭宽衫同三缕长髯，旁置单只粗陶小泥炉或合盖小竹箪素木瓢，舒眉浅笑。
+                <strong>3. 满景陋巷版 &amp; 70% 留白赏竹版双线齐备</strong>
+                满景版以晨晖柴门茅斋与合盖竹箪素木瓢稳住下盘；留白版严守 70% 纯白宣纸留空，高士自在倚坐仰观新篁，身后裘马静静化码消散。
               </div>
               <div class="locked-item">
-                <strong>4. 像素级复刻前两联四级中文与双印坐标</strong>
-                零英文纯净版面：天头眉题、右上「叁」阴刻镂空印、左下浅青晨雾衬托「满中取乐」配「适度」朱文小印、《论语》题跋与地脚箴言严丝合缝同轴。
+                <strong>4. 像素级复刻前两联四级简体中文与双印坐标</strong>
+                全画面纯大陆规范简体中文（零英文、不做人工宣纸颗粒噪点），四级文字与右上「叁」印、左下「适度」小印像素级同轴齐平。
               </div>
             </div>
           </div>
 
           <div class="phase-block" style="margin-bottom:0;">
             <div class="phase-header">
-              <h3>第二阶段（分区对照）：幽篁陋巷满景系列 vs 宋画留白系列四区细则</h3>
-              <span class="poster-stage-pill" style="background:var(--apricot-soft);color:var(--russet);">千金轻遣 · 茅斋一盏</span>
+              <h3>第二阶段（分区对照）：原生真代码双版 vs 纯水墨系列四区细则</h3>
+              <span class="poster-stage-pill" style="background:var(--apricot-soft);color:var(--russet);">裘马化码 · 陋巷真乐</span>
             </div>
             <p style="font-size:13.2px;color:var(--ink-body);margin-bottom:14px;">
-              围绕“上水墨繁华幻景、下幽篁陋巷真乐”与宋画留白对照，形成以下四区细则：
+              围绕“虚浮裘马琼楼三维线框消解 × 本心草舍修竹踏实真境”，形成以下四区精细对照：
             </p>
 
             <div class="zone-list" id="zoneList3">
               <div class="zone-card is-active" data-zone3="1">
                 <div class="zone-head">
-                  <div class="zone-title"><span class="zone-index">1</span>天头章法：30% 纯青灰水墨琼楼盛宴（满景①/②/③）vs 宋绢留白（留白三版）</div>
-                  <span class="zone-badge">呼应《贰》重楼蜃景</span>
+                  <div class="zone-title"><span class="zone-index">1</span>天头章法：重檐琼楼青黛三维建模线框 + 垂落 0/1 流丝（满景真代码①）vs 70% 纯白留空（留白真代码②）</div>
+                  <span class="zone-badge">呼应《贰》长街代码消解</span>
                 </div>
                 <p class="zone-desc">
-                  <strong>幽篁陋巷满景系列（①/②/③）</strong>天头以纯青灰水墨淡染高台重楼与盛宴宾客，天头色温精准对齐《贰·负手临风》（<code>RGB 202,212,215</code>），满景③右上边缘融入半透明 <code>0/1</code> 代码消解；<strong>留白系列</strong>则提供远岚压顶与 70% 纯白大留白对照。
+                  <strong>满景真代码①</strong>将右上高台盛宴重楼完全解构为通透青黛三维建筑结构线框与竖向垂落 <code>0/1</code> 二进制流丝；<strong>留白真代码②</strong>则保留上半幅 70% 纯白留空，使三联形成 <code>65% → 40% → 30%</code>「雾退白生」终章。
                 </p>
-                <div class="zone-redline">防翻车红线：全程不做人工宣纸颗粒噪点叠加，保持通透宋画烟岚气韵。</div>
+                <div class="zone-redline">防翻车红线：全程不做人工宣纸颗粒叠加，300DPI 超精细保边放大完整保留三维线框与 0/1 锐度。</div>
               </div>
 
               <div class="zone-card" data-zone3="2">
                 <div class="zone-head">
-                  <div class="zone-title"><span class="zone-index">2</span>云径归马：纯背身书童牵「朱砂红千金裘」白马向水墨重楼远去</div>
-                  <span class="zone-badge">反清贫点睛 · 主动舍弃符号</span>
+                  <div class="zone-title"><span class="zone-index">2</span>虚浮裘马消解：书童白马化青黛三维经纬线框 + 千金红裘化淡朱砂 0/1 粒子流</div>
+                  <span class="zone-badge">核心立意点睛 · 名利皆幻</span>
                 </div>
                 <p class="zone-desc">
-                  左上云径上纯背身青衣书童牵骏美五花白马缓步向重楼雾霭深处离去；马背披搭的<strong>低饱和矿物朱砂红千金裘</strong>与《壹》江岸红叶、《贰》覆雪红梅串起三联唯一暖红视觉线索。
+                  纯背身远去的书童与五花白马由宋画细线自然过渡为<strong>青黛三维曲面经纬网格线框</strong>并升垂 <code>0/1</code> 代码丝线；马背披搭的千金红裘同步解构为<strong>半透明淡朱砂线框与飘散 <code>0/1</code> 数字微粒</strong>，既串起三联唯一暖红母题，又点破奢华外物之虚幻。
                 </p>
-                <div class="zone-redline">防翻车红线：书童与白马服从远景空气透视尺度，步履从容不回头拉扯。</div>
+                <div class="zone-redline">防翻车红线：白马解剖结构准确骏美，淡朱砂粒子轻盈通透不抢夺前景高士主视觉。</div>
               </div>
 
               <div class="zone-card" data-zone3="3">
                 <div class="zone-head">
-                  <div class="zone-title"><span class="zone-index">3</span>海报三专属场景：幽篁斜阳泥炉烹茗（满景①/③）vs 陋巷柴门箪瓢自乐（满景②）</div>
-                  <span class="zone-badge">契合《论语》· 零 AI 感笔墨</span>
+                  <div class="zone-title"><span class="zone-index">3</span>唯一踏实真境：陋巷柴门箪瓢自乐（满景①/③）vs 澄白倚坐仰观翠竹（留白②/④）</div>
+                  <span class="zone-badge">100% 笔墨实景 · 零代码侵染</span>
                 </div>
                 <p class="zone-desc">
-                  <strong>幽篁茅斋版（①/③）</strong>暖金晨晖穿修竹照映草檐矮篱与苔阶，高士轻捧粗陶盏旁置单只乌泥小风炉；<strong>陋巷箪瓢版（②）</strong>绘编竹柴扉与粉墙茅舍，高士捧粗陶碗旁置合盖小竹箪与素木瓢，直扣“一箪食，一瓢饮，在陋巷”。
+                  <strong>满景陋巷系列</strong>绘晨晖竹巷、编竹柴扉与白墙茅舍，高士捧粗陶碗含笑，石畔置合盖竹箪与素木瓢；<strong>留白赏竹系列</strong>绘高士单膝微支自在倚坐、仰首赏竹舒眉浅笑，与身后化码消散的裘马形成“虚幻散尽、真乐现前”的哲思对照。
                 </p>
-                <div class="zone-redline">防翻车红线：剔除一切假扇、假琴、繁杂杯碟道具，器物极简古朴。</div>
+                <div class="zone-redline">防翻车红线：剔除被淘汰的闷堵密竹与假铁壶泥炉，人物神态温润松弛零 AI 感。</div>
               </div>
 
               <div class="zone-card zone-protect" data-zone3="4">
                 <div class="zone-head">
-                  <div class="zone-title"><span class="zone-index">4</span>左下天然浅青竹雾 +「满中取乐」四级中文双印 → 同轴保护区</div>
-                  <span class="zone-badge">天然柔雾衬字 · 三联像素级齐平</span>
+                  <div class="zone-title"><span class="zone-index">4</span>左下排版净空区 +「满中取乐」四级简体中文双印 → 三联像素级齐平</div>
+                  <span class="zone-badge">零代码遮挡 · 零英文纯净版面</span>
                 </div>
                 <p class="zone-desc" style="margin-bottom:0;">
-                  左下保留与前两联一致的天然浅青晨雾（不生硬涂白块），竖排大字<code>满中取乐</code>钤<code>适度</code>朱文印，配《论语》双列题跋与地脚箴言，字字清晰端稳。
+                  满景版以天然浅青晨雾衬字，留白版将代码流丝精准收束于 <code>Y=3052</code> 以上，左下竖排大字<code>满中取乐</code>钤<code>适度</code>朱文印，配《论语》双列题跋与地脚箴言，字字清晰端稳。
                 </p>
               </div>
             </div>
@@ -4033,10 +3915,8 @@
             <strong>3. 第一张《壹·取之有界》定稿版本选择与画面效果</strong>
             <span>请点选下方您最倾向作为第一联参赛定稿的版本（与上方卡片实时同步）：</span>
             <div class="inline-ver-radios" id="reviewVerRadios">
-              <button type="button" class="ver-radio-pill is-chosen" data-pick="1A">★ 新方案A · 苍灰原山·全景分层化码版</button>
-              <button type="button" class="ver-radio-pill" data-pick="1B">★ 新方案B · 宋韵白宣·全景复刻化码版</button>
-              <button type="button" class="ver-radio-pill" data-pick="A">原方案A · 仅江水代码基线版</button>
-              <button type="button" class="ver-radio-pill" data-pick="B">原方案B · 纯水无代码版</button>
+              <button type="button" class="ver-radio-pill is-chosen" data-pick="A">方案A · 水波代码版</button>
+              <button type="button" class="ver-radio-pill" data-pick="B">方案B · 纯水无代码版</button>
               <button type="button" class="ver-radio-pill" data-pick="C">方案C · 千门纯水原稿</button>
               <button type="button" class="ver-radio-pill" data-pick="D">方案D · 视窗叠浪原稿</button>
             </div>
@@ -4070,21 +3950,21 @@
         <div class="check-row" data-item="5. 第三张《叁·满中取乐》定稿版本选择">
           <div class="check-label">
             <strong>5. 第三张《叁·满中取乐》定稿版本选择与画面效果</strong>
-            <span>请点选下方您最倾向作为第三联参赛定稿的版本（水墨顶楼·幽篁陋巷满景三版 + 宋画留白三版均已齐备）：</span>
+            <span>请点选下方您最倾向作为第三联参赛定稿的版本（原生真代码消解双版 + 纯水墨对照四版均已齐备）：</span>
             <div class="inline-ver-radios" id="reviewVerRadios3">
-              <button type="button" class="ver-radio-pill is-chosen" data-pick3="3D">★ 满景① · 幽篁茅斋·泥炉烹茗版(纯享正稿·顶水墨重楼)</button>
-              <button type="button" class="ver-radio-pill" data-pick3="3E">★ 满景② · 陋巷茅斋·箪瓢自乐版(纯享正稿·竹巷柴门)</button>
-              <button type="button" class="ver-radio-pill" data-pick3="3F">满景③ · 幽篁茅斋·顶楼 0/1 代码消解版(配代码套)</button>
-              <button type="button" class="ver-radio-pill" data-pick3="3A">留白一 · 远岚背竹·垂眸品茗版(顶部远山压顶)</button>
-              <button type="button" class="ver-radio-pill" data-pick3="3B">留白二 · 澄白留空·持盏浅笑版(前面空白版①)</button>
-              <button type="button" class="ver-radio-pill" data-pick3="3C">留白三 · 澄白留空·倚坐赏竹版(前面空白版②)</button>
+              <button type="button" class="ver-radio-pill is-chosen" data-pick3="3F">★ 满景真代码① · 陋巷箪瓢·裘马琼楼代码消解版</button>
+              <button type="button" class="ver-radio-pill" data-pick3="3G">★ 留白真代码② · 澄白赏竹·身后裘马代码消解版</button>
+              <button type="button" class="ver-radio-pill" data-pick3="3E">满景纯水墨③ · 陋巷茅斋·箪瓢自乐纯水墨版</button>
+              <button type="button" class="ver-radio-pill" data-pick3="3C">留白纯水墨④ · 澄白留空·倚坐赏竹纯水墨版</button>
+              <button type="button" class="ver-radio-pill" data-pick3="3B">留白纯水墨⑤ · 澄白留空·持盏浅笑版</button>
+              <button type="button" class="ver-radio-pill" data-pick3="3A">留白纯水墨⑥ · 远岚背竹·垂眸品茗版</button>
             </div>
           </div>
           <div class="status-group">
             <button type="button" class="status-btn active-ok" data-val="确认通过">确认通过</button>
             <button type="button" class="status-btn" data-val="建议微调">建议微调</button>
           </div>
-          <input type="text" class="note-input" placeholder="选填：倾向方案一远岚压顶版还是前面空白大留白版，或三联搭配备注…" />
+          <input type="text" class="note-input" placeholder="选填：倾向满景真代码版还是留白真代码版，或三联成套搭配备注…" />
         </div>
 
         <textarea class="global-note" id="globalNote" placeholder="整体补充意见（选填，例如《壹》《贰》《叁》最终成套提交组合偏好、参赛装裱或展板说明等）…"></textarea>
@@ -4105,9 +3985,9 @@
   <nav class="mobile-thumb-nav" id="mobileThumbNav" aria-label="手机底部章节快速导航">
     <a class="mnav-item is-active" href="#sec-overview" data-sec="sec-overview">总纲</a>
     <a class="mnav-item" href="#sec-triptych" data-sec="sec-triptych">三联</a>
-    <a class="mnav-item" href="#sec-poster1" data-sec="sec-poster1" id="mobNavPickTab">壹(新A)</a>
+    <a class="mnav-item" href="#sec-poster1" data-sec="sec-poster1" id="mobNavPickTab">壹(A)</a>
     <a class="mnav-item" href="#sec-poster2" data-sec="sec-poster2" id="mobNavPickTab2">贰(一)</a>
-    <a class="mnav-item" href="#sec-poster3" data-sec="sec-poster3" id="mobNavPickTab3">叁(一)</a>
+    <a class="mnav-item" href="#sec-poster3" data-sec="sec-poster3" id="mobNavPickTab3">叁(满码)</a>
     <a class="mnav-item" href="#sec-review" data-sec="sec-review">核对</a>
   </nav>
 
@@ -4118,10 +3998,8 @@
         <button type="button" class="btn-sheet-close" id="sheetCloseBtn">← 返回</button>
         <div class="sheet-tabs" id="sheetTabs">
           <!-- Poster 1 Tabs -->
-          <button type="button" class="sheet-tab is-active" data-poster-grp="1" data-sheet-ver="1A">★ 壹·新A 苍灰全景化码</button>
-          <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="1B">★ 壹·新B 白宣复刻化码</button>
-          <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="A">壹·原A 水码基线</button>
-          <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="B">壹·原B 纯水</button>
+          <button type="button" class="sheet-tab is-active" data-poster-grp="1" data-sheet-ver="A">壹·A 代码水</button>
+          <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="B">壹·B 纯水</button>
           <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="C">壹·C 千门</button>
           <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="D">壹·D 视窗</button>
           <button type="button" class="sheet-tab" data-poster-grp="1" data-sheet-ver="mother">壹·母图</button>
@@ -4133,17 +4011,18 @@
           <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2D" style="display:none;">贰·五 负手临风</button>
           <button type="button" class="sheet-tab" data-poster-grp="2" data-sheet-ver="2mother" style="display:none;">贰·母图</button>
           <!-- Poster 3 Tabs -->
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3D" style="display:none;">★ 叁·满景① 幽篁茅斋版</button>
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3E" style="display:none;">★ 叁·满景② 陋巷箪瓢版</button>
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3F" style="display:none;">叁·满景③ 顶楼代码消解</button>
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3A" style="display:none;">叁·留白① 远岚背竹版</button>
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3B" style="display:none;">叁·留白② 前面空白①</button>
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3C" style="display:none;">叁·留白③ 前面空白②</button>
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_youhuang" style="display:none;">叁·幽篁茅斋母图</button>
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_louxiang" style="display:none;">叁·陋巷箪瓢母图</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3F" style="display:none;">★ 叁·满景真代码①</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3G" style="display:none;">★ 叁·留白真代码②</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3E" style="display:none;">叁·陋巷纯水墨③</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3C" style="display:none;">叁·赏竹纯水墨④</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3B" style="display:none;">叁·持盏纯水墨⑤</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3A" style="display:none;">叁·远岚背竹⑥</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_louxiang_code" style="display:none;">叁·满景代码母图</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_blank_lean_code" style="display:none;">叁·留白代码母图</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_louxiang" style="display:none;">叁·陋巷纯墨母图</button>
+          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_blank_lean" style="display:none;">叁·赏竹纯墨母图</button>
           <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_sanyuan" style="display:none;">叁·远岚无字母图</button>
           <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_blank_cup" style="display:none;">叁·持盏空白母图</button>
-          <button type="button" class="sheet-tab" data-poster-grp="3" data-sheet-ver="3mother_blank_lean" style="display:none;">叁·赏竹空白母图</button>
         </div>
         <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
           <button type="button" class="sheet-series-switch" id="sheetSeriesSwitchBtn">⇄ 切看《贰》</button>
@@ -4152,17 +4031,17 @@
       </div>
 
       <div class="sheet-canvas" id="sheetCanvas">
-        <img id="sheetImg" src="./assets/previews/p1_master_a.webp?v=11" alt="海报高清检视图" />
+        <img id="sheetImg" src="./assets/previews/plan_a.webp" alt="海报高清检视图" />
       </div>
 
       <div class="sheet-footbar">
         <div class="sheet-caption">
-          <strong id="sheetCapTitle">《壹·取之有界》新方案 A · 苍灰原山 · 全景分层化码版（A3 300DPI 定稿）</strong>
-          <span id="sheetCapSub">3508×4961px · 远山+代码孤亭+三道代码窄门+清波代码寒江+依山真雾+五雁齐备</span>
+          <strong id="sheetCapTitle">壹 · 方案 A · 山门引众 · 水波代码版（A3 300DPI 完稿）</strong>
+          <span id="sheetCapSub">3508×4961px · 含随波起伏 01 二进制水纹 · 零错字精修版</span>
         </div>
         <div class="sheet-foot-btns">
-          <a class="btn-sheet-dl" id="sheetJpgDlBtn" href="./assets/originals/壹-取之有界-方案A(苍灰原山化码)-A3参赛提交版-300DPI.jpg" download="壹-取之有界-方案A(苍灰原山化码)-A3参赛提交版-300DPI.jpg">⬇ 参赛JPG</a>
-          <a class="btn-sheet-dl" id="sheetDlBtn" href="./assets/originals/壹-取之有界-方案A(苍灰原山化码)-A3超清300DPI无损版.png" download="壹-取之有界-方案A(苍灰原山化码)-A3超清300DPI无损版.png">⬇ 无损PNG</a>
+          <a class="btn-sheet-dl" id="sheetJpgDlBtn" href="./assets/originals/壹-取之有界-A3参赛提交版-300DPI.jpg" download="壹-取之有界-A3参赛提交版-300DPI.jpg">⬇ 参赛JPG</a>
+          <a class="btn-sheet-dl" id="sheetDlBtn" href="./assets/originals/壹-取之有界-A3超清300DPI无损版.png" download="壹-取之有界-A3超清300DPI无损版.png">⬇ 无损PNG</a>
           <button type="button" class="btn-sheet-pick" id="sheetPickBtn">✓ 选定此版作为定稿</button>
         </div>
       </div>
@@ -4173,41 +4052,13 @@
     (function () {
       const VERSIONS = {
         // ===== Poster 1 =====
-        '1A': {
-          poster: 1,
-          code: '新A',
-          label: '新方案 A · 苍灰原山·全景分层化码版',
-          shortTag: '新方案 A · 苍灰化码',
-          diptychTag: '壹 · 新方案 A · 苍灰原山全景化码版',
-          fullTitle: '《壹·取之有界》新方案 A · 苍灰原山 · 全景分层化码版（A3 300DPI 定稿）',
-          sub: '3508×4961px · 1:1复刻苍灰原山 + 远山孤亭三门寒江分层化码 + 依山真雾遮挡 + 五雁清波',
-          preview: './assets/previews/p1_master_a.webp?v=11',
-          dlHref: './assets/originals/壹-取之有界-方案A(苍灰原山化码)-A3超清300DPI无损版.png',
-          dlName: '壹-取之有界-方案A(苍灰原山化码)-A3超清300DPI无损版.png',
-          jpgHref: './assets/originals/壹-取之有界-方案A(苍灰原山化码)-A3参赛提交版-300DPI.jpg',
-          jpgName: '壹-取之有界-方案A(苍灰原山化码)-A3参赛提交版-300DPI.jpg'
-        },
-        '1B': {
-          poster: 1,
-          code: '新B',
-          label: '新方案 B · 宋韵白宣·全景复刻化码版',
-          shortTag: '新方案 B · 白宣化码',
-          diptychTag: '壹 · 新方案 B · 宋韵白宣复刻化码版',
-          fullTitle: '《壹·取之有界》新方案 B · 宋韵白宣 · 全景复刻化码版（A3 300DPI 定稿）',
-          sub: '3508×4961px · #FEFEFE宋画白宣底 + 远山孤亭三门寒江全景分层化码 + 依山真雾 + 五雁清波',
-          preview: './assets/previews/p1_master_b.webp?v=11',
-          dlHref: './assets/originals/壹-取之有界-方案B(白宣复刻化码)-A3超清300DPI无损版.png',
-          dlName: '壹-取之有界-方案B(白宣复刻化码)-A3超清300DPI无损版.png',
-          jpgHref: './assets/originals/壹-取之有界-方案B(白宣复刻化码)-A3参赛提交版-300DPI.jpg',
-          jpgName: '壹-取之有界-方案B(白宣复刻化码)-A3参赛提交版-300DPI.jpg'
-        },
         A: {
           poster: 1,
-          code: '原A',
-          label: '原方案 A · 仅江水代码基线版',
-          shortTag: '原方案 A · 仅水码',
-          diptychTag: '壹 · 原方案 A · 仅江水代码基线版',
-          fullTitle: '《壹·取之有界》原方案 A · 山门引众 · 仅江水代码基线版（A3 300DPI 完稿）',
+          code: 'A',
+          label: '方案 A · 水波代码版',
+          shortTag: '方案 A · 水波代码',
+          diptychTag: '壹 · 方案 A · 水波代码版',
+          fullTitle: '《壹·取之有界》方案 A · 山门引众 · 水波代码版（A3 300DPI 完稿）',
           sub: '3508×4961px · 含随波起伏 01 二进制水纹 · 零错字精修版',
           preview: './assets/previews/plan_a.webp',
           dlHref: './assets/originals/壹-取之有界-A3超清300DPI无损版.png',
@@ -4217,10 +4068,10 @@
         },
         B: {
           poster: 1,
-          code: '原B',
-          label: '原方案 B · 纯水无代码版',
-          shortTag: '原方案 B · 纯水无码',
-          diptychTag: '壹 · 原方案 B · 纯水无代码版',
+          code: 'B',
+          label: '方案 B · 纯水无代码版',
+          shortTag: '方案 B · 纯水无码',
+          diptychTag: '壹 · 方案 B · 纯水无代码版',
           fullTitle: '《壹·取之有界》方案 B · 山门引众 · 纯水无代码版（A3 300DPI 完稿）',
           sub: '3508×4961px · 100% 天然宋画寒江真水（零代码替代）· 零错字精修版',
           preview: './assets/previews/plan_b.webp',
@@ -4351,101 +4202,113 @@
         },
 
         // ===== Poster 3 =====
-        '3D': {
+        '3F': {
           poster: 3,
-          code: '幽一',
-          label: '满景① · 幽篁茅斋·泥炉烹茗版（纯享正稿·顶水墨重楼+幽篁斜阳）',
-          shortTag: '幽篁茅斋 · 泥炉烹茗',
-          diptychTag: '叁 · 满景① · 幽篁茅斋泥炉烹茗版',
-          fullTitle: '《叁·满中取乐》满景① · 幽篁茅斋 · 泥炉烹茗正式版（A3 300DPI 纯享正稿）',
-          sub: '3508×4961px · 上30%纯青灰水墨琼楼盛宴与朱砂千金裘归马 + 下70%斜阳竹林茅斋矮篱苔石烹茗',
-          preview: './assets/previews/p3_plan_youhuang.webp?v=10',
-          dlHref: './assets/originals/叁-满中取乐-幽篁茅斋版-A3超清300DPI无损版.png',
-          dlName: '叁-满中取乐-幽篁茅斋版-A3超清300DPI无损版.png',
-          jpgHref: './assets/originals/叁-满中取乐-幽篁茅斋版-A3参赛提交版-300DPI.jpg',
-          jpgName: '叁-满中取乐-幽篁茅斋版-A3参赛提交版-300DPI.jpg'
+          code: '满码',
+          label: '满景真代码① · 陋巷箪瓢·裘马琼楼代码消解版（本轮原生重绘）',
+          shortTag: '满景真代码 · 裘马琼楼化码',
+          diptychTag: '叁 · 满景真代码 · 陋巷裘马琼楼代码消解版',
+          fullTitle: '《叁·满中取乐》满景真代码① · 陋巷箪瓢 · 裘马琼楼代码消解正式版（A3 300DPI 月帛原生重绘）',
+          sub: '3508×4961px · 上30%书童白马红裘与高台琼楼全数原生化作青黛/淡朱砂三维线框+0/1流丝 + 下70%陋巷茅斋箪瓢实景',
+          preview: './assets/previews/p3_plan_louxiang_code.webp?v=12',
+          dlHref: './assets/originals/叁-满中取乐-陋巷代码消解版-A3超清300DPI无损版.png',
+          dlName: '叁-满中取乐-陋巷代码消解版-A3超清300DPI无损版.png',
+          jpgHref: './assets/originals/叁-满中取乐-陋巷代码消解版-A3参赛提交版-300DPI.jpg',
+          jpgName: '叁-满中取乐-陋巷代码消解版-A3参赛提交版-300DPI.jpg'
+        },
+        '3G': {
+          poster: 3,
+          code: '留码',
+          label: '留白真代码② · 澄白赏竹·身后裘马代码消解版（本轮原生重绘）',
+          shortTag: '留白真代码 · 倚坐赏竹化码',
+          diptychTag: '叁 · 留白真代码 · 赏竹裘马代码消解版',
+          fullTitle: '《叁·满中取乐》留白真代码② · 澄白赏竹 · 身后裘马代码消解正式版（A3 300DPI 月帛原生重绘）',
+          sub: '3508×4961px · 70%纯白大留白（雾退白生终章）+ 身后书童白马三维经纬线框与淡朱砂0/1粒子流 + 右下倚坐赏竹高士',
+          preview: './assets/previews/p3_plan_blank_lean_code.webp?v=12',
+          dlHref: './assets/originals/叁-满中取乐-背马朝右赏竹代码版-A3超清300DPI无损版.png',
+          dlName: '叁-满中取乐-背马朝右赏竹代码版-A3超清300DPI无损版.png',
+          jpgHref: './assets/originals/叁-满中取乐-背马朝右赏竹代码版-A3参赛提交版-300DPI.jpg',
+          jpgName: '叁-满中取乐-背马朝右赏竹代码版-A3参赛提交版-300DPI.jpg'
         },
         '3E': {
           poster: 3,
-          code: '陋二',
-          label: '满景② · 陋巷茅斋·箪瓢自乐版（纯享正稿·顶水墨重楼+柴门箪瓢）',
-          shortTag: '陋巷茅斋 · 箪瓢自乐',
-          diptychTag: '叁 · 满景② · 陋巷茅斋箪瓢自乐版',
-          fullTitle: '《叁·满中取乐》满景② · 陋巷茅斋 · 箪瓢自乐正式版（A3 300DPI 纯享正稿）',
-          sub: '3508×4961px · 上30%水墨高台重楼归马 + 下70%竹巷柴门粉墙草舍与合盖竹箪素木瓢（直扣一箪食一瓢饮在陋巷）',
-          preview: './assets/previews/p3_plan_louxiang.webp?v=10',
+          code: '陋纯',
+          label: '满景纯水墨③ · 陋巷茅斋·箪瓢自乐纯水墨版',
+          shortTag: '满景纯水墨 · 陋巷箪瓢',
+          diptychTag: '叁 · 满景纯水墨 · 陋巷茅斋箪瓢自乐版',
+          fullTitle: '《叁·满中取乐》满景纯水墨③ · 陋巷茅斋 · 箪瓢自乐正式版（A3 300DPI 纯水墨正稿）',
+          sub: '3508×4961px · 上30%纯水墨高台重楼归马 + 下70%竹巷柴门粉墙草舍与合盖竹箪素木瓢（零代码纯水墨）',
+          preview: './assets/previews/p3_plan_louxiang.webp?v=12',
           dlHref: './assets/originals/叁-满中取乐-陋巷箪瓢版-A3超清300DPI无损版.png',
           dlName: '叁-满中取乐-陋巷箪瓢版-A3超清300DPI无损版.png',
           jpgHref: './assets/originals/叁-满中取乐-陋巷箪瓢版-A3参赛提交版-300DPI.jpg',
           jpgName: '叁-满中取乐-陋巷箪瓢版-A3参赛提交版-300DPI.jpg'
         },
-        '3F': {
-          poster: 3,
-          code: '码三',
-          label: '满景③ · 幽篁茅斋·顶楼 0/1 代码消解版（配套代码套）',
-          shortTag: '幽篁茅斋 · 顶楼代码消解',
-          diptychTag: '叁 · 满景③ · 幽篁顶楼代码消解版',
-          fullTitle: '《叁·满中取乐》满景③ · 幽篁茅斋 · 顶楼 0/1 代码消解正式版（A3 300DPI）',
-          sub: '3508×4961px · 右上水墨重楼飞檐边缘抽丝化作半透明 0/1 二进制暗纹（竹林茅斋高士零代码侵染）· 呼应前两联代码套',
-          preview: './assets/previews/p3_plan_youhuang_code.webp?v=10',
-          dlHref: './assets/originals/叁-满中取乐-幽篁顶楼代码消解版-A3超清300DPI无损版.png',
-          dlName: '叁-满中取乐-幽篁顶楼代码消解版-A3超清300DPI无损版.png',
-          jpgHref: './assets/originals/叁-满中取乐-幽篁顶楼代码消解版-A3参赛提交版-300DPI.jpg',
-          jpgName: '叁-满中取乐-幽篁顶楼代码消解版-A3参赛提交版-300DPI.jpg'
-        },
-        '3A': {
-          poster: 3,
-          code: '留一',
-          label: '留白一 · 远岚背竹·垂眸品茗版（顶部远山压顶）',
-          shortTag: '留白一 · 顶部远山压顶',
-          diptychTag: '叁 · 留白一 · 远岚背竹垂眸版',
-          fullTitle: '《叁·满中取乐》留白方案一 · 远岚背竹 · 垂眸品茗正式版（A3 300DPI）',
-          sub: '3508×4961px · 北宋三远章法：顶部淡墨远山归马 + 中段云白 + 背竹倚石持粗陶盏垂眸浅笑',
-          preview: './assets/previews/p3_plan_sanyuan.webp?v=8',
-          dlHref: './assets/originals/叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png',
-          dlName: '叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png',
-          jpgHref: './assets/originals/叁-满中取乐-远岚背竹垂眸版-A3参赛提交版-300DPI.jpg',
-          jpgName: '叁-满中取乐-远岚背竹垂眸版-A3参赛提交版-300DPI.jpg'
-        },
-        '3B': {
-          poster: 3,
-          code: '留二',
-          label: '留白二 · 澄白留空·持盏浅笑版（前面空白版①）',
-          shortTag: '前面空白① · 70%纯白留空',
-          diptychTag: '叁 · 前面空白① · 澄白持盏浅笑版',
-          fullTitle: '《叁·满中取乐》留白方案二（前面空白版①）· 澄白留空 · 持盏浅笑正式版（A3 300DPI）',
-          sub: '3508×4961px · 上半幅 70% 纯白大留白（雾退白生终章）+ 背马朝右持粗陶盏舒眉浅笑',
-          preview: './assets/previews/p3_plan_blank_cup.webp?v=8',
-          dlHref: './assets/originals/叁-满中取乐-背马朝右持盏版-A3超清300DPI无损版.png',
-          dlName: '叁-满中取乐-背马朝右持盏版-A3超清300DPI无损版.png',
-          jpgHref: './assets/originals/叁-满中取乐-背马朝右持盏版-A3参赛提交版-300DPI.jpg',
-          jpgName: '叁-满中取乐-背马朝右持盏版-A3参赛提交版-300DPI.jpg'
-        },
         '3C': {
           poster: 3,
-          code: '留三',
-          label: '留白三 · 澄白留空·倚坐赏竹版（前面空白版②）',
-          shortTag: '前面空白② · 倚坐赏竹留白',
-          diptychTag: '叁 · 前面空白② · 澄白倚坐赏竹版',
-          fullTitle: '《叁·满中取乐》留白方案三（前面空白版②）· 澄白留空 · 倚坐赏竹正式版（A3 300DPI）',
-          sub: '3508×4961px · 上半幅 70% 纯白大留白 + 单膝微支倚坐仰观翠竹浅笑 + 粗陶小风炉',
-          preview: './assets/previews/p3_plan_blank_lean.webp?v=8',
+          code: '赏纯',
+          label: '留白纯水墨④ · 澄白留空·倚坐赏竹纯水墨版',
+          shortTag: '留白纯水墨 · 倚坐赏竹',
+          diptychTag: '叁 · 留白纯水墨 · 澄白倚坐赏竹版',
+          fullTitle: '《叁·满中取乐》留白纯水墨④ · 澄白留空 · 倚坐赏竹正式版（A3 300DPI 同构图纯墨对照）',
+          sub: '3508×4961px · 上半幅 70% 纯白大留白 + 纯水墨归马 + 单膝微支倚坐仰观翠竹浅笑',
+          preview: './assets/previews/p3_plan_blank_lean.webp?v=12',
           dlHref: './assets/originals/叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png',
           dlName: '叁-满中取乐-背马朝右赏竹版-A3超清300DPI无损版.png',
           jpgHref: './assets/originals/叁-满中取乐-背马朝右赏竹版-A3参赛提交版-300DPI.jpg',
           jpgName: '叁-满中取乐-背马朝右赏竹版-A3参赛提交版-300DPI.jpg'
         },
-        '3mother_youhuang': {
+        '3B': {
+          poster: 3,
+          code: '持纯',
+          label: '留白纯水墨⑤ · 澄白留空·持盏浅笑版',
+          shortTag: '留白纯水墨 · 持盏浅笑',
+          diptychTag: '叁 · 留白纯水墨 · 澄白持盏浅笑版',
+          fullTitle: '《叁·满中取乐》留白纯水墨⑤ · 澄白留空 · 持盏浅笑正式版（A3 300DPI）',
+          sub: '3508×4961px · 上半幅 70% 纯白大留白 + 背马朝右持粗陶盏舒眉浅笑',
+          preview: './assets/previews/p3_plan_blank_cup.webp?v=12',
+          dlHref: './assets/originals/叁-满中取乐-背马朝右持盏版-A3超清300DPI无损版.png',
+          dlName: '叁-满中取乐-背马朝右持盏版-A3超清300DPI无损版.png',
+          jpgHref: './assets/originals/叁-满中取乐-背马朝右持盏版-A3参赛提交版-300DPI.jpg',
+          jpgName: '叁-满中取乐-背马朝右持盏版-A3参赛提交版-300DPI.jpg'
+        },
+        '3A': {
+          poster: 3,
+          code: '远岚',
+          label: '留白纯水墨⑥ · 远岚背竹·垂眸品茗版（顶部远山压顶）',
+          shortTag: '留白纯水墨 · 顶部远山',
+          diptychTag: '叁 · 留白纯水墨 · 远岚背竹垂眸版',
+          fullTitle: '《叁·满中取乐》留白纯水墨⑥ · 远岚背竹 · 垂眸品茗正式版（A3 300DPI）',
+          sub: '3508×4961px · 北宋三远章法：顶部淡墨远山归马 + 中段云白 + 背竹倚石持粗陶盏垂眸浅笑',
+          preview: './assets/previews/p3_plan_sanyuan.webp?v=12',
+          dlHref: './assets/originals/叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png',
+          dlName: '叁-满中取乐-远岚背竹垂眸版-A3超清300DPI无损版.png',
+          jpgHref: './assets/originals/叁-满中取乐-远岚背竹垂眸版-A3参赛提交版-300DPI.jpg',
+          jpgName: '叁-满中取乐-远岚背竹垂眸版-A3参赛提交版-300DPI.jpg'
+        },
+        '3mother_louxiang_code': {
           poster: 3,
           code: 'mother',
           isMother: true,
-          label: '阶段一 · 幽篁茅斋纯景无字母图',
-          shortTag: '幽篁茅斋无字母图',
-          fullTitle: '《叁·满中取乐》幽篁茅斋满景版 · 纯景无字母图原稿',
-          sub: '未叠加文字印章前的纯净底图（上30%水墨琼楼归马 + 下70%斜阳竹林茅斋矮篱苔石品茗高士）',
-          preview: './assets/previews/p3_mother_youhuang.webp?v=10',
-          dlHref: './assets/originals/叁-满中取乐-幽篁茅斋版-无字母图.png',
-          dlName: '叁-满中取乐-幽篁茅斋版-无字母图.png'
+          label: '阶段一 · 陋巷真代码消解纯景无字母图',
+          shortTag: '满景真代码无字母图',
+          fullTitle: '《叁·满中取乐》满景真代码① · 纯景无字母图原稿',
+          sub: '未叠加文字印章前的纯净底图（书童白马红裘与重檐琼楼原生三维线框+0/1消解 + 下70%陋巷茅斋箪瓢）',
+          preview: './assets/previews/p3_mother_louxiang_code.webp?v=12',
+          dlHref: './assets/originals/叁-满中取乐-陋巷代码消解版-无字母图.png',
+          dlName: '叁-满中取乐-陋巷代码消解版-无字母图.png'
+        },
+        '3mother_blank_lean_code': {
+          poster: 3,
+          code: 'mother',
+          isMother: true,
+          label: '阶段一 · 赏竹留白真代码纯景无字母图',
+          shortTag: '留白真代码无字母图',
+          fullTitle: '《叁·满中取乐》留白真代码② · 纯景无字母图原稿',
+          sub: '未叠加文字印章前的纯净底图（70%纯白留空 + 身后书童五花马三维经纬线框与淡朱砂0/1粒子流 + 倚坐赏竹高士）',
+          preview: './assets/previews/p3_mother_blank_lean_code.webp?v=12',
+          dlHref: './assets/originals/叁-满中取乐-背马朝右赏竹代码版-无字母图.png',
+          dlName: '叁-满中取乐-背马朝右赏竹代码版-无字母图.png'
         },
         '3mother_louxiang': {
           poster: 3,
@@ -4455,7 +4318,7 @@
           shortTag: '陋巷箪瓢无字母图',
           fullTitle: '《叁·满中取乐》陋巷箪瓢满景版 · 纯景无字母图原稿',
           sub: '未叠加文字印章前的纯净底图（上30%水墨高台重楼归马 + 下70%竹巷柴门粉墙草舍与竹箪木瓢）',
-          preview: './assets/previews/p3_mother_louxiang.webp?v=10',
+          preview: './assets/previews/p3_mother_louxiang.webp?v=12',
           dlHref: './assets/originals/叁-满中取乐-陋巷箪瓢版-无字母图.png',
           dlName: '叁-满中取乐-陋巷箪瓢版-无字母图.png'
         },
@@ -4465,9 +4328,9 @@
           isMother: true,
           label: '阶段一 · 远岚背竹纯景无字母图',
           shortTag: '远岚背竹无字母图',
-          fullTitle: '《叁·满中取乐》留白一远岚背竹版 · 宋画白描纯景无字母图',
+          fullTitle: '《叁·满中取乐》远岚背竹版 · 宋画白描纯景无字母图',
           sub: '未叠加文字印章前的纯净宋绢底图（顶部淡墨远岚归马 + 右下背竹倚石品茗高士）',
-          preview: './assets/previews/p3_mother_sanyuan.webp?v=8',
+          preview: './assets/previews/p3_mother_sanyuan.webp?v=12',
           dlHref: './assets/originals/叁-满中取乐-远岚背竹垂眸版-无字母图.png',
           dlName: '叁-满中取乐-远岚背竹垂眸版-无字母图.png'
         },
@@ -4477,9 +4340,9 @@
           isMother: true,
           label: '阶段一 · 澄白持盏纯景无字母图',
           shortTag: '持盏空白无字母图',
-          fullTitle: '《叁·满中取乐》前面空白版①（持盏浅笑）· 宋画白描纯景无字母图',
+          fullTitle: '《叁·满中取乐》澄白持盏浅笑版 · 宋画白描纯景无字母图',
           sub: '未叠加文字印章前的纯净底图（70%纯白大留白 + 背身牵马离去 + 朝右持盏浅笑高士）',
-          preview: './assets/previews/p3_mother_blank_cup.webp?v=8',
+          preview: './assets/previews/p3_mother_blank_cup.webp?v=12',
           dlHref: './assets/originals/叁-满中取乐-背马朝右持盏版-无字母图.png',
           dlName: '叁-满中取乐-背马朝右持盏版-无字母图.png'
         },
@@ -4489,30 +4352,28 @@
           isMother: true,
           label: '阶段一 · 澄白赏竹纯景无字母图',
           shortTag: '赏竹空白无字母图',
-          fullTitle: '《叁·满中取乐》前面空白版②（倚坐赏竹）· 宋画白描纯景无字母图',
+          fullTitle: '《叁·满中取乐》澄白倚坐赏竹版 · 宋画白描纯景无字母图',
           sub: '未叠加文字印章前的纯净底图（70%纯白大留白 + 背身牵马离去 + 倚坐赏竹浅笑高士）',
-          preview: './assets/previews/p3_mother_blank_lean.webp?v=8',
+          preview: './assets/previews/p3_mother_blank_lean.webp?v=12',
           dlHref: './assets/originals/叁-满中取乐-背马朝右赏竹版-无字母图.png',
           dlName: '叁-满中取乐-背马朝右赏竹版-无字母图.png'
         }
       };
 
-      const ZIP_P1_NEW_A = './assets/壹-取之有界-新方案A(苍灰原山化码)原图包-300DPI.zip';
-      const ZIP_P1_NEW_B = './assets/壹-取之有界-新方案B(白宣复刻化码)原图包-300DPI.zip';
       const ZIP_P1 = './assets/壹-取之有界-候选原图全集-300DPI.zip';
       const ZIP_P2_A = './assets/贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip';
       const ZIP_P2_B = './assets/贰-外物非缺-寒江纯水对照原图包(方案四_五)-300DPI.zip';
-      const ZIP_P3_YOUHUANG = './assets/叁-满中取乐-幽篁陋巷满景系列原图包-300DPI.zip';
+      const ZIP_P3_CODE = './assets/叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip';
       const ZIP_P3 = './assets/叁-满中取乐-候选原图全集-300DPI.zip';
 
-      const STORAGE_KEY = 'siluna_moderation_poster_review_v11';
-      let selectedVer1 = '1A';
+      const STORAGE_KEY = 'siluna_moderation_poster_review_v12';
+      let selectedVer1 = 'A';
       let selectedVer2 = '2F';
       let selectedVer3 = '3F';
-      let currentStageVer1 = '1A';
+      let currentStageVer1 = 'A';
       let currentStageVer2 = '2F';
-      let currentStageVer3 = '3D';
-      let currentSheetVer = '1A';
+      let currentStageVer3 = '3F';
+      let currentSheetVer = '3F';
       let sheetOpenHistoryPushed = false;
 
       // 1. Top-Right Download Hub (1-Click Quad-ZIP + Popover)
@@ -4553,25 +4414,19 @@
             a.click();
             setTimeout(() => a.remove(), 1200);
           };
-          triggerDl(ZIP_P1_NEW_A, '壹-取之有界-新方案A(苍灰原山化码)原图包-300DPI.zip');
-          setTimeout(() => {
-            triggerDl(ZIP_P1_NEW_B, '壹-取之有界-新方案B(白宣复刻化码)原图包-300DPI.zip');
-          }, 480);
-          setTimeout(() => {
-            triggerDl(ZIP_P3_YOUHUANG, '叁-满中取乐-幽篁陋巷满景系列原图包-300DPI.zip');
-          }, 960);
-          setTimeout(() => {
-            triggerDl(ZIP_P2_A, '贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip');
-          }, 1440);
+          triggerDl(ZIP_P3_CODE, '叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip');
           setTimeout(() => {
             triggerDl(ZIP_P3, '叁-满中取乐-候选原图全集-300DPI.zip');
-          }, 1920);
-          setTimeout(() => {
-            triggerDl(ZIP_P1, '壹-取之有界-候选原图全集-300DPI.zip');
-          }, 2400);
+          }, 480);
           setTimeout(() => {
             triggerDl(ZIP_P2_B, '贰-外物非缺-寒江纯水对照原图包(方案四_五)-300DPI.zip');
-          }, 2880);
+          }, 960);
+          setTimeout(() => {
+            triggerDl(ZIP_P1, '壹-取之有界-候选原图全集-300DPI.zip');
+          }, 1440);
+          setTimeout(() => {
+            triggerDl(ZIP_P2_A, '贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip');
+          }, 1920);
         }
       });
 
@@ -4766,6 +4621,10 @@
             rightImg.src = VERSIONS[rv].preview;
             rightTag.textContent = VERSIONS[rv].shortTag;
           }
+          if (cfg.viewportId === 'splitViewport3') {
+            const blankSet = new Set(['3G', '3C', '3B', '3mother_blank_lean_code', '3mother_blank_lean', '3mother_blank_cup']);
+            viewport.classList.toggle('blank-horse-focus', blankSet.has(lv) && blankSet.has(rv));
+          }
         }
         leftSel.addEventListener('change', updatePair);
         rightSel.addEventListener('change', updatePair);
@@ -4828,9 +4687,7 @@
         leftTagId: 'cmpLeftTag',
         rightTagId: 'cmpRightTag',
         macroBtnId: 'riverMacroBtn',
-        macroTextOff: '⊕ 江面水波与代码 2.4× 微距',
-        altMacroBtnId: 'mountainMacroBtn',
-        altMacroTextOff: '⊕ 顶部远山孤亭与三门 2.0× 微距'
+        macroTextOff: '⊕ 切换江面水波 2.4× 微距对比'
       });
 
       initSplitComparator({
@@ -4856,9 +4713,9 @@
         leftTagId: 'cmpLeftTag3',
         rightTagId: 'cmpRightTag3',
         macroBtnId: 'riverMacroBtn3',
-        macroTextOff: '⊕ 右下茅斋高士与泥炉箪瓢 2.3× 微距',
+        macroTextOff: '⊕ 右下高士与茅斋箪瓢 2.2× 微距',
         altMacroBtnId: 'figureMacroBtn3',
-        altMacroTextOff: '⊕ 顶部水墨琼楼与红裘归马 2.0× 微距'
+        altMacroTextOff: '⊕ 裘马与琼楼 0/1 化码微距'
       });
 
       // 5. Reusable Stage Hotspots + Stage Source Switcher (for Poster 1, Poster 2 & Poster 3)
@@ -4981,7 +4838,7 @@
       function renderSheetVersion(ver) {
         const info = VERSIONS[ver];
         if (!info) return;
-        const defaultRy = (ver === '2F' || ver === '2G') ? 0.24 : ((ver === '1A' || ver === '1B') ? 0.36 : (info.poster === 3 ? 0.62 : 0.58));
+        const defaultRy = (ver === '2F' || ver === '2G') ? 0.24 : (info.poster === 3 ? 0.62 : 0.58);
         const rx = sheetCanvas.scrollWidth > sheetCanvas.clientWidth
           ? sheetCanvas.scrollLeft / (sheetCanvas.scrollWidth - sheetCanvas.clientWidth)
           : 0.48;
@@ -5088,7 +4945,7 @@
           const curInfo = VERSIONS[currentSheetVer];
           const targetRy = (currentSheetVer === '2F' || currentSheetVer === '2G')
             ? 0.24
-            : ((currentSheetVer === '1A' || currentSheetVer === '1B') ? 0.36 : (curInfo && curInfo.poster === 3 ? 0.62 : 0.58));
+            : (curInfo && curInfo.poster === 3 ? 0.62 : 0.58);
           requestAnimationFrame(() => {
             sheetCanvas.scrollLeft = (sheetCanvas.scrollWidth - sheetCanvas.clientWidth) * 0.48;
             sheetCanvas.scrollTop = (sheetCanvas.scrollHeight - sheetCanvas.clientHeight) * targetRy;
