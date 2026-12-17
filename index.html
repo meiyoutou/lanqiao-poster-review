@@ -2399,7 +2399,7 @@
         </nav>
 
         <div class="dl-hub" id="dlHub">
-          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip" download="叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip" title="一键打包下载第一联、第二联与第三联全部42个原图文件">
+          <a class="btn-dl-all" id="downloadAllTopBtn" href="./assets/叁-满中取乐-原生真代码消解双版原图包-300DPI.zip" download="叁-满中取乐-原生真代码消解双版原图包-300DPI.zip" title="一键打包下载第一联、第二联与第三联全部42个原图文件">
             <span>⬇</span><span>一键下载<span class="hide-xs">全部</span>原图</span>
           </a>
           <button type="button" class="btn-dl-more" id="toggleDlMenuBtn" aria-expanded="false" aria-label="展开分张下载菜单">▾ 分张</button>
@@ -2411,12 +2411,20 @@
             </div>
 
             <div class="dl-zip-grid">
-              <a class="dl-zip-hero p3-zip" href="./assets/叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip" download="叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip">
+              <a class="dl-zip-hero p3-zip" href="./assets/叁-满中取乐-原生真代码消解双版原图包-300DPI.zip" download="叁-满中取乐-原生真代码消解双版原图包-300DPI.zip">
                 <div>
-                  📦 第三联《叁·满中取乐》真代码消解双版 + 陋巷满景原图包 ZIP（本轮最新）
-                  <span class="sub">含满景真代码(裘马琼楼化码) + 留白真代码(倚坐赏竹·裘马化码) + 陋巷纯水墨 300DPI PNG/JPG + 母图 + 三联总览（67.2 MB）</span>
+                  📦 第三联《叁·满中取乐》月帛原生真代码消解双版原图包 ZIP（本轮最新）
+                  <span class="sub">含满景真代码(裘马琼楼化码) + 留白真代码(倚坐赏竹·裘马化码) 300DPI PNG/JPG + 三联总览（33.1 MB）</span>
                 </div>
                 <span>保存真代码《叁》⬇</span>
+              </a>
+
+              <a class="dl-zip-hero p3-zip" style="opacity:0.95;" href="./assets/叁-满中取乐-陋巷纯水墨与真代码无字母图包-300DPI.zip" download="叁-满中取乐-陋巷纯水墨与真代码无字母图包-300DPI.zip">
+                <div>
+                  📦 第三联《叁·满中取乐》陋巷纯水墨版 + 全套无字母图原图包 ZIP
+                  <span class="sub">含陋巷箪瓢纯水墨 300DPI PNG/JPG + 真代码双版及陋巷无字母图（34.1 MB）</span>
+                </div>
+                <span>保存陋巷&amp;母图⬇</span>
               </a>
 
               <a class="dl-zip-hero p3-zip" style="opacity:0.93;" href="./assets/叁-满中取乐-候选原图全集-300DPI.zip" download="叁-满中取乐-候选原图全集-300DPI.zip">
@@ -4363,7 +4371,8 @@
       const ZIP_P1 = './assets/壹-取之有界-候选原图全集-300DPI.zip';
       const ZIP_P2_A = './assets/贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip';
       const ZIP_P2_B = './assets/贰-外物非缺-寒江纯水对照原图包(方案四_五)-300DPI.zip';
-      const ZIP_P3_CODE = './assets/叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip';
+      const ZIP_P3_CODE = './assets/叁-满中取乐-原生真代码消解双版原图包-300DPI.zip';
+      const ZIP_P3_LOU = './assets/叁-满中取乐-陋巷纯水墨与真代码无字母图包-300DPI.zip';
       const ZIP_P3 = './assets/叁-满中取乐-候选原图全集-300DPI.zip';
 
       const STORAGE_KEY = 'siluna_moderation_poster_review_v12';
@@ -4414,19 +4423,22 @@
             a.click();
             setTimeout(() => a.remove(), 1200);
           };
-          triggerDl(ZIP_P3_CODE, '叁-满中取乐-真代码双版与陋巷满景原图包-300DPI.zip');
+          triggerDl(ZIP_P3_CODE, '叁-满中取乐-原生真代码消解双版原图包-300DPI.zip');
+          setTimeout(() => {
+            triggerDl(ZIP_P3_LOU, '叁-满中取乐-陋巷纯水墨与真代码无字母图包-300DPI.zip');
+          }, 450);
           setTimeout(() => {
             triggerDl(ZIP_P3, '叁-满中取乐-候选原图全集-300DPI.zip');
-          }, 480);
+          }, 900);
           setTimeout(() => {
             triggerDl(ZIP_P2_B, '贰-外物非缺-寒江纯水对照原图包(方案四_五)-300DPI.zip');
-          }, 960);
+          }, 1350);
           setTimeout(() => {
             triggerDl(ZIP_P1, '壹-取之有界-候选原图全集-300DPI.zip');
-          }, 1440);
+          }, 1800);
           setTimeout(() => {
             triggerDl(ZIP_P2_A, '贰-外物非缺-留白仙境系列原图包(方案一_二_三)-300DPI.zip');
-          }, 1920);
+          }, 2250);
         }
       });
 
